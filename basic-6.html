@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>6. 실효성 확보수단</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①대집행</a><a href="#s2">②이행강제금·직접강제·즉시강제</a><a href="#s3">③행정벌</a><a href="#s4">④과징금과 제재처분</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①대집행</a><a href="#s2">②이행강제금·직접강제·즉시강제</a><a href="#s3">③행정벌</a><a href="#s4">④과징금과 제재처분</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -228,6 +235,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
+<!-- s6 -->
+<section id="s6" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-5.html"><small>← 이전</small>기본 5. 행정절차·정보공개·개인정보·행정조사</a><a class="nx" href="basic-7.html"><small>다음 →</small>기본 7. 국가배상과 손실보상</a></div>
@@ -264,7 +279,23 @@ const S={"s1":[["1차 계고 후 다시 한 2차 계고도 독립한 처분이�
 ["행정기본법상 제재처분의 제척기간이 적용되지 않는 것은?",["영업허가 취소","등록 말소","영업정지를 갈음하는 과징금","이행강제금"],
 3,"행정상 강제는 제재처분에서 제외됩니다(제2조 제5호)."],
 ["이행강제금에 대한 설명으로 옳은 것은?",["한 번만 부과할 수 있다","부과 전에 문서로 계고해야 한다","대체적 작위의무에는 부과할 수 없다","상속인에게 승계된다"],
-1,"행정기본법 제31조 제3항."]]};
+1,"행정기본법 제31조 제3항."]],
+"s6":[["<span class=\"tg\">2026 소방 15번 주제<\/span><br>행정대집행의 대상에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["토지를 협의취득하면서 소유자가 건물을 철거하기로 약정했다면 그 철거의무는 대집행의 대상이다","공원시설 점유자의 퇴거·명도의무는 대집행의 대상이 아니다","건물 철거 대집행 과정에서 부수적으로 점유자를 퇴거시킬 수 있다","금지규정이 있다고 해서 위반 결과를 고치라고 명할 권한이 당연히 나오지는 않는다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 사법상 약정에 따른 의무여서 대상이 아닙니다(2006두7096).<\/span><span class=\"el\"><b>②<\/b> ○ 97누157.<\/span><span class=\"el\"><b>③<\/b> ○ 2016다213916.<\/span><span class=\"el\"><b>④<\/b> ○ 작위의무를 명할 별도의 근거가 필요합니다(96누4374).<\/span>"],
+["<span class=\"tg\">2026 소방 15번 주제<\/span><br>행정대집행과 소송에 대한 설명으로 옳은 것은? (판례에 의함)",["대집행으로 이행을 확보할 수 있는 의무는 따로 민사소송으로 이행을 구할 수 없다","철거명령이 무효가 아니어도 계고처분 취소소송에서 철거명령의 위법을 주장할 수 있다","대집행 비용은 민사소송을 거쳐야 받아낼 수 있다","대집행 실행이 끝난 뒤에도 계고처분의 취소를 구할 이익이 있다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 99다18909, 2016다213916.<\/span><span class=\"el\"><b>②<\/b> ✕ 철거명령이 무효인 때에만 주장할 수 있습니다(97누20502).<\/span><span class=\"el\"><b>③<\/b> ✕ 국세징수법의 예에 따라 징수합니다(행정대집행법 제6조).<\/span><span class=\"el\"><b>④<\/b> ✕ 없습니다. 손해배상을 청구해야 합니다(93누14271).<\/span>"],
+["<span class=\"tg\">2025 소방 18번 주제<\/span><br>이행강제금에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["이행강제금 납부의 최초 독촉은 처분이다","농지법상 이행강제금 부과는 항고소송으로 다툴 수 없다","대체적 작위의무를 위반한 사람에게는 이행강제금을 부과할 수 없다","건축법상 이행강제금 납부의무는 상속되지 않는다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 2009두14507.<\/span><span class=\"el\"><b>②<\/b> ○ 비송사건절차법에 따라 재판합니다(2018두42955).<\/span><span class=\"el ok\"><b>③<\/b> ✕ 부과할 수 있고, 대집행과 선택적으로 활용합니다.<\/span><span class=\"el\"><b>④<\/b> ○ 일신전속적입니다(2006마470).<\/span>"],
+["<span class=\"tg\">2024 소방 23번 주제<\/span><br>이행강제금의 부과에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["의무를 이행하면 이미 부과된 이행강제금도 낼 필요가 없다","기간이 지난 뒤 의무를 이행했더라도 그 뒤에 이행강제금을 새로 부과할 수 있다","같은 위반에 형벌과 이행강제금을 함께 부과하면 이중처벌이다","시정명령을 이행할 기회가 없었던 과거 기간분까지 한꺼번에 부과한 이행강제금은 위법하다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 이미 부과된 것은 징수합니다(행정기본법 제31조 제5항).<\/span><span class=\"el\"><b>②<\/b> ✕ 이행했다면 부과할 수 없습니다(2015두35116).<\/span><span class=\"el\"><b>③<\/b> ✕ 목적이 달라 이중처벌이 아닙니다.<\/span><span class=\"el ok\"><b>④<\/b> ○ 그 하자는 무효에 이릅니다(2015두46598).<\/span>"],
+["<span class=\"tg\">2025 소방 17번 주제<\/span><br>직접강제와 즉시강제에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["소방활동에 방해되는 주정차 차량을 옮기는 것은 대인적 강제이다","즉시강제는 상대방에게 미리 의무를 부과한 경우에만 할 수 있다","직접강제는 대집행이나 이행강제금으로 의무 이행을 확보할 수 없거나 그 실현이 불가능할 때 해야 한다","즉시강제인 불법게임물 수거에는 반드시 법관의 영장이 필요하다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 물건에 대한 강제입니다(소방기본법 제25조 제3항).<\/span><span class=\"el\"><b>②<\/b> ✕ 의무를 명할 여유가 없을 때 하는 것입니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ 행정기본법 제32조 제1항.<\/span><span class=\"el\"><b>④<\/b> ✕ 급박성 때문에 원칙적으로 영장주의가 적용되지 않습니다(헌재 2000헌가12).<\/span>"],
+["<span class=\"tg\">2026 소방 16번 주제<\/span><br>행정벌에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["세무서장이 고발한 뒤 같은 조세범칙행위에 한 통고처분은 원칙적으로 무효이다","통고처분에 불복하는 사람은 통고처분 취소소송을 낼 수 있다","자치사무를 처리하던 지방자치단체는 양벌규정으로 처벌될 수 있다","과태료를 낸 사람을 같은 사실로 형사처벌해도 일사부재리에 어긋나지 않는다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 2014도10748.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 처분이 아닙니다. 이행하지 않으면 형사절차로 넘어갑니다(95누4674).<\/span><span class=\"el\"><b>③<\/b> ○ 국가의 기관위임사무였다면 처벌되지 않습니다(2004도2657, 2008도6530).<\/span><span class=\"el\"><b>④<\/b> ○ 96도158.<\/span>"],
+["<span class=\"tg\">2026 소방 17번 주제<\/span><br>제재처분과 과징금에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["과징금은 나누어 내는 것이 원칙이다","과징금이 법정 최고한도액을 넘으면 법원은 넘는 부분만 취소한다","과징금을 부과하면서 새 자료가 나오면 금액을 바꾸겠다고 유보할 수 있다","실제 위반자가 아니어도 법령상 책임자에게 제재할 수 있고, 원칙적으로 고의·과실이 없어도 된다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 한꺼번에 내는 것이 원칙입니다(행정기본법 제29조).<\/span><span class=\"el\"><b>②<\/b> ✕ 얼마가 적정한지는 행정청의 재량이므로 전부 취소합니다(98두2270).<\/span><span class=\"el\"><b>③<\/b> ✕ 부과 당시 확인한 사실로 한 번에 확정해야 합니다(99두1571).<\/span><span class=\"el ok\"><b>④<\/b> ○ 의무 위반을 탓할 수 없는 정당한 사유가 있으면 예외입니다(2012두1297).<\/span>"],
+["<span class=\"tg\">2026 소방 17번 주제<\/span><br>영업정지처분에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["정지기간이 모두 지난 뒤 같은 사유로 다시 제재하면 위법한 이중처분이다","집행정지된 사이 처분서에 적힌 정지 날짜가 모두 지났다면 소송에서 져도 다시 정지되지 않는다","여러 처분사유 중 일부가 인정되지 않아도 나머지로 처분의 정당성이 인정되면 처분은 적법하다","행정청은 처분의 효력이 유지되는 동안 별도의 처분으로 정지기간의 시작과 끝을 다시 정할 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 2021두40720.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 집행정지가 끝나면 처분의 효력이 되살아나 남은 기간이 다시 진행합니다(2021두40720).<\/span><span class=\"el\"><b>③<\/b> ○ 2003두1264.<\/span><span class=\"el\"><b>④<\/b> ○ 2021두40720.<\/span>"]]};
 const KEY='adm_basic6';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -305,7 +336,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -350,7 +381,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

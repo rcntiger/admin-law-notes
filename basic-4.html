@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>4. 행정계획·공법상 계약·행정지도</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①행정계획</a><a href="#s2">②공법상 계약</a><a href="#s3">③행정지도·확약·공표</a><a href="#s4">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①행정계획</a><a href="#s2">②공법상 계약</a><a href="#s3">③행정지도·확약·공표</a><a href="#s4">최종점검</a><a href="#s5">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -220,6 +227,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s4" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s4">최종 점검 완료</label>
 </section>
+<!-- s5 -->
+<section id="s5" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s5" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s5">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-3.html"><small>← 이전</small>기본 3. 행정행위</a><a class="nx" href="basic-5.html"><small>다음 →</small>기본 5. 행정절차·정보공개·개인정보·행정조사</a></div>
@@ -248,7 +263,23 @@ const S={"s1":[["행정주체가 계획을 세우면서 이익형량을 전혀 �
 ["공법상 계약에 대한 설명으로 틀린 것은?",["계약서를 작성해야 한다","제3자의 이해관계를 고려해야 한다","분쟁은 원칙적으로 당사자소송으로 다툰다","법률우위의 원칙이 적용되지 않는다"],
 3,"법률우위는 모든 행정작용에 적용됩니다."],
 ["행정계획에 대한 설명으로 옳은 것은?",["형량에 포함할 사항을 빠뜨리면 위법할 수 있다","계획재량에는 아무런 한계가 없다","계획변경 신청권은 언제나 인정된다","모든 행정계획은 처분이다"],
-0,"형량의 흠결입니다."]]};
+0,"형량의 흠결입니다."]],
+"s5":[["<span class=\"tg\">2026 소방 9번 주제<\/span><br>행정계획에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["도시계획구역 안의 토지 소유자에게는 도시계획 입안을 요구할 신청권이 있다","계획 입안 거부를 취소하는 판결이 확정되어도 행정청은 다시 이익형량을 해 다른 내용의 계획을 세울 수 있다","선행 도시계획을 변경할 권한이 없는 기관이 그와 양립할 수 없는 후행 계획을 정하면 그 계획은 무효이다","행정주체에게는 계획재량이 있으므로 형량에서 마땅히 고려할 사항을 빠뜨려도 위법하지 않다"],
+3,"<span class=\"el\"><b>①<\/b> ○ 입안 거부는 처분입니다(2003두1806).<\/span><span class=\"el\"><b>②<\/b> ○ 반드시 신청대로 세워야 하는 것은 아닙니다(2019두56135).<\/span><span class=\"el\"><b>③<\/b> ○ 99두11257.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 형량에 하자가 있어 위법합니다(2005두1893).<\/span>"],
+["<span class=\"tg\">2025 소방 7번 주제<\/span><br>항고소송의 대상이 되는 것은? (판례에 의함)",["도시기본계획","도시계획결정","도지사의 혁신도시 최종입지 선정","4대강 살리기 마스터플랜"],
+1,"<span class=\"el\"><b>①<\/b> 지침에 그치고 직접 구속력이 없습니다(2000두8226).<\/span><span class=\"el ok\"><b>②<\/b> 국민의 권리·의무를 구체적으로 규제합니다(80누105).<\/span><span class=\"el\"><b>③<\/b> 처분이 아니라고 보았습니다(2007두10198).<\/span><span class=\"el\"><b>④<\/b> 사업의 기본방향을 제시하는 계획입니다(2010무111).<\/span>"],
+["계획변경신청권 등에 대한 설명으로 옳은 것은? (판례에 의함)",["모든 주민에게는 도시계획의 변경을 신청할 권리가 있다","계획변경을 거부하는 것이 실질적으로 허가 자체를 거부하는 결과가 되면 예외적으로 변경신청권이 인정된다","비구속적 계획은 그대로 실시될 것이 확실해도 헌법소원의 대상이 될 수 없다","문화재보호구역 안의 토지 소유자가 낸 지정해제 신청을 거부한 것은 처분이 아니다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 원칙적으로 인정되지 않습니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ 적정통보를 받은 폐기물처리업자 사건입니다(2001두10936).<\/span><span class=\"el\"><b>③<\/b> ✕ 기본권에 직접 영향을 주고 실시가 확실하면 될 수 있습니다(헌재 99헌마538).<\/span><span class=\"el\"><b>④<\/b> ✕ 처분입니다(2003두8821).<\/span>"],
+["<span class=\"tg\">2026 소방 10번 주제<\/span><br>공법상 계약에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["민간투자사업 실시협약에 따른 재정지원금 청구는 당사자소송으로 한다","계약직공무원 채용계약을 해지할 때에는 행정절차법에 따른 이유제시를 하지 않아도 된다","지방계약직공무원의 근무실적이 나쁘면 특별한 약정이 없어도 징계절차 없이 보수를 깎을 수 있다","시립합창단원 재위촉 거부는 항고소송의 대상인 처분이 아니다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 2017두46455.<\/span><span class=\"el\"><b>②<\/b> ○ 처분이 아니라 대등한 지위의 의사표시입니다(2002두5948).<\/span><span class=\"el ok\"><b>③<\/b> ✕ 보수 삭감은 감봉과 다름없어 징계절차가 필요합니다(2006두16328).<\/span><span class=\"el\"><b>④<\/b> ○ 2001두7794.<\/span>"],
+["<span class=\"tg\">2025 소방 6번 주제<\/span><br>계약관계에서 나온 행위의 성질로 옳은 것은? (판례에 의함)",["한국연구재단의 두뇌한국(BK)21 사업협약 해지 통보는 처분이다","공익사업을 위한 토지의 협의취득은 공법상 계약이다","중소기업 정보화지원사업 협약의 해지와 지원금 환수통보는 처분이다","나라장터 종합쇼핑몰 거래정지는 사법상 계약에 근거했으므로 처분이 아니다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 우월한 지위에서 참여제한 등의 효과를 발생시킵니다(2012두28704).<\/span><span class=\"el\"><b>②<\/b> ✕ 사법상 계약입니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 대등한 당사자의 의사표시입니다(2015두41449).<\/span><span class=\"el\"><b>④<\/b> ✕ 직접 영향을 미치는 처분입니다(2015두52395).<\/span>"],
+["<span class=\"tg\">2025 소방 5번 주제<\/span><br>행정지도에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["위법한 행정지도에 따랐다는 사정만으로 허위신고가 정당화되지는 않는다","행정지도에 따르지 않았다는 이유로 불이익한 조치를 해서는 안 된다","한계를 벗어나지 않은 행정지도라도 상대방이 손해를 입었다면 행정기관은 배상책임을 진다","말로 한 행정지도의 상대방이 서면을 요구하면 직무 수행에 특별한 지장이 없는 한 주어야 한다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 93도3247.<\/span><span class=\"el\"><b>②<\/b> ○ 행정절차법 제48조 제2항.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 지지 않습니다(2006다18228).<\/span><span class=\"el\"><b>④<\/b> ○ 제49조 제2항.<\/span>"],
+["<span class=\"tg\">2024 소방 8번 주제<\/span><br>행정절차법상 확약에 대한 설명으로 옳은 것은?",["확약은 말로도 할 수 있다","확약한 뒤 이행할 수 없을 정도로 사정이 바뀌어도 행정청은 확약에 기속된다","확약이 위법하더라도 취소되기 전까지 행정청은 이를 이행해야 한다","다른 행정청과 협의를 거쳐야 하는 처분이라면 확약을 하기 전에 그 절차를 거쳐야 한다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 문서로 해야 합니다(제2항).<\/span><span class=\"el\"><b>②<\/b> ✕ 기속되지 않습니다(제4항 제1호).<\/span><span class=\"el\"><b>③<\/b> ✕ 위법한 확약에는 기속되지 않습니다(제4항 제2호).<\/span><span class=\"el ok\"><b>④<\/b> ○ 제40조의2 제3항.<\/span>"],
+["<span class=\"tg\">2024 소방 13번 주제<\/span><br>위반사실 등의 공표에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["공표하기 전에 당사자가 의무를 이행했다면 행정청은 공표해서는 안 된다","공표한 내용이 사실과 다르면 정정한 내용을 공표된 기간 이상 공표해야 한다","공표하려면 원칙적으로 미리 당사자에게 알리고 의견제출 기회를 주어야 한다","병무청장의 병역의무 기피자 인적사항 공개결정은 처분이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ '하지 않을 수 있다'는 재량입니다(행정절차법 제40조의3 제7항).<\/span><span class=\"el\"><b>②<\/b> ○ 제8항. 당사자가 원하지 않으면 하지 않을 수 있습니다.<\/span><span class=\"el\"><b>③<\/b> ○ 제3항.<\/span><span class=\"el\"><b>④<\/b> ○ 2018두49130.<\/span>"]]};
 const KEY='adm_basic4';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -289,7 +320,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -334,7 +365,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

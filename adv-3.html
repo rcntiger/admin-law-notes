@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">심화</span><h1>3. 숫자·기간 총정리</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①쟁송 기간</a><a href="#s2">②절차 숫자</a><a href="#s3">③정보공개·제재·벌</a><a href="#s4">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①쟁송 기간</a><a href="#s2">②절차 숫자</a><a href="#s3">③정보공개·제재·벌</a><a href="#s4">최종점검</a><a href="#s5">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -220,6 +227,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s4" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s4">최종 점검 완료</label>
 </section>
+<!-- s5 -->
+<section id="s5" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s5" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s5">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="adv-2.html"><small>← 이전</small>심화 2. 사례로 묶어 풀기</a><a class="nx" href="adv-4.html"><small>다음 →</small>심화 4. 실전 모의고사 25문항</a></div>
@@ -246,7 +261,19 @@ const S={"s1":[["취소심판은 처분이 있었던 날부터 1년 안에 청�
 ["'60일'이 아닌 것은?",["과태료 이의제기","행정심판 재결기간","이의재결 후 토지보상 행정소송","정보공개 이의신청"],
 3,"30일입니다."],
 ["'14일'이 아닌 것은?",["청문 통지","공청회 통지","공고에 의한 송달의 효력","이의신청 결과 통지"],
-0,"10일 전입니다."]]};
+0,"10일 전입니다."]],
+"s5":[["3월 2일에 영업정지처분서를 받은 사람이 행정심판을 거치지 않고 취소소송을 낼 수 있는 마지막 날은? (말일의 공휴일 여부는 고려하지 않음)",["5월 30일","5월 31일","6월 1일","8월 29일"],
+1,"<span class=\"el\"><b>①<\/b> 첫날인 3월 2일을 넣어 계산한 날짜입니다.<\/span><span class=\"el ok\"><b>②<\/b> 받은 날은 빼고 셉니다. 3월 29일 + 4월 30일 + 5월 31일 = 90일.<\/span><span class=\"el\"><b>③<\/b> 하루를 더 센 날짜입니다.<\/span><span class=\"el\"><b>④<\/b> 180일을 계산한 날짜입니다.<\/span>"],
+["<span class=\"tg\">2026 소방 12번 주제<\/span><br>정보공개 여부를 결정하는 기간 10일의 계산 방법으로 옳은 것은?",["첫날을 넣고 공휴일과 토요일은 뺀다","첫날을 넣고 공휴일과 토요일도 넣는다","첫날을 빼고 공휴일과 토요일도 뺀다","민법에 따라 첫날을 빼고 달력대로 센다"],
+0,"<span class=\"el ok\"><b>①<\/b> 정보공개법 제29조 제2항 제1호.<\/span><span class=\"el\"><b>②<\/b> 공휴일과 토요일은 뺍니다.<\/span><span class=\"el\"><b>③<\/b> 이 기간은 첫날을 넣습니다.<\/span><span class=\"el\"><b>④<\/b> 민법에 따르는 것이 원칙이지만 결정기간은 예외입니다.<\/span>"],
+["숫자가 나머지와 다른 것은?",["의견제출기한으로 주어야 하는 최소 기간","정보공개 여부의 원칙적 결정기간","청문 실시의 통지","공청회 개최의 통지"],
+3,"<span class=\"el\"><b>①<\/b> 10일 이상입니다(제21조 제3항).<\/span><span class=\"el\"><b>②<\/b> 10일 이내입니다(정보공개법 제11조 제1항).<\/span><span class=\"el\"><b>③<\/b> 10일 전까지입니다(제21조 제2항).<\/span><span class=\"el ok\"><b>④<\/b> 14일 전까지입니다(행정절차법 제38조).<\/span>"],
+["기간이 30일이 아닌 것은?",["정보공개 거부에 대한 이의신청","과태료 부과 통지를 받은 사람의 이의제기","수용재결에 대한 이의신청","행정기본법상 처분에 대한 이의신청"],
+1,"<span class=\"el\"><b>①<\/b> 통지받은 날 또는 청구 후 20일이 지난 날부터 30일입니다.<\/span><span class=\"el ok\"><b>②<\/b> 60일입니다(질서위반행위규제법 제20조 제1항).<\/span><span class=\"el\"><b>③<\/b> 재결서 정본을 받은 날부터 30일입니다.<\/span><span class=\"el\"><b>④<\/b> 처분을 받은 날부터 30일입니다.<\/span>"],
+["<span class=\"tg\">2025 소방 23번 주제<\/span><br>행정심판과 행정소송의 기간에 대한 설명으로 옳지 않은 것은?",["취소심판은 처분이 있었던 날부터 1년이 지나면 청구하지 못한다","불가항력으로 심판청구를 못 했다면 그 사유가 없어진 날부터 14일 안에 청구할 수 있다","제3자의 재심청구는 확정판결을 안 날부터 30일, 확정된 날부터 1년 안에 해야 한다","처분변경으로 인한 소 변경은 변경이 있음을 안 날부터 60일 안에 신청한다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 180일입니다. 1년은 취소소송입니다.<\/span><span class=\"el\"><b>②<\/b> ○ 국외에서는 30일입니다(행정심판법 제27조 제2항).<\/span><span class=\"el\"><b>③<\/b> ○ 행정소송법 제31조 제2항.<\/span><span class=\"el\"><b>④<\/b> ○ 행정소송법 제22조 제2항.<\/span>"],
+["<span class=\"tg\">2024 소방 22번 주제<\/span><br>기간이 5년이 아닌 것은?",["위반행위가 끝난 날부터 과태료를 부과할 수 있는 기간","제재처분을 취소한 판결이 확정된 뒤 새로운 제재처분을 할 수 있는 기간","처분이 있은 날부터 재심사를 신청할 수 있는 기간","위반행위가 끝난 날부터 영업정지를 할 수 있는 기간"],
+1,"<span class=\"el\"><b>①<\/b> 5년입니다(질서위반행위규제법 제19조).<\/span><span class=\"el ok\"><b>②<\/b> 1년입니다. 합의제행정기관은 2년입니다(행정기본법 제23조 제3항).<\/span><span class=\"el\"><b>③<\/b> 5년입니다(행정기본법 제37조 제3항).<\/span><span class=\"el\"><b>④<\/b> 5년입니다(행정기본법 제23조 제1항).<\/span>"]]};
 const KEY='adm_adv3';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -287,7 +314,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -332,7 +359,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

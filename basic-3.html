@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>3. 행정행위</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①종류</a><a href="#s2">②부관</a><a href="#s3">③효력과 선결문제</a><a href="#s4">④하자의 승계</a><a href="#s5">⑤취소와 철회</a><a href="#s6">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①종류</a><a href="#s2">②부관</a><a href="#s3">③효력과 선결문제</a><a href="#s4">④하자의 승계</a><a href="#s5">⑤취소와 철회</a><a href="#s6">최종점검</a><a href="#s7">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -236,6 +243,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s6" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s6">최종 점검 완료</label>
 </section>
+<!-- s7 -->
+<section id="s7" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s7" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s7">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-2.html"><small>← 이전</small>기본 2. 일반원칙·법의 효력·신고</a><a class="nx" href="basic-4.html"><small>다음 →</small>기본 4. 행정계획·공법상 계약·행정지도</a></div>
@@ -276,7 +291,27 @@ const S={"s1":[["재단법인 정관변경 결의에 하자가 있으면 그것�
 ["하자의 승계가 인정되지 않는 것은?",["직위해제처분과 면직처분","대집행계고와 대집행영장통지","독촉과 압류","개별공시지가결정과 과세처분"],
 0,"84누191."],
 ["강학상 연결이 틀린 것은?",["건축허가 – 허가","공유수면매립면허 – 허가","개인택시운송사업면허 – 특허","재단법인 정관변경 허가 – 인가"],
-1,"공유수면매립면허는 특허입니다."]]};
+1,"공유수면매립면허는 특허입니다."]],
+"s7":[["<span class=\"tg\">2025 소방 8번 주제<\/span><br>기속행위와 재량행위에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["육아휴직 사유가 없어진 공무원이 복직을 신청하면 복직명령을 할지는 임용권자의 재량이다","가축분뇨 처리방법 변경허가는 재량행위이다","재량권이 있는데도 이익형량을 전혀 하지 않고 사증발급을 거부하면 위법하다","개인택시운송사업면허는 재량행위이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 복직명령은 기속행위입니다(2012두4852).<\/span><span class=\"el\"><b>②<\/b> ○ 2021두35681(2026년에도 출제된 쟁점).<\/span><span class=\"el\"><b>③<\/b> ○ 재량권 불행사입니다(2017두38874).<\/span><span class=\"el\"><b>④<\/b> ○ 특정인에게 권리나 이익을 주는 행위입니다.<\/span>"],
+["<span class=\"tg\">2024 소방 15번 주제<\/span><br>재량행위의 사법심사에 대한 설명으로 옳은 것은? (판례에 의함)",["폐기물처리 사업계획의 환경 영향에 관한 행정청의 판단은 존중할 필요가 없다","법원은 재량행위에 대해 독자적인 결론을 내리지 않고 일탈·남용이 있는지만 심사한다","기속행위인지 재량행위인지는 법 문언만으로 구별한다","건축허가권자는 공익을 이유로 언제든지 법에 없는 사유로 허가를 거부할 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 폭넓게 존중해야 합니다(2017두46783).<\/span><span class=\"el ok\"><b>②<\/b> ○ 98두17593.<\/span><span class=\"el\"><b>③<\/b> ✕ 규정의 체제·문언, 행정 분야의 목적과 특성, 행위의 성질을 모두 고려합니다.<\/span><span class=\"el\"><b>④<\/b> ✕ 중대한 공익상 필요가 없는 한 거부할 수 없습니다(2006두1227).<\/span>"],
+["<span class=\"tg\">2024 소방 9번 주제<\/span><br>강학상 인가에 대한 설명으로 옳은 것은? (판례에 의함)",["학교법인 임원취임승인은 강학상 공증이다","인가 자체에 하자가 없다면 기본행위의 하자를 이유로 인가처분의 취소를 구할 수 없다","기본행위가 무효여도 인가를 받으면 하자가 치유된다","허가를 받기 전의 토지거래계약은 확정적으로 무효이므로 허가를 받아도 살아나지 않는다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 임원선임행위를 보충하는 인가입니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ 기본행위를 따로 다투어야 합니다(95누4810).<\/span><span class=\"el\"><b>③<\/b> ✕ 인가는 보충할 뿐 치유하지 못합니다.<\/span><span class=\"el\"><b>④<\/b> ✕ 유동적 무효여서 허가를 받으면 소급해 유효해집니다(90다12243).<\/span>"],
+["<span class=\"tg\">2026 소방 7번 주제<\/span><br>부관에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["공익법인의 기본재산 처분허가에도 부관을 붙일 수 있다","부담이 무효가 되어도 그 부담을 이행하려고 한 매매가 당연히 무효가 되는 것은 아니다","행정재산 사용허가에 붙인 사용기간은 독립하여 취소소송의 대상이 된다","부관으로 붙일 수 없는 부담을 사법상 계약의 형식으로 지우는 것은 위법하다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 2004다50044.<\/span><span class=\"el\"><b>②<\/b> ○ 2006다18174.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 부담이 아닌 부관은 따로 떼어 다툴 수 없습니다(99두509).<\/span><span class=\"el\"><b>④<\/b> ○ 2007다63966.<\/span>"],
+["<span class=\"tg\">2025 소방 13번 주제<\/span><br>부관에 대한 설명으로 옳은 것은? (판례에 의함)",["허가기간이 사업의 성질상 부당하게 짧으면 연장신청을 하지 않아도 허가가 유지된다","부담을 붙인 뒤 법령이 개정되어 그런 부담을 붙일 수 없게 되면 부담은 곧바로 효력을 잃는다","법령의 근거 없이 건축허가에 붙인 기부채납 부담은 취소되기 전까지 유효하다","부담은 미리 상대방과 협약으로 내용을 정한 다음 처분을 하면서 붙일 수도 있다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 종기가 오기 전에 연장신청이 있어야 합니다(2005두12404).<\/span><span class=\"el\"><b>②<\/b> ✕ 처분 당시 적법했다면 효력이 사라지지 않습니다(2005다65500).<\/span><span class=\"el\"><b>③<\/b> ✕ 기속행위에 근거 없이 붙인 부관은 무효입니다(94다56883).<\/span><span class=\"el ok\"><b>④<\/b> ○ 2005다65500.<\/span>"],
+["<span class=\"tg\">2026 소방 8번 주제<\/span><br>선행처분의 하자를 후행처분에서 주장할 수 있는 것을 모두 고른 것은? (선행처분은 취소사유이고 불가쟁력이 생겼음, 판례에 의함)<span class=\"sts\"><span>ㄱ. 대집행 계고와 대집행비용납부명령<\/span><span>ㄴ. 직위해제와 면직처분<\/span><span>ㄷ. 도시·군계획시설결정과 실시계획인가<\/span><span>ㄹ. 표준지공시지가결정과 수용보상금 증액소송<\/span><\/span>",["ㄱ, ㄴ","ㄱ, ㄹ","ㄴ, ㄷ","ㄷ, ㄹ"],
+1,"<span class=\"el\"><b>ㄱ<\/b> ○ 하나의 효과를 향한 절차입니다(93누14271).<\/span><span class=\"el\"><b>ㄴ<\/b> ✕ 별개의 효과입니다(84누191).<\/span><span class=\"el\"><b>ㄷ<\/b> ✕ 별개의 효과입니다(2016두49938).<\/span><span class=\"el\"><b>ㄹ<\/b> ○ 예외적으로 허용됩니다(2007두13845).<\/span>"],
+["<span class=\"tg\">2026 소방 8번 주제<\/span><br>하자의 승계에 대한 설명으로 옳은 것은? (판례에 의함)",["선행처분이 당연무효여도 불가쟁력이 생기면 후행처분에서 주장할 수 없다","친일반민족행위자 결정을 통지받지 못한 유족도 독립유공자 배제결정에서 선행 결정의 하자를 주장할 수 없다","중개사무소 업무정지에 불가쟁력이 생겼다면, 정지기간 중 영업을 이유로 한 등록취소를 다투면서 업무정지의 위법을 주장할 수 없는 것이 원칙이다","보충역편입처분의 하자는 공익근무요원 소집처분에 승계된다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 무효인 하자는 언제나 주장할 수 있습니다.<\/span><span class=\"el\"><b>②<\/b> ✕ 수인한도를 넘고 예측할 수 없어 예외적으로 주장할 수 있습니다(2012두6964).<\/span><span class=\"el ok\"><b>③<\/b> ○ 별개의 효과이고 무효도 아니기 때문입니다(2017두40372).<\/span><span class=\"el\"><b>④<\/b> ✕ 별개의 처분이어서 승계되지 않습니다(2001두5422, 2025년 출제).<\/span>"],
+["<span class=\"tg\">2024 소방 17번 주제<\/span><br>행정행위의 하자에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["당연무효인 징계처분도 징계받은 사람이 받아들이면 하자가 치유된다","학교환경위생정화위원회의 심의를 빠뜨린 처분은 위법하다","권한 없는 기관이 한 무효인 처분을 취소할 권한은 그 처분을 한 기관에 있다","과세예고 통지 뒤 과세전적부심사의 기회를 주지 않고 한 과세처분은 원칙적으로 무효이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 무효는 치유되지 않습니다(88누8869).<\/span><span class=\"el\"><b>②<\/b> ○ 경미한 하자가 아니어서 취소사유가 됩니다(2006두15806).<\/span><span class=\"el\"><b>③<\/b> ○ 정당한 권한을 가진 기관이 아닙니다(84누463).<\/span><span class=\"el\"><b>④<\/b> ○ 2016두49228.<\/span>"],
+["<span class=\"tg\">2025 소방 11번 주제<\/span><br>직권취소와 철회에 대한 설명으로 옳은 것은? (판례에 의함)",["연금 지급결정을 취소한 것이 적법하면 이미 준 돈의 환수처분도 당연히 적법하다","거짓으로 받은 처분을 취소할 때에도 당사자의 불이익을 반드시 형량해야 한다","철회의 효과는 처분한 때로 거슬러 올라가는 것이 원칙이다","중대한 공익을 위해 필요하면 개별 법률에 근거가 없어도 적법한 처분을 철회할 수 있다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 따로 판단해야 합니다(2015두43971).<\/span><span class=\"el\"><b>②<\/b> ✕ 거짓이나 부정한 방법으로 받은 경우는 예외입니다(제18조 제2항 단서).<\/span><span class=\"el\"><b>③<\/b> ✕ 장래를 향해 생깁니다.<\/span><span class=\"el ok\"><b>④<\/b> ○ 행정기본법 제19조 제1항 제3호.<\/span>"],
+["<span class=\"tg\">2025 소방 11번 주제<\/span><br>취소의 범위와 효과에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["과세관청은 부과처분의 취소를 다시 취소하여 원래의 부과처분을 되살릴 수 있다","세금의 과오납이 부당이득이 되려면 과세처분이 무효이거나 취소되어야 한다","위법한 대집행이 끝난 뒤에는 미리 취소판결을 받지 않아도 손해배상을 청구할 수 있다","여러 운전면허를 가진 사람의 취소사유가 특정 면허에만 관한 것이면 그 면허만 취소하는 것이 원칙이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 새로 부과처분을 해야 합니다(94누7027).<\/span><span class=\"el\"><b>②<\/b> ○ 94다28000.<\/span><span class=\"el\"><b>③<\/b> ○ 72다337.<\/span><span class=\"el\"><b>④<\/b> ○ 2012두1891.<\/span>"]]};
 const KEY='adm_basic3';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -317,7 +352,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -362,7 +397,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

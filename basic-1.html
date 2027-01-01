@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>1. 법률유보와 행정입법</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①법률유보 심화</a><a href="#s2">②위임의 규칙</a><a href="#s3">③형식과 실질</a><a href="#s4">④행정규칙과 통제</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①법률유보 심화</a><a href="#s2">②위임의 규칙</a><a href="#s3">③형식과 실질</a><a href="#s4">④행정규칙과 통제</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -228,6 +235,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
+<!-- s6 -->
+<section id="s6" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="intro-7.html"><small>← 이전</small>입문 7. 행정의 실효성 확보수단</a><a class="nx" href="basic-2.html"><small>다음 →</small>기본 2. 일반원칙·법의 효력·신고</a></div>
@@ -272,7 +287,23 @@ const S={"s1":[["행정지도나 공법상 계약은 개별 법률의 근거가 
 ["행정입법의 통제에 대한 설명으로 틀린 것은?",["처분적 조례는 항고소송의 대상이 될 수 있다","추상적인 법령 자체의 무효확인을 구하는 소송은 원칙적으로 허용되지 않는다","행정입법부작위로 인한 국가배상은 인정될 여지가 없다","명령·규칙의 위법 여부는 재판의 전제가 된 때 심사한다"],
 2,"군법무관 보수 사건에서 배상책임이 인정되었습니다(2006다3561)."],
 ["조례에 대한 설명으로 옳은 것은?",["보육시설 종사자의 정년을 정하는 조례는 법률의 위임이 필요하다","자치사무에 관한 조례는 언제나 법률의 위임이 필요하다","세 번째 자녀 양육비 지원 조례는 법률의 개별 위임이 필요하다","벌칙을 정하는 조례는 위임 없이 만들 수 있다"],
-0,"권리 제한이라 위임이 필요합니다(2007추134). 양육비 지원은 수익적이라 불필요합니다(2006추38)."]]};
+0,"권리 제한이라 위임이 필요합니다(2007추134). 양육비 지원은 수익적이라 불필요합니다(2006추38)."]],
+"s6":[["<span class=\"tg\">2026 소방 1번 주제<\/span><br>법률유보의 원칙에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["인허가를 받을 수 없는 결격사유는 법률로 정해야 한다","법률의 위임이 없으면 시행령으로 국민의 권리·의무에 관한 새로운 내용을 정할 수 없다","국가공무원인 교원의 보수는 체계와 지급방법 같은 구체적 내용까지 모두 법률로 직접 정해야 한다","법률유보에서 요구하는 근거는 조직법이 아니라 작용법상의 근거이다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 행정기본법 제16조 제1항.<\/span><span class=\"el\"><b>②<\/b> ○ 위임명령은 위임받은 것만, 집행명령은 집행에 필요한 것만 정합니다.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 기본적인 사항만 법률로 정하면 되고 구체적 내용은 하위법령에 맡길 수 있습니다(2020두50966).<\/span><span class=\"el\"><b>④<\/b> ○ 업무 분장 규정만으로는 국민의 권리를 제한할 수 없습니다.<\/span>"],
+["<span class=\"tg\">2024 소방 7번 주제<\/span><br>본질적인 사항의 유보(의회유보)와 조례에 대한 설명으로 옳은 것은? (판례에 의함)",["주민의 권리를 제한하는 조례도 법률의 위임 없이 만들 수 있다","토지등소유자가 직접 정비사업을 시행할 때 필요한 동의 요건은 법률로 정해야 할 본질적 사항이다","텔레비전 수신료의 징수업무를 누구에게 맡길지는 반드시 국회가 직접 정해야 한다","조례에 위임할 때에도 시행령에 위임할 때처럼 구체적으로 범위를 정해야 한다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 권리 제한·의무 부과·벌칙은 법률의 위임이 필요합니다(지방자치법 제28조 제1항).<\/span><span class=\"el ok\"><b>②<\/b> ○ 동의 요건을 규약에 맡긴 것은 법률유보에 어긋난다고 보았습니다(헌재 2009헌바128).<\/span><span class=\"el\"><b>③<\/b> ✕ 수신료 '금액'은 본질적 사항이지만(헌재 98헌바70) 징수업무 위탁은 아닙니다(헌재 2006헌바70).<\/span><span class=\"el\"><b>④<\/b> ✕ 조례에는 포괄적인 위임으로 충분합니다.<\/span>"],
+["<span class=\"tg\">2026 소방 5번 주제<\/span><br>고시·훈령의 효력에 대한 설명으로 옳은 것은? (판례에 의함)",["법률이 시행규칙으로 정하도록 위임한 사항을 고시로 정했다면 그 고시에는 대외적 구속력이 없다","위임 근거가 없어 무효였던 법규명령은 나중에 근거가 생겨도 유효해질 수 없다","행정규칙에 따라 한 처분은 적법한 것으로 본다","국토교통부 훈령인 개발행위허가운영지침은 법원을 구속하는 법규명령이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 정해진 그릇에 담지 않았기 때문입니다(2010다72076).<\/span><span class=\"el\"><b>②<\/b> ✕ 위임 근거가 마련된 때부터는 유효합니다(93추83).<\/span><span class=\"el\"><b>③<\/b> ✕ 상위법령과 법의 일반원칙에 맞는지로 판단합니다(2020두43722).<\/span><span class=\"el\"><b>④<\/b> ✕ 세부 검토기준을 정한 행정규칙입니다(2020두43722).<\/span>"],
+["<span class=\"tg\">2024 소방 20번 주제<\/span><br>처분기준의 법적 성격에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["시행령에 정한 영업정지 기준은 법규명령이다","시외버스 사업계획변경의 기준을 정한 시행규칙은 대외적 구속력이 있다","청소년보호법 시행령에 정한 과징금 액수는 정액이 아니라 최고한도액이다","시행규칙에 정한 영업정지 기준은 법규명령이므로 이를 어긴 처분은 곧바로 위법하다"],
+3,"<span class=\"el\"><b>①<\/b> ○ 주택건설업자 영업정지 사건입니다(97누15418).<\/span><span class=\"el\"><b>②<\/b> ○ 제재기준이 아니라 인가기준입니다(2003두4355).<\/span><span class=\"el\"><b>③<\/b> ○ 99두5207.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 부령에 정한 제재기준은 내부 사무처리준칙입니다(2007두6946).<\/span>"],
+["<span class=\"tg\">2024 소방 20번 주제<\/span><br>행정입법의 통제에 대한 설명으로 옳은 것은? (판례에 의함)",["시행령을 만들지 않는 행정입법부작위는 부작위위법확인소송으로 다툰다","대법원이 시행령 조항을 위법하다고 판단하면 그 조항은 그때 폐지된다","법규명령이 집행행위 없이 직접 기본권을 침해하면 헌법소원의 대상이 될 수 있다","법원은 구체적 사건과 관계없이 시행령의 위법 여부를 심사할 수 있다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 대상이 아닙니다(91누11261). 다만 국가배상은 가능합니다(2006다3561).<\/span><span class=\"el\"><b>②<\/b> ✕ 그 사건에 적용하지 않을 뿐입니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ 법무사법 시행규칙 사건(헌재 89헌마178).<\/span><span class=\"el\"><b>④<\/b> ✕ 재판의 전제가 된 때에만 심사합니다(구체적 규범통제).<\/span>"],
+["<span class=\"tg\">2025 소방 4번 주제<\/span><br>행정기본법 제2조의 '법령등'에 대한 설명으로 옳은 것은?",["법령의 위임을 받아 중앙행정기관의 장이 정한 고시는 '법령'에 포함된다","지방자치단체의 조례는 '법령등'에 포함되지 않는다","위임 없이 만든 내부 훈령도 모두 '법령'에 포함된다","감사원규칙은 '법령'에 포함되지 않는다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 제2조 제1호 가목 3).<\/span><span class=\"el\"><b>②<\/b> ✕ 자치법규로서 포함됩니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 법령의 위임을 받은 것만 포함됩니다.<\/span><span class=\"el\"><b>④<\/b> ✕ 국회규칙·대법원규칙 등과 함께 포함됩니다.<\/span>"],
+["<span class=\"tg\">2026 소방 5번 주제<\/span><br>행정입법에 대한 설명으로 옳은 것을 모두 고른 것은? (판례에 의함)<span class=\"sts\"><span>ㄱ. 법률의 위임 없이 시행령에 둔 법외노조 통보 규정은 무효이다<\/span><span>ㄴ. 위법한 시행령에 근거한 처분은 언제나 당연무효이다<\/span><span>ㄷ. 상위법령에 어긋나는 행정규칙은 행정 내부에서도 효력이 없다<\/span><span>ㄹ. 재량준칙은 공표되기만 하면 행정청을 구속한다<\/span><\/span>",["ㄱ, ㄴ","ㄱ, ㄷ","ㄴ, ㄹ","ㄷ, ㄹ"],
+1,"<span class=\"el\"><b>ㄱ<\/b> ○ 기본권을 본질적으로 제한하는 사항입니다(2016두32992).<\/span><span class=\"el\"><b>ㄴ<\/b> ✕ 그 시행령을 무효로 선언한 대법원판결이 없던 때의 처분은 원칙적으로 취소사유입니다(2004두619).<\/span><span class=\"el\"><b>ㄷ<\/b> ○ 당연무효입니다(2013두20011).<\/span><span class=\"el\"><b>ㄹ<\/b> ✕ 되풀이 시행되어 관행이 이루어져야 합니다(2009두7967).<\/span>"],
+["위임명령과 집행명령에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["법률이 공법적 단체의 정관에 자치법적 사항을 위임할 때에는 포괄위임금지 원칙이 적용되지 않는다","상위법령이 개정되면 종전의 집행명령은 언제나 효력을 잃는다","위임받은 사항을 그대로 다시 하위법령에 위임하는 것은 허용되지 않는다","집행명령은 법률의 개별 위임이 없어도 만들 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 2006두14476.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 폐지가 아니라 개정에 그쳤고 내용이 모순되지 않으면 새 집행명령이 나올 때까지 유효합니다(88누6962).<\/span><span class=\"el\"><b>③<\/b> ○ 대강을 정하고 특정 사항의 범위를 정해 재위임하는 것은 됩니다.<\/span><span class=\"el\"><b>④<\/b> ○ 대신 새로운 권리·의무를 정할 수 없습니다.<\/span>"]]};
 const KEY='adm_basic1';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -313,7 +344,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -358,7 +389,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

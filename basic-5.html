@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>5. 행정절차·정보공개·개인정보·행정조사</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①행정절차법</a><a href="#s2">②송달·대리인·예고</a><a href="#s3">③정보공개법</a><a href="#s4">④개인정보 보호법</a><a href="#s5">⑤행정조사</a><a href="#s6">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①행정절차법</a><a href="#s2">②송달·대리인·예고</a><a href="#s3">③정보공개법</a><a href="#s4">④개인정보 보호법</a><a href="#s5">⑤행정조사</a><a href="#s6">최종점검</a><a href="#s7">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -236,6 +243,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s6" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s6">최종 점검 완료</label>
 </section>
+<!-- s7 -->
+<section id="s7" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s7" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s7">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-4.html"><small>← 이전</small>기본 4. 행정계획·공법상 계약·행정지도</a><a class="nx" href="basic-6.html"><small>다음 →</small>기본 6. 실효성 확보수단</a></div>
@@ -282,7 +297,27 @@ const S={"s1":[["신청에 대한 거부처분도 권익을 제한하는 처분�
 ["정보공개에 대한 판례로 옳은 것은?",["권리능력 없는 사단은 청구할 수 없다","청구가 거부되어도 별도의 이익이 없으면 소송할 수 없다","사립대학교는 공공기관에 해당한다","공공기관은 공개방법을 자유롭게 바꿀 수 있다"],
 2,"2004두2783."],
 ["행정절차법에 대한 설명으로 옳은 것은?",["청문은 언제나 당사자가 신청해야 한다","처분은 원칙적으로 문서로 한다","사전통지는 수익적 처분에도 필요하다","확약은 말로 할 수 있다"],
-1,"제24조 제1항."]]};
+1,"제24조 제1항."]],
+"s7":[["<span class=\"tg\">2024 소방 1번 주제<\/span><br>행정절차법상 처분의 신청과 처리에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["처리기간을 연장할 때에는 연장 사유와 처리 예정 기한을 지체 없이 신청인에게 알려야 한다","신청인은 신청서를 낸 뒤에는 그 내용을 바꾸거나 취하할 수 없다","처리기간은 필요하면 횟수에 제한 없이 연장할 수 있다","미리 공표하지 않은 처분기준을 적용했다면 그 사정만으로 처분이 취소된다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 제19조 제3항.<\/span><span class=\"el\"><b>②<\/b> ✕ 처분이 있기 전에는 원칙적으로 할 수 있습니다(제17조 제8항).<\/span><span class=\"el\"><b>③<\/b> ✕ 한 번만 연장할 수 있습니다(제19조 제2항).<\/span><span class=\"el\"><b>④<\/b> ✕ 그 사정만으로 취소사유가 되지는 않습니다(2018두45633).<\/span>"],
+["<span class=\"tg\">2026 소방 11번 주제<\/span><br>행정절차법상 당사자등과 대리인에 대한 설명으로 옳지 않은 것은?",["당사자등은 형제자매를 대리인으로 선임할 수 있다","대표자가 행정절차를 끝맺는 행위를 하려면 당사자등의 동의를 받아야 한다","법인이 아닌 사단이나 재단도 당사자등이 될 수 있다","대표자가 여러 명이면 행정청의 통지는 그중 한 명에게만 해도 효력이 있다"],
+3,"<span class=\"el\"><b>①<\/b> ○ 제12조 제1항 제1호.<\/span><span class=\"el\"><b>②<\/b> ○ 제11조 제4항 단서.<\/span><span class=\"el\"><b>③<\/b> ○ 제9조 제2호.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 통지는 대표자 모두에게 해야 합니다(제11조 제6항 단서).<\/span>"],
+["<span class=\"tg\">2025 소방 15번 주제<\/span><br>처분의 사전통지와 의견청취에 대한 설명으로 옳은 것은? (판례에 의함)",["직위해제처분을 할 때에도 행정절차법의 사전통지 규정이 적용된다","신청을 거부하는 처분도 원칙적으로 사전통지의 대상이다","고시로 불특정 다수의 권익을 제한할 때에도 상대방마다 의견제출 기회를 주어야 한다","별정직 공무원을 직권면직할 때에도 사전통지와 의견제출 기회를 주어야 한다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 적용되지 않습니다(2012두26180).<\/span><span class=\"el\"><b>②<\/b> ✕ 아직 권익이 주어지지 않아 대상이 아닙니다(2003두674).<\/span><span class=\"el\"><b>③<\/b> ✕ 성질상 줄 수 없는 경우입니다(2012두7745).<\/span><span class=\"el ok\"><b>④<\/b> ○ 성질상 절차를 거치기 곤란하거나 불필요한 경우가 아닙니다(2011두30687).<\/span>"],
+["청문과 이유제시에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["청문통지서가 반송되었다는 사정만으로 청문을 생략할 수는 없다","행정청이 상대방과 협약으로 청문을 하지 않기로 했다면 청문 없이 처분해도 된다","처분 과정을 종합해 상대방이 처분의 근거와 이유를 충분히 알 수 있었다면 처분서에 자세히 적지 않았어도 위법하지 않다","법령상 확정된 의무에 따라 퇴직연금을 환수할 때에는 의견제출 기회를 주지 않아도 된다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 2000두3337.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 협약으로 법령상 청문을 배제할 수 없습니다(2002두8350).<\/span><span class=\"el\"><b>③<\/b> ○ 2011두18571.<\/span><span class=\"el\"><b>④<\/b> ○ 99두5443.<\/span>"],
+["<span class=\"tg\">2025 소방 10번 주제<\/span><br>처분의 송달과 효력 발생에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["공고에 의한 송달은 공고한 날 효력이 생긴다","상대방이 다른 경로로 내용을 알게 되었더라도 고지되지 않은 처분은 효력이 생기지 않는다","보통우편으로 보냈다는 사실이 증명되면 도달한 것으로 추정된다","행정청은 상대방의 동의가 없어도 전자문서로 송달할 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 원칙적으로 공고일부터 14일이 지난 때입니다(제15조 제3항).<\/span><span class=\"el ok\"><b>②<\/b> ○ 2019두38656.<\/span><span class=\"el\"><b>③<\/b> ✕ 추정되지 않습니다(2000다25002).<\/span><span class=\"el\"><b>④<\/b> ✕ 송달받을 사람이 동의해야 합니다(행정절차법 제14조 제3항).<\/span>"],
+["<span class=\"tg\">2025 소방 14번 주제<\/span><br>정보공개에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["공공기관이 정보를 더 이상 가지고 있지 않다는 점은 공공기관이 증명해야 한다","공개 대상인 문서가 반드시 원본일 필요는 없다","공공기관이 청구인이 지정한 방법과 다른 방법으로 공개하기로 했다면 청구인은 이를 다툴 수 없다","사립대학교도 정보공개 의무가 있는 공공기관이다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 2003두12707.<\/span><span class=\"el\"><b>②<\/b> ○ 2006두3049.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 공개방법에 관한 일부 거부처분이므로 항고소송을 할 수 있습니다(2016두44674).<\/span><span class=\"el\"><b>④<\/b> ○ 국비 지원을 받는 범위로 한정되지 않습니다(2004두2783).<\/span>"],
+["<span class=\"tg\">2024 소방 21번 주제<\/span><br>정보공개 청구권에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["공공기관은 비공개 사유를 개괄적으로만 밝히면 된다","비공개 결정에 행정소송을 하려면 먼저 이의신청을 거쳐야 한다","국내에 일정한 주소를 두고 거주하는 외국인은 정보공개를 청구할 수 있다","오로지 담당공무원을 괴롭힐 목적임이 명백해도 청구는 받아들여야 한다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 몇 호의 사유인지 구체적으로 주장·증명해야 합니다(2001두8827).<\/span><span class=\"el\"><b>②<\/b> ✕ 거치지 않아도 됩니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ 정보공개법 시행령 제3조.<\/span><span class=\"el\"><b>④<\/b> ✕ 권리남용이어서 허용되지 않습니다(2014두9349).<\/span>"],
+["<span class=\"tg\">2026 소방 13번 주제<\/span><br>개인정보 보호법에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["정보주체는 통계작성을 위해 처리된 자신의 가명정보에 대해서도 열람을 요구할 수 있다","개인정보 단체소송을 하려면 법원의 허가를 받아야 한다","법을 위반해 손해를 입힌 개인정보처리자는 고의·과실이 없음을 입증해야 책임을 면한다","이미 공개된 개인정보도 개인정보자기결정권의 보호대상이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 가명정보에는 열람 요구 규정이 적용되지 않습니다(제28조의7).<\/span><span class=\"el\"><b>②<\/b> ○ 제54조, 제55조.<\/span><span class=\"el\"><b>③<\/b> ○ 제39조 제1항.<\/span><span class=\"el\"><b>④<\/b> ○ 2014다235080.<\/span>"],
+["<span class=\"tg\">2026 소방 14번 주제<\/span><br>행정조사에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["법령 위반에 관한 민원이 접수되면 수시조사를 할 수 있다","시료채취로 손실을 입은 사람에 대한 보상 규정은 없다","운전자의 동의도 영장도 없이 채혈한 결과로 운전면허를 취소해도 적법하다","세관이 우편물 통관검사로 성분을 분석하려면 압수·수색영장이 있어야 한다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 행정조사기본법 제7조 제4호.<\/span><span class=\"el\"><b>②<\/b> ✕ 행정기관의 장이 보상해야 합니다(제12조 제2항).<\/span><span class=\"el\"><b>③<\/b> ✕ 원칙적으로 위법합니다(2014두46850).<\/span><span class=\"el\"><b>④<\/b> ✕ 행정조사여서 원칙적으로 필요 없습니다(2013도7718).<\/span>"],
+["<span class=\"tg\">2025 소방 19번 주제<\/span><br>행정조사와 처분의 관계에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["위법한 중복 세무조사에 기초한 과세처분은 위법하다","세무조사결정은 내부 결정에 불과해 항고소송으로 다툴 수 없다","이미 조사한 사안도 새로운 증거를 확보하면 다시 조사할 수 있다","조사대상자의 자발적 협조를 얻으면 법령에 근거가 없어도 조사할 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 2004두12070.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 수인의무를 지우는 처분입니다(2009두23617).<\/span><span class=\"el\"><b>③<\/b> ○ 제15조 제1항 단서.<\/span><span class=\"el\"><b>④<\/b> ○ 행정조사기본법 제5조 단서.<\/span>"]]};
 const KEY='adm_basic5';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -323,7 +358,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -368,7 +403,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>7. 국가배상과 손실보상</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①공무원의 위법행위</a><a href="#s2">②누가 책임지나</a><a href="#s3">③영조물 책임</a><a href="#s4">④손실보상</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①공무원의 위법행위</a><a href="#s2">②누가 책임지나</a><a href="#s3">③영조물 책임</a><a href="#s4">④손실보상</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -228,6 +235,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
+<!-- s6 -->
+<section id="s6" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-6.html"><small>← 이전</small>기본 6. 실효성 확보수단</a><a class="nx" href="basic-8.html"><small>다음 →</small>기본 8. 행정심판·이의신청·재심사</a></div>
@@ -264,7 +279,23 @@ const S={"s1":[["행정처분이 항고소송에서 취소되면 담당 공무�
 ["소방활동과 손실보상에 대한 설명으로 옳은 것은?",["번지는 불을 막기 위한 인접 건물 강제처분은 보상 대상이 될 수 있다","불법주차 차량도 소방활동 중 파손되면 보상받는다","적법한 소방활동으로 인한 손실은 보상 대상이 아니다","보상청구권에는 시효가 없다"],
 0,"소방기본법 제25조 제2항의 처분은 보상 대상입니다."],
 ["이중배상금지 규정의 대상이 아닌 사람은?",["군무원","경찰공무원","소방공무원","예비군대원"],
-2,"국가배상법 제2조 제1항 단서에 없습니다."]]};
+2,"국가배상법 제2조 제1항 단서에 없습니다."]],
+"s6":[["<span class=\"tg\">2025 소방 21번 주제<\/span><br>국가배상법 제2조에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["처분이 항고소송에서 취소되면 담당 공무원의 과실이 추정된다","경찰관이 위험을 알고도 조치하지 않은 것이 현저히 불합리하면 위법하다","지방자치단체가 선정한 교통할아버지도 공무원에 해당한다","공익근무요원에게는 이중배상금지 규정이 적용되지 않는다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 취소되었다는 사실만으로 과실을 단정할 수 없습니다(99다70600).<\/span><span class=\"el\"><b>②<\/b> ○ 도로에 방치된 트랙터 사건입니다(98다16890).<\/span><span class=\"el\"><b>③<\/b> ○ 공무를 위탁받은 사람입니다(98다39060).<\/span><span class=\"el\"><b>④<\/b> ○ 군인에 해당하지 않습니다(97다4036).<\/span>"],
+["<span class=\"tg\">2025 소방 21번 주제<\/span><br>국가배상책임에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["신체 침해로 인한 국가배상청구권은 다른 사람에게 넘길 수 있다","경과실만 있는 공무원이 피해자에게 직접 배상했다면 국가에 구상할 수 있다","국회가 만든 법률이 위헌으로 결정되면 국가는 당연히 배상책임을 진다","외국인은 상호보증이 없어도 국가배상을 청구할 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 생명·신체 침해에 대한 청구권은 양도·압류할 수 없습니다(제4조).<\/span><span class=\"el ok\"><b>②<\/b> ○ 대신 갚아 준 셈입니다(2012다54478).<\/span><span class=\"el\"><b>③<\/b> ✕ 헌법의 문언에 명백히 어긋나는데도 입법한 것과 같은 특수한 경우에만 집니다(96다56115).<\/span><span class=\"el\"><b>④<\/b> ✕ 상호보증이 있어야 합니다(제7조).<\/span>"],
+["<span class=\"tg\">2024 소방 12번 주제<\/span><br>공무원의 과실과 배상책임자에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["해석이 확립되기 전, 평균적 공무원에게 그 이상을 기대하기 어려웠다면 과실로 보지 않는 것이 원칙이다","시장이 설치해 경찰청장에게 관리를 맡긴 신호기가 고장 나 사고가 나면 국가도 배상책임을 진다","법령의 해석이 확립된 뒤 담당자가 그와 다른 견해를 고집해 위법한 처분을 계속해도 과실은 없다","기관위임사무를 처리하게 한 경우 비용을 부담하는 지방자치단체도 배상책임을 질 수 있다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 2005다31828.<\/span><span class=\"el\"><b>②<\/b> ○ 99다11120.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 배상책임이 있습니다(2005다31828).<\/span><span class=\"el\"><b>④<\/b> ○ 비용부담자의 책임입니다(제6조 제1항).<\/span>"],
+["<span class=\"tg\">2026 소방 19번 주제<\/span><br>영조물의 설치·관리 하자에 대한 설명으로 옳은 것은? (판례에 의함)",["제방이 계획홍수위를 넘는 높이를 갖추었다면 특별한 사정이 없는 한 통상의 안전성을 갖춘 것이다","완전무결한 상태를 유지하지 못했다면 하자가 인정된다","도로에 제3자가 떨어뜨린 물건으로 사고가 나면 관리자는 언제나 책임진다","공사 중이어서 아직 일반인이 이용하지 않는 옹벽도 공공의 영조물이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 나중에 정한 시설기준의 여유고에 못 미친다는 것만으로 하자는 아닙니다(2001다48057).<\/span><span class=\"el\"><b>②<\/b> ✕ 통상 갖추어야 할 상대적 안전성을 기준으로 봅니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 예견하거나 피할 수 없었다면 책임이 없습니다(97다3194).<\/span><span class=\"el\"><b>④<\/b> ✕ 아닙니다(98다17381).<\/span>"],
+["<span class=\"tg\">2026 소방 20번 주제<\/span><br>손실보상의 쟁송에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["잔여지 수용청구를 받아들이지 않은 재결은 보상금증감소송으로 다툰다","수용재결에 대한 이의신청은 거치지 않아도 행정소송을 할 수 있다","농업손실을 입은 사람은 재결절차를 거치지 않고 바로 사업시행자에게 보상을 청구할 수 없다","세입자의 주거이전비 보상청구는 민사소송으로 한다"],
+3,"<span class=\"el\"><b>①<\/b> ○ 피고는 사업시행자입니다(2008두822).<\/span><span class=\"el\"><b>②<\/b> ○ 토지보상법 제85조 제1항.<\/span><span class=\"el\"><b>③<\/b> ○ 2009다43461.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 공법상 권리여서 행정소송으로 합니다(2007다8129).<\/span>"],
+["<span class=\"tg\">2025 소방 22번 주제<\/span><br>공용수용과 보상에 대한 설명으로 옳은 것은? (판례에 의함)",["사업인정을 할 때 사업시행자의 수행 의사와 능력은 고려하지 않는다","민간기업도 법률이 정하면 토지를 수용하는 주체가 될 수 있다","약사의 한약조제권은 보상이 필요한 재산권이다","이주대책 대상자는 법 규정만으로 바로 아파트 수분양권을 갖는다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 의사와 능력도 있어야 합니다(2009두1051).<\/span><span class=\"el ok\"><b>②<\/b> ○ 공공필요가 있으면 됩니다(헌재 2007헌바114).<\/span><span class=\"el\"><b>③<\/b> ✕ 헌법재판소는 재산권에 포함되지 않는다고 보았습니다.<\/span><span class=\"el\"><b>④<\/b> ✕ 사업시행자의 확인·결정이 있어야 생깁니다(92다35783).<\/span>"],
+["<span class=\"tg\">2024 소방 5번 주제<\/span><br>손실보상에 대한 설명으로 옳은 것은? (판례에 의함)",["대법원은 수용유사적 침해 이론에 따른 손실보상을 일반적으로 인정한다","이의신청을 거쳐 수용 자체를 다투려면 언제나 이의재결을 소송 대상으로 삼아야 한다","하천구역에 편입된 토지의 보상청구는 민사소송으로 한다","남은 땅을 종래의 목적대로 쓸 수 있더라도 가격이 떨어졌다면 잔여지 손실보상을 받을 수 있다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 이 이론을 채택해 보상을 인정한 것이 아닙니다(93다6409).<\/span><span class=\"el\"><b>②<\/b> ✕ 원칙적으로 수용재결이 대상입니다(2008두1504).<\/span><span class=\"el\"><b>③<\/b> ✕ 당사자소송입니다(2004다6207).<\/span><span class=\"el ok\"><b>④<\/b> ○ 2015두4044.<\/span>"],
+["[사례] 소방대장이 불이 번지는 것을 막으려고 아직 불붙지 않은 갑의 창고를 부쉈고, 출동로를 막은 을의 불법주차 차량도 밀어내다 파손했다. 옳은 것은?",["을도 차량 파손에 대해 손실보상을 받을 수 있다","갑의 보상청구권은 손실을 안 날부터 1년이 지나면 소멸한다","갑은 소방청장 또는 시·도지사에게 손실보상을 받을 수 있다","갑이 보상받으려면 소방대장의 과실을 증명해야 한다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 법령을 위반해 소방활동을 방해한 경우는 제외됩니다(제1항 제3호 단서).<\/span><span class=\"el\"><b>②<\/b> ✕ 안 날부터 3년, 발생한 날부터 5년입니다(제2항).<\/span><span class=\"el ok\"><b>③<\/b> ○ 소방기본법 제25조 제2항, 제49조의2 제1항 제3호.<\/span><span class=\"el\"><b>④<\/b> ✕ 적법한 행위에 대한 보상이어서 과실은 요건이 아닙니다.<\/span>"]]};
 const KEY='adm_basic7';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -305,7 +336,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -350,7 +381,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

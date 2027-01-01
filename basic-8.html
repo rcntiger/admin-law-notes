@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>8. 행정심판·이의신청·재심사</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①행정심판 청구</a><a href="#s2">②임시구제와 심리</a><a href="#s3">③재결</a><a href="#s4">④이의신청과 재심사</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①행정심판 청구</a><a href="#s2">②임시구제와 심리</a><a href="#s3">③재결</a><a href="#s4">④이의신청과 재심사</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -228,6 +235,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
+<!-- s6 -->
+<section id="s6" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-7.html"><small>← 이전</small>기본 7. 국가배상과 손실보상</a><a class="nx" href="basic-9.html"><small>다음 →</small>기본 9. 행정소송</a></div>
@@ -264,7 +279,23 @@ const S={"s1":[["처분이 있었던 날부터 1년 안이면 행정심판을 �
 ["행정심판 재결에 대한 설명으로 옳은 것은?",["기각재결에도 기속력이 있다","무효등확인심판에서도 사정재결을 할 수 있다","재결은 원칙적으로 60일 안에 해야 한다","원처분보다 불리한 재결도 가능하다"],
 2,"제45조."],
 ["행정기본법상 처분의 재심사에 대한 설명으로 옳은 것은?",["확정판결이 있어도 신청할 수 있다","처분이 있은 날부터 5년이 지나면 신청할 수 없다","안 날부터 90일 안에 신청해야 한다","처분을 유지한다는 결과에 대해 소송할 수 있다"],
-1,"제37조 제3항. 신청기간은 안 날부터 60일입니다."]]};
+1,"제37조 제3항. 신청기간은 안 날부터 60일입니다."]],
+"s6":[["<span class=\"tg\">2025 소방 23번 주제<\/span><br>행정심판의 고지에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["이해관계인이 요구하면 행정심판의 대상인지 등을 지체 없이 알려 주어야 한다","청구기간을 실제보다 길게 알렸다면 그 기간 안에 한 심판청구는 적법하다","청구기간을 길게 잘못 알린 경우의 특례가 행정소송의 제소기간에 당연히 적용되지는 않는다","행정심판을 청구할 수 있다는 사실을 알리지 않은 처분은 그 자체로 위법하다"],
+3,"<span class=\"el\"><b>①<\/b> ○ 제58조 제2항.<\/span><span class=\"el\"><b>②<\/b> ○ 행정심판법 제27조 제5항.<\/span><span class=\"el\"><b>③<\/b> ○ 2000두6916.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 청구기간이 늘어날 뿐 처분이 위법해지지는 않습니다(87누529).<\/span>"],
+["<span class=\"tg\">2024 소방 25번 주제<\/span><br>행정심판의 청구에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["부작위에 대한 의무이행심판은 90일 안에 청구해야 한다","제목이 '진정서'여도 처분의 시정을 구하는 내용이면 행정심판청구로 볼 수 있다","대통령의 처분도 원칙적으로 행정심판의 대상이다","대표자가 정해진 비법인 사단이라도 자기 이름으로 심판을 청구할 수 없다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 기간 제한이 없습니다(제27조 제7항).<\/span><span class=\"el ok\"><b>②<\/b> ○ 98두2621.<\/span><span class=\"el\"><b>③<\/b> ✕ 다른 법률에 규정이 없으면 대상이 아닙니다(제3조 제2항).<\/span><span class=\"el\"><b>④<\/b> ✕ 할 수 있습니다(제14조).<\/span>"],
+["<span class=\"tg\">2026 소방 21번 주제<\/span><br>재결의 이행을 확보하는 수단에 대한 설명으로 옳지 않은 것은?",["거부처분을 취소하는 재결을 행정청이 따르지 않으면 위원회가 직접 처분할 수 있다","처분의 성질 때문에 위원회가 직접 처분할 수 없는 경우에는 하지 않아도 된다","청구인은 간접강제 결정에 불복해 행정소송을 낼 수 있다","처분명령재결을 따르지 않는 행정청에도 간접강제를 할 수 있다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 직접 처분은 처분명령재결을 따르지 않을 때 합니다(제50조 제1항). 이 경우는 간접강제를 씁니다.<\/span><span class=\"el\"><b>②<\/b> ○ 제50조 제1항 단서.<\/span><span class=\"el\"><b>③<\/b> ○ 제50조의2 제4항.<\/span><span class=\"el\"><b>④<\/b> ○ 제50조의2 제1항.<\/span>"],
+["<span class=\"tg\">2026 소방 21번 주제<\/span><br>재결의 효력에 대한 설명으로 옳은 것은? (판례에 의함)",["제3자의 청구로 허가가 취소되는 재결이 나오면 허가를 받았던 사람은 다툴 방법이 없다","재결이 확정되면 법원도 그와 다른 판단을 할 수 없다","재결의 기속력은 주문과 그 전제가 된 구체적 위법사유의 판단에 미친다","재결취소소송에서 재결 자체의 고유한 위법이 없으면 법원은 소를 각하한다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 재결 고유의 하자를 이유로 재결취소소송을 할 수 있습니다(96누10911).<\/span><span class=\"el\"><b>②<\/b> ✕ 재결에는 기판력이 없습니다(2013다6759).<\/span><span class=\"el ok\"><b>③<\/b> ○ 2003두7705.<\/span><span class=\"el\"><b>④<\/b> ✕ 기각합니다(93누16901).<\/span>"],
+["<span class=\"tg\">2025 소방 23번 주제<\/span><br>행정심판의 재결에 대한 설명으로 옳지 않은 것은?",["위원회는 심리 결과 위반이 중하다고 보면 원처분보다 무거운 처분으로 바꿀 수 있다","사정재결을 할 때에는 주문에 처분이 위법하거나 부당함을 밝혀야 한다","재결은 심판청구서를 받은 날부터 60일 안에 하고, 부득이하면 30일을 연장할 수 있다","무효등확인심판에서는 사정재결을 할 수 없다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 불이익변경이 금지됩니다(제47조 제2항).<\/span><span class=\"el\"><b>②<\/b> ○ 제44조 제1항.<\/span><span class=\"el\"><b>③<\/b> ○ 제45조 제1항.<\/span><span class=\"el\"><b>④<\/b> ○ 제44조 제3항.<\/span>"],
+["행정심판의 집행정지와 임시처분에 대한 설명으로 옳은 것은?",["행정심판의 집행정지는 '회복하기 어려운 손해'를 요건으로 한다","임시처분은 집행정지로 목적을 달성할 수 있으면 허용되지 않는다","행정심판을 청구하면 처분의 집행이 자동으로 정지된다","행정소송법에도 임시처분 제도가 있다"],
+1,"<span class=\"el\"><b>①<\/b> ✕ '중대한 손해'입니다(제30조 제2항). 회복하기 어려운 손해는 행정소송의 요건입니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ 제31조 제3항.<\/span><span class=\"el\"><b>③<\/b> ✕ 정지되지 않습니다(제30조 제1항).<\/span><span class=\"el\"><b>④<\/b> ✕ 행정심판에만 있습니다.<\/span>"],
+["행정기본법상 이의신청에 대한 설명으로 옳지 않은 것은?",["이의신청 결과를 통지받은 뒤 소송을 하려면 통지받은 날부터 90일 안에 해야 한다","이의신청은 처분을 받은 날부터 30일 안에 한다","이의신청을 하면 그 결과가 나올 때까지 행정소송을 낼 수 없다","이의신청으로 처분이 변경되었다면 변경된 처분을 대상으로 다툰다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 제36조 제4항.<\/span><span class=\"el\"><b>②<\/b> ○ 제36조 제1항.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 이의신청과 관계없이 낼 수 있습니다(제36조 제3항).<\/span><span class=\"el\"><b>④<\/b> ○ 2025년 개정으로 명시되었습니다(제36조 제4항).<\/span>"],
+["행정기본법상 처분의 재심사에 대한 설명으로 옳은 것은?",["재심사 결과 처분을 유지한다는 결정은 취소소송으로 다툴 수 있다","재심사는 사유를 안 날부터 90일 안에 신청해야 한다","영업정지처분도 새로운 증거가 나오면 재심사를 신청할 수 있다","처분에 대한 법원의 확정판결이 있으면 재심사를 신청할 수 없다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 불복할 수 없습니다(제5항).<\/span><span class=\"el\"><b>②<\/b> ✕ 60일입니다. 처분이 있은 날부터 5년이 지나면 할 수 없습니다(제3항).<\/span><span class=\"el\"><b>③<\/b> ✕ 제재처분은 제외됩니다.<\/span><span class=\"el ok\"><b>④<\/b> ○ 제37조 제1항.<\/span>"]]};
 const KEY='adm_basic8';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -305,7 +336,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -350,7 +381,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

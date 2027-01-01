@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>2. 일반원칙·법의 효력·신고</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①평등·비례·자기구속</a><a href="#s2">②신뢰보호</a><a href="#s3">③부당결부금지</a><a href="#s4">④법 적용의 시점</a><a href="#s5">⑤신고</a><a href="#s6">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①평등·비례·자기구속</a><a href="#s2">②신뢰보호</a><a href="#s3">③부당결부금지</a><a href="#s4">④법 적용의 시점</a><a href="#s5">⑤신고</a><a href="#s6">최종점검</a><a href="#s7">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -236,6 +243,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s6" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s6">최종 점검 완료</label>
 </section>
+<!-- s7 -->
+<section id="s7" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s7" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s7">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-1.html"><small>← 이전</small>기본 1. 법률유보와 행정입법</a><a class="nx" href="basic-3.html"><small>다음 →</small>기본 3. 행정행위</a></div>
@@ -272,7 +287,23 @@ const S={"s1":[["재량준칙이 공표되기만 하면 아직 시행된 적이 
 ["행정기본법상 기간 계산으로 틀린 것은?",["공포 후 일정 기간이 지나 시행하는 경우 공포한 날을 첫날에 산입한다","영업정지 기간은 첫날을 산입한다","공포한 날부터 시행하는 법령은 공포한 날이 시행일이다","행정에 관한 나이는 원칙적으로 만 나이로 계산한다"],
 0,"산입하지 않습니다(제7조 제2호)."],
 ["신고에 대한 판례로 틀린 것은?",["영업자 지위승계신고 수리 시 종전 영업자에게 사전통지가 필요하다","수리를 요하는 신고는 신고서가 도달한 때 효력이 생긴다","건축신고 반려행위는 처분이다","전입신고의 심사 대상은 거주 목적 여부에 한정된다"],
-1,"수리해야 효력이 생깁니다."]]};
+1,"수리해야 효력이 생깁니다."]],
+"s7":[["<span class=\"tg\">2026 소방 2번 주제<\/span><br>신뢰보호의 원칙에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["행정청이 주민등록번호와 주민등록증을 부여했더라도 대한민국 국적에 관한 공적 견해표명은 아니다","폐기물처리업 사업계획 적정통보는 국토이용계획 변경신청을 승인하겠다는 견해표명이 아니다","도시계획 담당 과장과 국장이 완충녹지를 해제해 환매하겠다고 약속했다면, 이를 믿고 땅을 판 사람의 해제신청을 거부한 처분은 위법하다","견해를 표명한 뒤 사정이 변경되었다면 특별한 사정이 없는 한 그에 반하는 처분을 해도 신뢰보호에 어긋나지 않는다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 공적 견해표명으로 보았습니다(2022두60011).<\/span><span class=\"el\"><b>②<\/b> ○ 두 제도의 취지와 심사 사항이 다릅니다(2004두8828).<\/span><span class=\"el\"><b>③<\/b> ○ 2008두6127.<\/span><span class=\"el\"><b>④<\/b> ○ 2018두34732.<\/span>"],
+["<span class=\"tg\">2024 소방 6번 주제<\/span><br>신뢰보호의 요건에 대한 설명으로 옳은 것은? (판례에 의함)",["견해표명은 그 처분의 권한이 있는 기관이 해야만 인정된다","헌법재판소의 위헌결정도 개인에 대한 공적 견해표명이다","비과세 관행이 성립하려면 과세할 수 있음을 알면서도 특별한 사정 때문에 과세하지 않는다는 의사가 있어야 한다","귀책사유는 신청을 맡은 건축사를 빼고 건축주 본인만 기준으로 판단한다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 형식적 권한분장이 아니라 지위와 경위를 보고 실질로 판단합니다.<\/span><span class=\"el\"><b>②<\/b> ✕ 신뢰의 대상이 아닙니다(2002두11233).<\/span><span class=\"el ok\"><b>③<\/b> ○ 오랫동안 과세하지 않은 사실만으로는 부족합니다(2001두7855).<\/span><span class=\"el\"><b>④<\/b> ✕ 신청을 위임받은 사람 등 관계자 모두를 기준으로 합니다(2001두1512).<\/span>"],
+["<span class=\"tg\">2025 소방 15번 주제<\/span><br>행정법의 일반원칙에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["재량준칙이 공표된 것만으로는 자기구속을 주장할 수 없다","위법한 처분이라도 여러 차례 반복되었다면 행정청은 그 관행에 구속된다","건강보험공단이 사실혼 배우자는 피부양자로 인정하면서 동성 동반자만 제외한 것은 평등원칙에 어긋난다","회분함량이 기준을 0.5% 넘은 수입 녹용 전부를 폐기·반송하게 한 지시는 재량권 일탈·남용이 아니다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 되풀이 시행된 관행이 필요합니다(2009두7967).<\/span><span class=\"el ok\"><b>②<\/b> ✕ 위법한 관행에는 자기구속력이 없습니다(2008두13132).<\/span><span class=\"el\"><b>③<\/b> ○ 2023두36800 전원합의체.<\/span><span class=\"el\"><b>④<\/b> ○ 2004두3854.<\/span>"],
+["<span class=\"tg\">2026 소방 3번 주제<\/span><br>행정기본법상 법 적용의 기준으로 옳은 것은?",["새 법령은 아직 끝나지 않고 계속 중인 사실에도 적용할 수 없다","위반행위 뒤에 제재기준이 무거워졌다면 바뀐 법령을 적용한다","신청에 따른 처분은 원칙적으로 신청 당시의 법령에 따른다","법령을 위반했는지와 그에 대한 제재는 원칙적으로 위반행위 당시의 법령에 따른다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 이미 완성·종결된 사실에만 적용이 막힙니다(제14조 제1항).<\/span><span class=\"el\"><b>②<\/b> ✕ 가벼워진 경우에만 바뀐 법령을 적용합니다(제14조 제3항 단서).<\/span><span class=\"el\"><b>③<\/b> ✕ 처분 당시의 법령입니다(제14조 제2항).<\/span><span class=\"el ok\"><b>④<\/b> ○ 제14조 제3항 본문.<\/span>"],
+["<span class=\"tg\">2025 소방 4번 주제<\/span><br>행정기본법상 기간과 나이의 계산에 대한 설명으로 옳지 않은 것은?",["시행일을 정하는 기간의 말일이 공휴일이어도 기간은 그날 끝난다","행정에 관한 나이는 출생일을 넣어 만 나이로 계산한다","공포한 날부터 일정 기간이 지난 날부터 시행하는 법령은 공포한 날을 첫날에 넣어 계산한다","영업정지처럼 권익이 제한되는 기간은 첫날을 넣어 계산하는 것이 원칙이다"],
+2,"<span class=\"el\"><b>①<\/b> ○ 제7조 제3호.<\/span><span class=\"el\"><b>②<\/b> ○ 제7조의2.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 넣지 않습니다(제7조 제2호).<\/span><span class=\"el\"><b>④<\/b> ○ 제6조 제2항 제1호. 국민에게 불리하면 예외입니다.<\/span>"],
+["<span class=\"tg\">2026 소방 4번 주제<\/span><br>신고에 대한 설명으로 옳은 것은? (판례에 의함)",["원격평생교육 신고가 형식적 요건을 갖추었다면 교육 내용이 공익에 맞지 않는다는 이유로 수리를 거부할 수 없다","악취배출시설 설치·운영신고에 대해 관할청은 수리 여부를 심사할 권한이 없다","다른 인허가가 의제되는 건축신고도 접수되면 바로 효력이 생긴다","납골당설치 신고는 신고필증을 받아야 효력이 생긴다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 2005두11784.<\/span><span class=\"el\"><b>②<\/b> ✕ 악취방지계획의 적정성을 심사할 수 있습니다(2020두40327).<\/span><span class=\"el\"><b>③<\/b> ✕ 실체 요건을 심사해 수리해야 하는 신고입니다(2010두14954).<\/span><span class=\"el\"><b>④<\/b> ✕ 수리를 요하는 신고이지만 신고필증 교부는 필요 없습니다(2009두6766).<\/span>"],
+["<span class=\"tg\">2025 소방 3번 주제<\/span><br>신고에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["학교환경위생정화구역 안의 당구장은 학교보건법의 요건도 갖추어야 적법하게 신고할 수 있다","적법하게 신고했더라도 수리가 거부되었다면 영업한 사람은 무신고 영업으로 처벌된다","영업자지위승계신고를 수리할 때에는 종전 영업자에게 사전통지를 해야 한다","법률에 신고의 수리가 필요하다고 명시되어 있으면 행정청이 수리해야 효력이 생긴다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 90누8350.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 수리를 요하지 않는 신고는 적법하게 신고했다면 수리가 거부되어도 무신고 영업이 아닙니다(97도3121).<\/span><span class=\"el\"><b>③<\/b> ○ 수리로 지위를 잃는 사람이기 때문입니다(2001두7015).<\/span><span class=\"el\"><b>④<\/b> ○ 행정기본법 제34조.<\/span>"],
+["<span class=\"tg\">2026 소방 4번 주제<\/span><br>신청의 보완과 거부에 대한 설명으로 옳은 것은? (판례에 의함)",["소방서장의 부동의로 건축허가가 거부되면 부동의 자체를 취소소송으로 다투어야 한다","신청서류에 흠이 있으면 보완을 요구하지 않고 되돌려 보낼 수 있다","실질적 요건의 흠도 그 정도를 가리지 않고 모두 보완 요구의 대상이다","소방시설에 관한 흠을 보완할 수 있는데도 보완을 요구하지 않고 바로 건축허가를 거부한 것은 위법하다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 건축불허가처분을 다투는 소송에서 부동의 사유도 함께 다툽니다(2003두6573).<\/span><span class=\"el\"><b>②<\/b> ✕ 상당한 기간을 정해 지체 없이 보완을 요구해야 합니다(행정절차법 제17조 제5항).<\/span><span class=\"el\"><b>③<\/b> ✕ 실질적 요건은 단순한 착오나 일시적 사정에 의한 경우 등으로 한정됩니다.<\/span><span class=\"el ok\"><b>④<\/b> ○ 재량권의 범위를 벗어난 것입니다(2003두6573).<\/span>"]]};
 const KEY='adm_basic2';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -313,7 +344,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -358,7 +389,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];

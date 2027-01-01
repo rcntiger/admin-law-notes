@@ -125,6 +125,13 @@ body[data-r="7"] .q.okd{display:none}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
 
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
 .upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
 .upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
 .ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
@@ -158,7 +165,7 @@ html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card secti
 html[data-m="tab"] section:not(.fin)>*{grid-column:1}
 html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
 html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
-html[data-m="tab"] .quiz.final{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
 html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 }
 .seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -182,7 +189,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">심화</span><h1>1. 이름에 속지 않기: 형식과 실질</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①처분인가 아닌가</a><a href="#s2">②이름과 실질이 다른 것들</a><a href="#s3">③반대로 가는 쌍</a><a href="#s4">④공정력 논쟁</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①처분인가 아닌가</a><a href="#s2">②이름과 실질이 다른 것들</a><a href="#s3">③반대로 가는 쌍</a><a href="#s4">④공정력 논쟁</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -228,6 +235,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
+<!-- s6 -->
+<section id="s6" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
+</section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
 </main>
 <div class="pn"><a href="basic-9.html"><small>← 이전</small>기본 9. 행정소송</a><a class="nx" href="adv-2.html"><small>다음 →</small>심화 2. 사례로 묶어 풀기</a></div>
@@ -256,7 +271,23 @@ const S={"s1":[["의료기관 표시판의 글자 크기를 제한하는 시행�
 ["이름과 강학상 성질의 연결이 옳은 것은?",["재건축조합설립인가 – 특허","토지거래허가 – 특허","도로점용허가 – 허가","운전면허 – 특허"],
 0,"2008다60568."],
 ["옳지 않은 것은?",["기각판결에도 기판력이 있다","직권취소의 효과는 원칙적으로 장래를 향한다","시행규칙의 인가기준은 법규명령이다","경과실만 있는 공무원 개인은 배상책임이 없다"],
-1,"원칙적으로 소급합니다(행정기본법 제18조 제1항)."]]};
+1,"원칙적으로 소급합니다(행정기본법 제18조 제1항)."]],
+"s6":[["<span class=\"tg\">2025 소방 7번 주제<\/span><br>항고소송의 대상이 되는 처분을 모두 고른 것은? (판례에 의함)<span class=\"sts\"><span>ㄱ. 병무청장의 병역의무 기피자 인적사항 공개결정<\/span><span>ㄴ. 수도의 단수처분<\/span><span>ㄷ. 군의관의 신체등위판정<\/span><span>ㄹ. 세무조사결정<\/span><span>ㅁ. 도로교통법상 통고처분<\/span><\/span>",["ㄱ, ㄴ, ㄷ","ㄱ, ㄴ, ㄹ","ㄴ, ㄹ, ㅁ","ㄷ, ㄹ, ㅁ"],
+1,"<span class=\"el\"><b>ㄱ<\/b> ○ 2018두49130.<\/span><span class=\"el\"><b>ㄴ<\/b> ○ 79누218.<\/span><span class=\"el\"><b>ㄷ<\/b> ✕ 그에 따른 병역처분이 대상입니다(93누3356).<\/span><span class=\"el\"><b>ㄹ<\/b> ○ 2009두23617.<\/span><span class=\"el\"><b>ㅁ<\/b> ✕ 별도의 불복절차가 있습니다(95누4674).<\/span>"],
+["<span class=\"tg\">2026 소방 8번 주제<\/span><br>처분성에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["과징금 감면신청에 대한 감면불인정 통지는 행정규칙에 근거했더라도 처분이다","근로복지공단의 개별 사업장 사업종류 변경결정은 보험료 부과를 위한 내부 준비행위여서 처분이 아니다","내부전산망에 입력했을 뿐 당사자에게 알리지 않은 입국금지결정은 처분이 아니다","처분인지 분명하지 않으면 상대방의 인식가능성과 예측가능성을 중요하게 고려한다"],
+1,"<span class=\"el\"><b>①<\/b> ○ 2010두3541.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 처분입니다(2019두61137).<\/span><span class=\"el\"><b>③<\/b> ○ 외부에 표시되지 않아 처분이 성립하지 않습니다(2017두38874).<\/span><span class=\"el\"><b>④<\/b> ○ 2019두61137.<\/span>"],
+["<span class=\"tg\">2025 소방 9번 주제<\/span><br>법조문의 이름과 강학상 성질을 바르게 연결한 것은? (판례에 의함)",["행정재산 사용·수익허가 – 사법상 계약","토지거래계약허가 – 인가","체류자격 변경허가 – 확인","재단법인 정관변경 허가 – 허가"],
+1,"<span class=\"el\"><b>①<\/b> 특허에 해당하는 처분입니다(99두509).<\/span><span class=\"el ok\"><b>②<\/b> 계약의 효력을 완성시킵니다(90다12243).<\/span><span class=\"el\"><b>③<\/b> 권한을 새로 주는 설권적 처분이고 재량행위입니다(2015두48846).<\/span><span class=\"el\"><b>④<\/b> 인가입니다(95누4810).<\/span>"],
+["무효와 취소의 구별에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["무효인 과세처분이라도 민사법원은 취소판결이 없으면 세금을 돌려주라고 판결할 수 없다","무효선언을 구하는 의미의 취소소송도 제소기간을 지켜야 한다","과세의 근거 법률이 위헌으로 결정된 뒤에 하는 체납처분은 당연무효이다","처분을 한 뒤에 근거 법률이 위헌으로 결정되면 그 사유는 원칙적으로 취소사유이다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 무효라면 민사법원이 바로 판단해 부당이득 반환을 명할 수 있습니다.<\/span><span class=\"el\"><b>②<\/b> ○ 형식이 취소소송이기 때문입니다.<\/span><span class=\"el\"><b>③<\/b> ○ 2010두10907.<\/span><span class=\"el\"><b>④<\/b> ○ 처분 당시에는 하자가 명백하지 않았습니다(92누9463).<\/span>"],
+["<span class=\"tg\">2026 소방 23번 주제<\/span><br>기속력과 기판력에 대한 설명으로 옳은 것은? (판례에 의함)",["기각판결에도 기속력이 있어 행정청은 그 처분을 직권으로 취소할 수 없다","행정심판 재결이 확정되면 기판력이 생긴다","취소소송에서 패소가 확정되면 그 기판력은 같은 처분의 무효확인소송에도 미친다","변론종결 전에 있던 같은 사유로 다시 한 거부처분은 취소사유가 있을 뿐이다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 기속력은 인용판결에만 있습니다.<\/span><span class=\"el\"><b>②<\/b> ✕ 생기지 않습니다(2013다6759).<\/span><span class=\"el ok\"><b>③<\/b> ○ 98다10854.<\/span><span class=\"el\"><b>④<\/b> ✕ 확정판결에 저촉되어 당연무효입니다(90누3560).<\/span>"],
+["공정력과 선결문제에 대한 설명으로 옳은 것을 모두 고른 것은? (판례에 의함)<span class=\"sts\"><span>ㄱ. 위법한 처분으로 손해를 입은 사람은 취소판결을 받지 않아도 국가배상을 청구할 수 있다<\/span><span>ㄴ. 과세처분에 취소사유만 있어도 민사법원은 바로 부당이득 반환을 명할 수 있다<\/span><span>ㄷ. 말로 한 소방 시정명령이 무효라면 형사법원은 명령 위반죄로 처벌할 수 없다<\/span><span>ㄹ. 나이를 속여 받은 운전면허라도 취소되기 전의 운전은 무면허운전이 아니다<\/span><\/span>",["ㄱ, ㄴ","ㄴ, ㄷ","ㄱ, ㄴ, ㄹ","ㄱ, ㄷ, ㄹ"],
+3,"<span class=\"el\"><b>ㄱ<\/b> ○ 72다337.<\/span><span class=\"el\"><b>ㄴ<\/b> ✕ 취소되기 전까지는 유효합니다(94다28000).<\/span><span class=\"el\"><b>ㄷ<\/b> ○ 2011도11109.<\/span><span class=\"el\"><b>ㄹ<\/b> ○ 80도2646.<\/span>"],
+["<span class=\"tg\">2026 소방 17번 주제<\/span><br>일부취소에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["영업정지 기간이 지나치게 길면 법원은 적정한 기간을 넘는 부분만 취소할 수 있다","처분사유 일부가 인정되지 않아도 나머지 사유로 처분이 정당하면 처분을 취소하지 않는다","비공개 사유가 있는 부분과 없는 부분을 나눌 수 있으면 정보공개거부처분의 일부만 취소할 수 있다","과징금이 법정 최고한도액을 넘었다면 과징금 부과처분 전부를 취소한다"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 기간을 정하는 것은 행정청의 재량이므로 전부를 취소해야 합니다.<\/span><span class=\"el\"><b>②<\/b> ○ 2003두1264.<\/span><span class=\"el\"><b>③<\/b> ○ 2003두12707.<\/span><span class=\"el\"><b>④<\/b> ○ 98두2270.<\/span>"],
+["<span class=\"tg\">2024 소방 16번 주제<\/span><br>절차의 하자에 대한 설명으로 옳은 것은? (판례에 의함)",["환경영향평가를 거쳤어도 내용이 다소 부실하면 승인처분은 당연히 위법하다","이유제시의 흠은 소송이 진행되는 동안 언제든지 보완해 치유할 수 있다","사전통지를 하지 않은 침해적 처분은 당연무효이다","절차 위반으로 취소된 뒤 절차를 갖추어 같은 내용으로 다시 처분해도 기속력에 어긋나지 않는다"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 평가를 안 한 것과 다름없을 정도가 아니면 당연히 위법하지는 않습니다(2003두12073).<\/span><span class=\"el\"><b>②<\/b> ✕ 불복 여부를 정하고 불복신청을 하는 데 지장이 없는 때까지 해야 합니다(82누420).<\/span><span class=\"el\"><b>③<\/b> ✕ 원칙적으로 취소사유입니다(99두5870).<\/span><span class=\"el ok\"><b>④<\/b> ○ 판결에서 지적한 위법사유를 보완한 새 처분입니다(97두22).<\/span>"]]};
 const KEY='adm_adv1';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -297,7 +328,7 @@ const C7=[...document.querySelectorAll('.chk')].map(lb=>{
     const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
     if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
@@ -342,7 +373,7 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7,body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];
