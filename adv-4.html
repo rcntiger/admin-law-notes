@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>실전 모의고사 25문항 · 행정법총론 심화</title>
-<meta name="claude:search" content="소방 공채 행정법총론 심화 단계 학습노트. 실전 모의고사 25문항 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
+<title>실전 모의고사 1회 · 행정법총론 심화</title>
+<meta name="claude:search" content="소방 공채 행정법총론 심화 단계 학습노트. 실전 모의고사 1회 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
 <style>
 
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--sub:#5b6475;--line:#e3e6ec;--acc:#c2255c;--acc2:#1c7ed6;--mn:#fff4e6;--mnb:#ffa94d;--ok:#2f9e44;--trap:#fff5f5;--trapb:#fa5252;--hl:#fff3bf;--dim:#b4bac5}
@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -187,13 +195,13 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </head>
 <body>
 <header>
-  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">심화</span><h1>4. 실전 모의고사 25문항</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
+  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">심화</span><h1>4. 실전 모의고사 1회</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
   <nav id="nav"><a href="#s1">1~8번</a><a href="#s2">9~16번</a><a href="#s3">17~25번</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
-<div class="part">2026 소방 공채의 단원별 출제 순서에 맞춰 직접 만든 문제 · 권장 25분<br><b id=tot></b></div>
+<div class="part">2026 소방 공채의 단원별 출제 순서에 맞춰 직접 만든 문제 · 짧은 보기 · 권장 25분<br><b id=tot></b></div>
 
 <!-- s1 -->
 <section id="s1" class="fin" data-nav="1~8번">
@@ -219,9 +227,9 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s3" data-title="17~25번"></div>
 <label class="chk"><input type="checkbox" data-k="s3">최종 점검 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
-<div class="pn"><a href="adv-3.html"><small>← 이전</small>심화 3. 숫자·기간 총정리</a><a class="nx" href="index.html"><small>완주!</small>목차로</a></div>
+<div class="pn"><a href="adv-3.html"><small>← 이전</small>심화 3. 숫자·기간 총정리</a><a class="nx" href="adv-5.html"><small>다음 →</small>심화 5. 실전 모의고사 2회</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
 const S={"s1":[["1. 법률유보에 대한 설명으로 옳지 않은 것은?",["공법상 계약에도 법률유보가 그대로 적용된다","법률유보의 법률은 작용규범을 의미한다","본질적인 사항은 국회가 스스로 정해야 한다","법률에 근거한 위임입법으로도 기본권을 제한할 수 있다"],

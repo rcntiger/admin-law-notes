@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①쟁송 기간">
 <h2><span class="n">1</span>안 날, 있은 날</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>취소소송</td><td>안 날 <b>90일</b> / 있은 날 <b>1년</b></td></tr><tr><td>취소심판</td><td>안 날 <b>90일</b> / 있었던 날 <b>180일</b></td></tr><tr><td>행정심판을 거친 취소소송</td><td>재결서 정본 송달일부터 <b>90일</b></td></tr><tr><td>이의신청(행정기본법)</td><td>처분받은 날부터 <b>30일</b></td></tr><tr><td>이의신청 처리</td><td><b>14일</b> + 10일</td></tr><tr><td>이의신청 결과 뒤 심판·소송</td><td><b>90일</b></td></tr><tr><td>처분 재심사 신청</td><td>안 날 <b>60일</b> / 처분일 <b>5년</b></td></tr><tr><td>재심사 결과 통지</td><td><b>90일</b>(합의제 180일)</td></tr><tr><td>행정심판 재결</td><td><b>60일</b> + 30일</td></tr><tr><td>처분변경으로 인한 소 변경</td><td>안 날부터 <b>60일</b></td></tr><tr><td>제3자 재심청구</td><td>안 날 <b>30일</b> / 확정일 <b>1년</b></td></tr><tr><td>토지보상 이의신청 / 소송</td><td><b>30일</b> / 재결 90일, 이의재결 60일</td></tr></table></div><div class="mn"><div class="t">"심판 반년, 소송 한 해, 이의는 한 달"</div><div class="s">180일, 1년, 30일</div></div>
+<div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>취소소송</td><td>안 날 <b>90일</b> / 있은 날 <b>1년</b></td></tr><tr><td>취소심판</td><td>안 날 <b>90일</b> / 있었던 날 <b>180일</b></td></tr><tr><td>행정심판을 거친 취소소송</td><td>재결서 정본 <span class="gt" role="button" tabindex="0" data-t="송달">송달</span>일부터 <b>90일</b></td></tr><tr><td>이의신청(행정기본법)</td><td>처분받은 날부터 <b>30일</b></td></tr><tr><td>이의신청 처리</td><td><b>14일</b> + 10일</td></tr><tr><td>이의신청 결과 뒤 심판·소송</td><td><b>90일</b></td></tr><tr><td>처분 재심사 신청</td><td>안 날 <b>60일</b> / 처분일 <b>5년</b></td></tr><tr><td>재심사 결과 통지</td><td><b>90일</b>(합의제 180일)</td></tr><tr><td>행정심판 재결</td><td><b>60일</b> + 30일</td></tr><tr><td>처분변경으로 인한 소 변경</td><td>안 날부터 <b>60일</b></td></tr><tr><td>제3자 <span class="gt" role="button" tabindex="0" data-t="재심">재심</span>청구</td><td>안 날 <b>30일</b> / 확정일 <b>1년</b></td></tr><tr><td>토지보상 이의신청 / 소송</td><td><b>30일</b> / 재결 90일, 이의재결 60일</td></tr></table></div><div class="mn"><div class="t">"심판 반년, 소송 한 해, 이의는 한 달"</div><div class="s">180일, 1년, 30일</div></div>
 <div class="sum">90이 기본, 있은 날만 180과 1년으로 갈린다!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -206,7 +214,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②절차 숫자">
 <h2><span class="n">2</span>통지·예고·조사</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>의견제출기한</td><td><b>10일</b> 이상</td></tr><tr><td>청문 통지</td><td><b>10일</b> 전 (주재자 자료 통지 7일 전)</td></tr><tr><td>공청회 통지</td><td><b>14일</b> 전 (다시 정하면 7일 전)</td></tr><tr><td>공고 송달 효력</td><td><b>14일</b> 지난 때</td></tr><tr><td>입법예고</td><td><b>40일</b> (자치법규 20일)</td></tr><tr><td>행정예고</td><td><b>20일</b> (긴급 10일)</td></tr><tr><td>인허가의제 협의 의견</td><td><b>20일</b> 이내, 지나면 협의된 것으로 봄</td></tr><tr><td>행정조사 사전통지 / 결과통지</td><td><b>7일</b> 전 / <b>7일</b> 안</td></tr><tr><td>법령의 효력 발생</td><td>공포한 날부터 <b>20일</b></td></tr></table></div><div class="mn"><div class="t">"십·십·십사·사십"</div><div class="s">의견 10, 청문 10, 공청회 14, 입법예고 40</div></div>
+<div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="의견제출">의견제출</span>기한</td><td><b>10일</b> 이상</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="청문">청문</span> 통지</td><td><b>10일</b> 전 (주재자 자료 통지 7일 전)</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="공청회">공청회</span> 통지</td><td><b>14일</b> 전 (다시 정하면 7일 전)</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="공고">공고</span> <span class="gt" role="button" tabindex="0" data-t="송달">송달</span> 효력</td><td><b>14일</b> 지난 때</td></tr><tr><td>입법예고</td><td><b>40일</b> (자치법규 20일)</td></tr><tr><td>행정예고</td><td><b>20일</b> (긴급 10일)</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="인허가의제">인허가의제</span> 협의 의견</td><td><b>20일</b> 이내, 지나면 협의된 것으로 봄</td></tr><tr><td>행정조사 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span> / 결과통지</td><td><b>7일</b> 전 / <b>7일</b> 안</td></tr><tr><td>법령의 효력 발생</td><td>공포한 날부터 <b>20일</b></td></tr></table></div><div class="mn"><div class="t">"십·십·십사·사십"</div><div class="s">의견 10, 청문 10, 공청회 14, 입법예고 40</div></div>
 <div class="sum">청문 10, 공청회 14, 입법 40, 행정예고 20!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③정보공개·제재·벌">
 <h2><span class="n">3</span>3, 5, 7, 10, 14, 60</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>정보공개 결정</td><td><b>10일</b> + 10일</td></tr><tr><td>정보공개 이의신청 / 결정</td><td><b>30일</b> / 7일 + 7일</td></tr><tr><td>결정이 없을 때 불복 시작</td><td>청구 후 <b>20일</b> 지난 때</td></tr><tr><td>제3자 비공개 요청</td><td><b>3일</b></td></tr><tr><td>공개결정일과 실시일 간격</td><td><b>30일</b> 이상</td></tr><tr><td>제재처분 제척기간</td><td>종료일부터 <b>5년</b></td></tr><tr><td>취소 확정 후 새 제재</td><td><b>1년</b> (합의제 2년)</td></tr><tr><td>과태료 책임연령</td><td><b>14세</b></td></tr><tr><td>과태료 이의제기 / 법원 통보</td><td><b>60일</b> / <b>14일</b></td></tr><tr><td>과태료 제척기간 / 소멸시효</td><td><b>5년</b> / <b>5년</b></td></tr><tr><td>개인정보 법정손해배상 / 징벌배상</td><td><b>300만원</b> 이하 / <b>5배</b> 이내</td></tr><tr><td>조례 위반 과태료</td><td><b>1천만원</b> 이하</td></tr><tr><td>소방 손실보상청구권 시효</td><td>안 날 <b>3년</b> / 발생일 <b>5년</b></td></tr></table></div><div class="mn"><div class="t">"제재도 과태료도 다 5년"</div><div class="s">5년 숫자가 나오면 끝난 날부터인지 확정된 날부터인지 확인</div></div>
+<div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>정보공개 결정</td><td><b>10일</b> + 10일</td></tr><tr><td>정보공개 이의신청 / 결정</td><td><b>30일</b> / 7일 + 7일</td></tr><tr><td>결정이 없을 때 불복 시작</td><td>청구 후 <b>20일</b> 지난 때</td></tr><tr><td>제3자 비공개 요청</td><td><b>3일</b></td></tr><tr><td>공개결정일과 실시일 간격</td><td><b>30일</b> 이상</td></tr><tr><td>제재처분 <span class="gt" role="button" tabindex="0" data-t="제척기간">제척기간</span></td><td>종료일부터 <b>5년</b></td></tr><tr><td>취소 확정 후 새 제재</td><td><b>1년</b> (합의제 2년)</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span> 책임연령</td><td><b>14세</b></td></tr><tr><td>과태료 이의제기 / 법원 통보</td><td><b>60일</b> / <b>14일</b></td></tr><tr><td>과태료 제척기간 / <span class="gt" role="button" tabindex="0" data-t="소멸시효">소멸시효</span></td><td><b>5년</b> / <b>5년</b></td></tr><tr><td>개인정보 법정손해배상 / 징벌배상</td><td><b>300만원</b> 이하 / <b>5배</b> 이내</td></tr><tr><td>조례 위반 과태료</td><td><b>1천만원</b> 이하</td></tr><tr><td>소방 손실보상청구권 시효</td><td>안 날 <b>3년</b> / 발생일 <b>5년</b></td></tr></table></div><div class="mn"><div class="t">"제재도 과태료도 다 5년"</div><div class="s">5년 숫자가 나오면 끝난 날부터인지 확정된 날부터인지 확인</div></div>
 <div class="sum">정보공개 10·30·3, 과태료 60·14·5!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -235,9 +243,9 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="기출유형 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s5">기출유형 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
-<div class="pn"><a href="adv-2.html"><small>← 이전</small>심화 2. 사례로 묶어 풀기</a><a class="nx" href="adv-4.html"><small>다음 →</small>심화 4. 실전 모의고사 25문항</a></div>
+<div class="pn"><a href="adv-2.html"><small>← 이전</small>심화 2. 사례로 묶어 풀기</a><a class="nx" href="adv-4.html"><small>다음 →</small>심화 4. 실전 모의고사 1회</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
 const S={"s1":[["취소심판은 처분이 있었던 날부터 1년 안에 청구해야 한다.",["O","X"],
@@ -421,6 +429,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공청회":["公聽會","널리 여러 사람의 의견을 모으는 공개 토론","14일 전까지 알립니다."],"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"소멸시효":["消滅時效","권리를 오래 쓰지 않으면 권리가 없어지는 제도","제척기간과 달리 중단될 수 있습니다."],"송달":["送達","문서를 상대방에게 법에 맞게 전달하는 것","도달한 때 효력이 생깁니다."],"의견제출":["意見提出","당사자가 처분 전에 의견을 내는 간단한 절차","10일 이상의 기간을 주어야 합니다."],"인허가의제":["認許可擬制","하나의 허가를 받으면 관련된 다른 허가도 받은 것으로 보는 것","건축신고가 수리되면 개발행위허가를 받은 것으로 보는 식입니다."],"재심":["再審","확정판결에 중대한 흠이 있을 때 다시 재판하는 것","책임 없이 참가하지 못한 제3자도 청구할 수 있습니다."],"제척기간":["除斥期間","그 기간이 지나면 권한이나 권리가 없어지는 기간","위반행위가 끝난 날부터 5년이 지나면 원칙적으로 제재처분을 못 합니다."],"청문":["聽聞","처분 전에 당사자의 의견을 직접 듣고 증거를 조사하는 절차","인허가 취소 등에서 합니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①처분의 4요소">
 <h2><span class="n">1</span>처분이 되려면 네 가지</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정소송법 제2조, 행정기본법 제2조 제4호</div><p><b class="k">처분</b> = <b>행정청</b>이 / <b>구체적 사실</b>에 관하여 / <b>법집행</b>으로서(권리·의무에 직접 영향) / <b>공권력</b>을 행사하거나 거부하는 것</p><div class="tw"><table><tr><th>요소</th><th>빠지면</th></tr><tr><td>행정청</td><td>군의관의 신체등급 판정(93누3356) ✕</td></tr><tr><td>구체적 사실</td><td>일반·추상적인 법령 ✕</td></tr><tr><td>법집행(권리·의무에 직접 영향)</td><td>안내·권고·이정표 설치 ✕</td></tr><tr><td>공권력</td><td>대등한 공법상 계약 ✕</td></tr></table></div><ul><li><b>행정주체</b>는 국가·서울시 같은 단체(회사), <b>행정청</b>은 장관·시장·소방서장 같은 기관(대표)입니다. 처분은 <b>행정청 이름</b>으로 하고, 효과는 <b>행정주체</b>에게 돌아갑니다.</li></ul><div class="mn"><div class="t">"청·구·법·공"</div><div class="s">청구서 들고 법대로 공권력 — 행정청, 구체적 사실, 법집행, 공권력</div></div><div class="trap">병역 신체등급 판정은 처분이 아니고, 그에 따른 <b>병역처분·입영통지</b>가 처분입니다.</div>
+<div class="law">행정소송법 제2조, 행정기본법 제2조 제4호</div><p><b class="k">처분</b> = <b>행정청</b>이 / <b>구체적 사실</b>에 관하여 / <b>법집행</b>으로서(권리·의무에 직접 영향) / <b>공권력</b>을 행사하거나 거부하는 것</p><div class="tw"><table><tr><th>요소</th><th>빠지면</th></tr><tr><td>행정청</td><td>군의관의 신체등급 판정(93누3356) ✕</td></tr><tr><td>구체적 사실</td><td>일반·추상적인 법령 ✕</td></tr><tr><td>법집행(권리·의무에 직접 영향)</td><td>안내·권고·이정표 설치 ✕</td></tr><tr><td>공권력</td><td>대등한 <span class="gt" role="button" tabindex="0" data-t="공법상 계약">공법상 계약</span> ✕</td></tr></table></div><ul><li><b>행정주체</b>는 국가·서울시 같은 단체(회사), <b>행정청</b>은 장관·시장·소방서장 같은 기관(대표)입니다. 처분은 <b>행정청 이름</b>으로 하고, 효과는 <b>행정주체</b>에게 돌아갑니다.</li></ul><div class="mn"><div class="t">"청·구·법·공"</div><div class="s">청구서 들고 법대로 공권력 — 행정청, 구체적 사실, 법집행, 공권력</div></div><div class="trap">병역 신체등급 판정은 처분이 아니고, 그에 따른 <b>병역처분·입영통지</b>가 처분입니다.</div>
 <div class="sum">청·구·법·공! 권리·의무를 직접 건드려야 처분!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③기속과 재량">
 <h2><span class="n">3</span>반드시 해야 하나, 골라도 되나</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th>구분</th><th>기속행위</th><th>재량행위</th></tr><tr><td>법 문장</td><td>"~하여<b>야 한다</b>"</td><td>"~할 <b>수 있다</b>"</td></tr><tr><td>행정청의 선택</td><td>없음</td><td>있음</td></tr><tr><td>위법 판단</td><td>법 요건에 맞는지</td><td><b>일탈·남용</b>이 있는지</td></tr></table></div><ul><li>문장만으로 애매하면 법의 체계, 목적, 성질을 <b>모두 종합</b>해 판단합니다.</li></ul><div class="mn"><div class="t">"야 한다는 묶이고, 수 있다는 고른다"</div><div class="s">기속 = 굴레(기)에 묶임(속)</div></div><div class="trap">재량행위도 법원이 심사합니다. 다만 일탈·남용이 있는지를 봅니다(행정소송법 제27조).</div>
+<div class="tw"><table><tr><th>구분</th><th><span class="gt" role="button" tabindex="0" data-t="기속행위">기속행위</span></th><th><span class="gt" role="button" tabindex="0" data-t="재량행위">재량행위</span></th></tr><tr><td>법 문장</td><td>"~하여<b>야 한다</b>"</td><td>"~할 <b>수 있다</b>"</td></tr><tr><td>행정청의 선택</td><td>없음</td><td>있음</td></tr><tr><td>위법 판단</td><td>법 요건에 맞는지</td><td><b><span class="gt" role="button" tabindex="0" data-t="일탈·남용">일탈·남용</span></b>이 있는지</td></tr></table></div><ul><li>문장만으로 애매하면 법의 체계, 목적, 성질을 <b>모두 종합</b>해 판단합니다.</li></ul><div class="mn"><div class="t">"야 한다는 묶이고, 수 있다는 고른다"</div><div class="s">기속 = 굴레(기)에 묶임(속)</div></div><div class="trap">재량행위도 법원이 심사합니다. 다만 일탈·남용이 있는지를 봅니다(행정소송법 제27조).</div>
 <div class="sum">하여야 한다는 기속, 할 수 있다는 재량!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -222,7 +230,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s4 -->
 <section id="s4" data-nav="④허가·특허·인가">
 <h2><span class="n">4</span>이름이 아니라 성질로 구별</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th></th><th>허가</th><th>특허</th><th>인가</th></tr><tr><td>성질</td><td>막아 둔 <b>자유 회복</b></td><td>없던 <b>권리 설정</b></td><td>남의 계약을 <b>보충·완성</b></td></tr><tr><td>예</td><td>음식점 영업허가, 건축허가, 운전면허</td><td>귀화허가, 개인택시면허, 도로점용허가, 재건축조합설립인가</td><td>토지거래허가, 재단법인 정관변경 허가</td></tr><tr><td>원칙</td><td><b>기속</b></td><td><b>재량</b></td><td></td></tr><tr><td>얻는 이익</td><td>원칙적으로 <b>반사적 이익</b></td><td><b>법률상 이익</b></td><td></td></tr><tr><td>안 받고 하면</td><td>제재받지만 계약은 <b>유효</b></td><td></td><td><b>무효</b></td></tr></table></div><ul><li>내 고깃집 옆에 새 고깃집 영업허가가 났다 → 다툴 수 <b>없음</b>(허가는 독점권이 아님)</li><li>내 버스 노선과 겹치는 노선 면허가 났다 → 다툴 수 <b>있음</b>(2001두4450)</li></ul><div class="mn"><div class="t">"허가는 풀어 주고, 특허는 새로 주고, 인가는 채워 준다"</div><div class="s">허가=자물쇠 열기, 특허=선물 상자, 인가=마지막 퍼즐 조각</div></div><div class="trap">이름에 속지 마세요. 운전<b>면허</b>는 허가, 도로점용<b>허가</b>는 특허, 토지거래<b>허가</b>는 인가, 재건축조합설립<b>인가</b>는 특허입니다.</div><div class="trap">허가를 받으면 <b>그 법의 금지만</b> 풀립니다. 공무원이 음식점 영업허가를 받아도 공무원법상 영리업무 금지는 그대로입니다.</div>
+<div class="tw"><table><tr><th></th><th>허가</th><th>특허</th><th>인가</th></tr><tr><td>성질</td><td>막아 둔 <b>자유 회복</b></td><td>없던 <b>권리 설정</b></td><td>남의 계약을 <b>보충·완성</b></td></tr><tr><td>예</td><td>음식점 영업허가, 건축허가, 운전면허</td><td>귀화허가, 개인택시면허, 도로점용허가, 재건축조합설립인가</td><td>토지거래허가, 재단법인 정관변경 허가</td></tr><tr><td>원칙</td><td><b>기속</b></td><td><b>재량</b></td><td></td></tr><tr><td>얻는 이익</td><td>원칙적으로 <b><span class="gt" role="button" tabindex="0" data-t="반사적 이익">반사적 이익</span></b></td><td><b><span class="gt" role="button" tabindex="0" data-t="법률상 이익">법률상 이익</span></b></td><td></td></tr><tr><td>안 받고 하면</td><td>제재받지만 계약은 <b>유효</b></td><td></td><td><b>무효</b></td></tr></table></div><ul><li>내 고깃집 옆에 새 고깃집 영업허가가 났다 → 다툴 수 <b>없음</b>(허가는 독점권이 아님)</li><li>내 버스 노선과 겹치는 노선 면허가 났다 → 다툴 수 <b>있음</b>(2001두4450)</li></ul><div class="mn"><div class="t">"허가는 풀어 주고, 특허는 새로 주고, 인가는 채워 준다"</div><div class="s">허가=자물쇠 열기, 특허=선물 상자, 인가=마지막 퍼즐 조각</div></div><div class="trap">이름에 속지 마세요. 운전<b>면허</b>는 허가, 도로점용<b>허가</b>는 특허, 토지거래<b>허가</b>는 인가, 재건축조합설립<b>인가</b>는 특허입니다.</div><div class="trap">허가를 받으면 <b>그 법의 금지만</b> 풀립니다. 공무원이 음식점 영업허가를 받아도 공무원법상 영리업무 금지는 그대로입니다.</div>
 <div class="sum">허가=자유 회복, 특허=권리 설정, 인가=보충!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
@@ -235,7 +243,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="intro-3.html"><small>← 이전</small>입문 3. 취소소송의 흐름</a><a class="nx" href="intro-5.html"><small>다음 →</small>입문 5. 처분의 하자: 무효와 취소</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -413,6 +421,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"공법상 계약":["公法上 契約","공적인 일에 관해 대등하게 맺는 계약","공중보건의사 채용계약입니다. 당사자소송으로 다툽니다."],"기속행위":["羈束行爲","요건이 갖춰지면 반드시 해야 하는 행위","법 문장이 대체로 '하여야 한다'입니다."],"반사적 이익":["反射的 利益","법이 공익을 지키다 보니 덤으로 얻는 이익","이웃 음식점이 허가를 못 받아 내 장사가 잘되는 것입니다. 침해되어도 소송할 수 없습니다."],"법률상 이익":["法律上 利益","법이 그 사람을 위해 직접 보호하는 이익","이 이익이 있어야 취소소송을 낼 수 있습니다."],"일탈·남용":["逸脫·濫用","재량의 한계를 넘거나 잘못 쓰는 것","이때는 재량행위도 법원이 취소합니다."],"재량행위":["裁量行爲","할지 말지, 무엇을 할지 행정청이 고를 수 있는 행위","법 문장이 대체로 '할 수 있다'입니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

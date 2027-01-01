@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①소송요건">
 <h2><span class="n">1</span>걸 수 있나: 소송요건 4가지</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>사례: 소방서장이 비상구를 막아 둔 노래방에 2주 사용금지 명령을 했습니다. 업주가 취소소송을 내려면 네 관문을 지나야 합니다.</p><div class="tw"><table><tr><th>관문</th><th>질문</th><th>핵심</th></tr><tr><td>대상적격</td><td>무엇을 다투나</td><td><b>처분</b>이어야 함</td></tr><tr><td>원고적격</td><td>누가 내나</td><td><b>법률상 이익</b>이 있는 사람</td></tr><tr><td>소의 이익</td><td>이기면 얻는 게 있나</td><td>회복되는 법률상 이익</td></tr><tr><td>제소기간</td><td>언제까지</td><td>안 날 <b>90일</b>, 있은 날 <b>1년</b></td></tr></table></div><ul><li>하나라도 빠지면 법원은 내용을 보지 않고 <b class="k">각하</b>합니다.</li><li>제소기간은 둘 중 <b>하나라도</b> 지나면 끝입니다.</li></ul><div class="mn"><div class="t">"대·원·소·제"</div><div class="s">'대원들이 소제(청소)한다' — 대상적격, 원고적격, 소의 이익, 제소기간</div></div><div class="trap">90일은 불변기간입니다. 1년에는 '정당한 사유' 예외가 있습니다.</div>
+<p>사례: 소방서장이 비상구를 막아 둔 노래방에 2주 사용금지 명령을 했습니다. 업주가 취소소송을 내려면 네 관문을 지나야 합니다.</p><div class="tw"><table><tr><th>관문</th><th>질문</th><th>핵심</th></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="대상적격">대상적격</span></td><td>무엇을 다투나</td><td><b>처분</b>이어야 함</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="원고적격">원고적격</span></td><td>누가 내나</td><td><b><span class="gt" role="button" tabindex="0" data-t="법률상 이익">법률상 이익</span></b>이 있는 사람</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="소의 이익">소의 이익</span></td><td>이기면 얻는 게 있나</td><td>회복되는 법률상 이익</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="제소기간">제소기간</span></td><td>언제까지</td><td>안 날 <b>90일</b>, 있은 날 <b>1년</b></td></tr></table></div><ul><li>하나라도 빠지면 법원은 내용을 보지 않고 <b class="k"><span class="gt" role="button" tabindex="0" data-t="각하">각하</span></b>합니다.</li><li>제소기간은 둘 중 <b>하나라도</b> 지나면 끝입니다.</li></ul><div class="mn"><div class="t">"대·원·소·제"</div><div class="s">'대원들이 소제(청소)한다' — 대상적격, 원고적격, 소의 이익, 제소기간</div></div><div class="trap">90일은 <span class="gt" role="button" tabindex="0" data-t="불변기간">불변기간</span>입니다. 1년에는 '정당한 사유' 예외가 있습니다.</div>
 <div class="sum">대·원·소·제! 안 날 90일, 있은 날 1년!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -206,7 +214,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②소의이익 예외">
 <h2><span class="n">2</span>기간이 지났는데도 다툴 수 있을 때</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원(전합) 2006.6.22. 2003두1684</div><p>2주 사용금지가 이미 끝났다면 취소해도 되돌릴 것이 없어 원칙적으로 소의 이익이 없습니다.</p><ul><li>그런데 기준에 "2차 위반이면 더 무겁게"처럼 <b>가중 규정</b>이 있다면? 이번 처분이 남아 있으면 다음에 더 무거운 처분을 받습니다.</li><li>그래서 판례는 제재기간이 지났어도 <b class="k">소의 이익을 인정</b>합니다. 가중 규정이 <b>부령(시행규칙)</b>에 있어도 마찬가지입니다.</li></ul><div class="mn"><div class="t">"꼬리표가 남으면 다툴 수 있다"</div><div class="s">처분은 끝났어도 '1차 위반' 꼬리표가 다음 처분을 무겁게 한다</div></div><div class="trap">'기간이 지나면 무조건 각하'라고 외우면 틀립니다. 영업정지 기준에는 대부분 가중 규정이 있습니다.</div>
+<div class="law">대법원(전합) 2006.6.22. 2003두1684</div><p>2주 사용금지가 이미 끝났다면 취소해도 되돌릴 것이 없어 원칙적으로 <span class="gt" role="button" tabindex="0" data-t="소의 이익">소의 이익</span>이 없습니다.</p><ul><li>그런데 기준에 "2차 위반이면 더 무겁게"처럼 <b>가중 규정</b>이 있다면? 이번 처분이 남아 있으면 다음에 더 무거운 처분을 받습니다.</li><li>그래서 판례는 제재기간이 지났어도 <b class="k">소의 이익을 인정</b>합니다. 가중 규정이 <b>부령(시행규칙)</b>에 있어도 마찬가지입니다.</li></ul><div class="mn"><div class="t">"꼬리표가 남으면 다툴 수 있다"</div><div class="s">처분은 끝났어도 '1차 위반' 꼬리표가 다음 처분을 무겁게 한다</div></div><div class="trap">'기간이 지나면 무조건 <span class="gt" role="button" tabindex="0" data-t="각하">각하</span>'라고 외우면 틀립니다. 영업정지 기준에는 대부분 가중 규정이 있습니다.</div>
 <div class="sum">원칙은 소의 이익 없음, 가중 꼬리표가 있으면 있음!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③본안판단">
 <h2><span class="n">3</span>이길 수 있나: 위법의 네 칸</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>관문을 통과하면 처분이 위법한지 봅니다. 위법을 찾는 칸은 네 개입니다.</p><div class="tw"><table><tr><th>칸</th><th>질문</th><th>어긴 예</th></tr><tr><td>주체</td><td>권한 있는 기관이 했나</td><td>단속 경찰관이 자기 이름으로 면허정지</td></tr><tr><td>절차</td><td>미리 알리고 의견을 들었나</td><td>사전통지 없이 영업정지</td></tr><tr><td>형식</td><td>문서로 했나</td><td>말로 한 소방 시정명령</td></tr><tr><td>내용</td><td>법과 일반원칙을 지켰나</td><td>상한 초과, 지나치게 무거운 처분</td></tr></table></div><div class="tw"><table><tr><th>법원의 결론</th><th>뜻</th></tr><tr><td><b>각하</b></td><td>요건 미비. 내용은 보지도 않음</td></tr><tr><td><b>기각</b></td><td>처분이 적법. 원고 패소</td></tr><tr><td><b>인용</b>(취소)</td><td>처분이 위법. 원고 승소</td></tr></table></div><div class="mn"><div class="t">"주·절·형·내"</div><div class="s">주인이 절에서 형님 내외를 만났다 — 주체, 절차, 형식, 내용</div></div><div class="trap">각하와 기각은 다릅니다. 각하는 '문 앞에서 돌려보냄', 기각은 '들어와서 짐'.</div>
+<p>관문을 통과하면 처분이 위법한지 봅니다. 위법을 찾는 칸은 네 개입니다.</p><div class="tw"><table><tr><th>칸</th><th>질문</th><th>어긴 예</th></tr><tr><td>주체</td><td>권한 있는 기관이 했나</td><td>단속 경찰관이 자기 이름으로 면허정지</td></tr><tr><td>절차</td><td>미리 알리고 의견을 들었나</td><td><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span> 없이 영업정지</td></tr><tr><td>형식</td><td>문서로 했나</td><td>말로 한 소방 시정명령</td></tr><tr><td>내용</td><td>법과 일반원칙을 지켰나</td><td>상한 초과, 지나치게 무거운 처분</td></tr></table></div><div class="tw"><table><tr><th>법원의 결론</th><th>뜻</th></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="각하">각하</span></b></td><td>요건 미비. 내용은 보지도 않음</td></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="기각">기각</span></b></td><td>처분이 적법. 원고 패소</td></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="인용">인용</span></b>(취소)</td><td>처분이 위법. 원고 승소</td></tr></table></div><div class="mn"><div class="t">"주·절·형·내"</div><div class="s">주인이 절에서 형님 내외를 만났다 — 주체, 절차, 형식, 내용</div></div><div class="trap">각하와 기각은 다릅니다. 각하는 '문 앞에서 돌려보냄', 기각은 '들어와서 짐'.</div>
 <div class="sum">주·절·형·내로 위법 찾기! 각하는 문앞, 기각은 패소, 인용은 승소!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -222,7 +230,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s4 -->
 <section id="s4" data-nav="④집행정지">
 <h2><span class="n">4</span>재판 중에 잠깐 멈추기</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정소송법 제23조</div><p>소송을 내도 처분은 멈추지 않습니다(<b>집행부정지 원칙</b>). 판결 전에 2주 사용금지가 끝나 버리면 이겨도 소용이 없죠. 그래서 <b class="k">집행정지</b>를 신청합니다.</p><ul><li>요건: 본안소송이 <b>적법하게 계속</b> 중 + <b>회복하기 어려운 손해</b> 예방 + <b>긴급한 필요</b></li><li>막는 사유: <b>공공복리에 중대한 영향</b>을 미칠 우려</li><li>당사자의 신청 또는 법원의 <b>직권</b>으로 결정</li></ul><div class="mn"><div class="t">"소송은 브레이크가 아니다"</div><div class="s">소송을 걸어도 차(처분)는 달린다. 브레이크는 집행정지를 따로 밟아야 한다</div></div><div class="trap">거부처분은 정지해도 신청 전 상태로 돌아갈 뿐이라 집행정지의 이익이 없습니다(95두26).</div>
+<div class="law">행정소송법 제23조</div><p>소송을 내도 처분은 멈추지 않습니다(<b>집행부정지 원칙</b>). 판결 전에 2주 사용금지가 끝나 버리면 이겨도 소용이 없죠. 그래서 <b class="k"><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span></b>를 신청합니다.</p><ul><li>요건: <span class="gt" role="button" tabindex="0" data-t="본안">본안</span>소송이 <b>적법하게 계속</b> 중 + <b>회복하기 어려운 손해</b> 예방 + <b>긴급한 필요</b></li><li>막는 사유: <b>공공복리에 중대한 영향</b>을 미칠 우려</li><li>당사자의 신청 또는 법원의 <b>직권</b>으로 결정</li></ul><div class="mn"><div class="t">"소송은 브레이크가 아니다"</div><div class="s">소송을 걸어도 차(처분)는 달린다. 브레이크는 집행정지를 따로 밟아야 한다</div></div><div class="trap">거부처분은 정지해도 신청 전 상태로 돌아갈 뿐이라 집행정지의 이익이 없습니다(95두26).</div>
 <div class="sum">소송만으로는 안 멈춘다! 멈추려면 집행정지!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
@@ -235,7 +243,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s5" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s5">최종 점검 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="intro-2.html"><small>← 이전</small>입문 2. 행정쟁송의 종류</a><a class="nx" href="intro-4.html"><small>다음 →</small>입문 4. 처분의 개념과 종류</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -411,6 +419,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"각하":["却下","요건을 갖추지 못해 내용을 보지 않고 물리치는 것","문 앞에서 돌려보낸 것입니다."],"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"대상적격":["對象適格","소송으로 다툴 수 있는 대상인지의 문제","취소소송에서는 처분이어야 합니다."],"법률상 이익":["法律上 利益","법이 그 사람을 위해 직접 보호하는 이익","이 이익이 있어야 취소소송을 낼 수 있습니다."],"본안":["本案","사건의 알맹이. 처분이 위법한지의 판단","요건을 갖춰야 본안으로 들어갑니다."],"불변기간":["不變期間","법원이 늘이거나 줄일 수 없는 기간","취소소송의 90일이 불변기간입니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"소의 이익":["訴 利益","이기면 실제로 얻는 것이 있는가","이미 끝난 처분은 원칙적으로 소의 이익이 없습니다."],"원고적격":["原告適格","소송을 낼 자격","법률상 이익이 있어야 합니다."],"인용":["認容","주장을 받아들이는 것","원고가 이긴 것입니다. 남의 글을 따오는 인용(引用)과 다릅니다."],"제소기간":["提訴期間","소송을 낼 수 있는 기간","취소소송은 안 날부터 90일, 있은 날부터 1년입니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

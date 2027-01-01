@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①무효와 취소">
 <h2><span class="n">1</span>휴지조각이냐, 살아 있는 처분이냐</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제15조</div><p>위법한 처분을 '하자 있는 처분'이라고 합니다. 하자는 두 등급입니다.</p><div class="tw"><table><tr><th></th><th>무효</th><th>취소할 수 있음</th></tr><tr><td>효력</td><td><b>처음부터</b> 없음</td><td>취소될 때까지 <b>유효</b></td></tr><tr><td>없애는 방법</td><td>없앨 것이 없음</td><td>행정청이 취소하거나 재결·판결로 취소</td></tr><tr><td>제소기간</td><td>무효확인소송은 제한 <b>없음</b></td><td>90일·1년</td></tr><tr><td>사정판결</td><td><b>불가</b></td><td>가능</td></tr></table></div><ul><li>취소되면 원칙적으로 처분 당시로 <b>소급</b>해 효력을 잃습니다.</li></ul><div class="mn"><div class="t">"무효는 휴지, 취소는 유통기한 전 도장"</div><div class="s">무효는 처음부터 휴지조각, 취소는 누군가 '취소 도장'을 찍어야 비로소 휴지</div></div><div class="trap">위법하면 모두 무효라고 생각하면 틀립니다. 실제로는 대부분 <b>취소사유</b>입니다.</div>
+<div class="law">행정기본법 제15조</div><p>위법한 처분을 '<span class="gt" role="button" tabindex="0" data-t="하자">하자</span> 있는 처분'이라고 합니다. 하자는 두 등급입니다.</p><div class="tw"><table><tr><th></th><th>무효</th><th>취소할 수 있음</th></tr><tr><td>효력</td><td><b>처음부터</b> 없음</td><td>취소될 때까지 <b>유효</b></td></tr><tr><td>없애는 방법</td><td>없앨 것이 없음</td><td>행정청이 취소하거나 재결·판결로 취소</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="제소기간">제소기간</span></td><td>무효확인소송은 제한 <b>없음</b></td><td>90일·1년</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="사정판결">사정판결</span></td><td><b>불가</b></td><td>가능</td></tr></table></div><ul><li>취소되면 원칙적으로 처분 당시로 <b><span class="gt" role="button" tabindex="0" data-t="소급">소급</span></b>해 효력을 잃습니다.</li></ul><div class="mn"><div class="t">"무효는 휴지, 취소는 유통기한 전 도장"</div><div class="s">무효는 처음부터 휴지조각, 취소는 누군가 '취소 도장'을 찍어야 비로소 휴지</div></div><div class="trap">위법하면 모두 무효라고 생각하면 틀립니다. 실제로는 대부분 <b>취소사유</b>입니다.</div>
 <div class="sum">무효는 처음부터 없음, 취소는 취소 전까지 유효!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -206,7 +214,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②중대명백설">
 <h2><span class="n">2</span>무엇이 무효를 만드나</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원(전합) 1995.7.11. 94누4615</div><p>하자가 <b class="k">중대</b>하고 <b>동시에</b> <b class="k">명백</b>하면 무효, 하나라도 빠지면 취소사유입니다.</p><div class="tw"><table><tr><th>칸</th><th>대표 사례</th><th>결론</th></tr><tr><td>주체</td><td>단속 <b>경찰관 명의</b>의 운전면허 정지처분(97누2313)</td><td>무효</td></tr><tr><td>형식</td><td><b>말로 한 소방 시정보완명령</b>(2011도11109)</td><td>무효</td></tr><tr><td>절차</td><td>사전통지·의견제출 기회 누락(99두5870)</td><td>취소사유</td></tr><tr><td>절차</td><td>청문 누락(2005두15700)</td><td>취소사유</td></tr><tr><td>절차(예외)</td><td><b>환경영향평가를 아예 안 함</b>(2005두14363)</td><td>무효</td></tr><tr><td>내용</td><td>비례원칙 위반</td><td>대체로 취소사유</td></tr></table></div><div class="mn"><div class="t">"말로 한 소방명령은 무효"</div><div class="s">소방공무원이 현장에서 말로만 "고치세요" 하고 문서를 안 주면 그 명령은 휴지. 어겨도 처벌 못 한다</div></div><ul><li>소방 사례의 의미: 명령이 무효이면 그 명령을 어겼다는 이유로 <b>행정형벌을 부과할 수 없습니다</b>.</li></ul><div class="upd">2022년 개정으로 긴급하거나 경미한 사안은 말·전화·문자로도 처분할 수 있습니다(행정절차법 제24조 제2항). 당사자가 요청하면 지체 없이 문서를 주어야 합니다.</div><div class="trap">하자가 중대하기만 하거나 명백하기만 하면 무효가 아닙니다. <b>둘 다</b> 필요합니다.</div>
+<div class="law">대법원(전합) 1995.7.11. 94누4615</div><p><span class="gt" role="button" tabindex="0" data-t="하자">하자</span>가 <b class="k">중대</b>하고 <b>동시에</b> <b class="k">명백</b>하면 무효, 하나라도 빠지면 취소사유입니다.</p><div class="tw"><table><tr><th>칸</th><th>대표 사례</th><th>결론</th></tr><tr><td>주체</td><td>단속 <b>경찰관 명의</b>의 운전면허 정지처분(97누2313)</td><td>무효</td></tr><tr><td>형식</td><td><b>말로 한 소방 시정보완명령</b>(2011도11109)</td><td>무효</td></tr><tr><td>절차</td><td><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>·<span class="gt" role="button" tabindex="0" data-t="의견제출">의견제출</span> 기회 누락(99두5870)</td><td>취소사유</td></tr><tr><td>절차</td><td><span class="gt" role="button" tabindex="0" data-t="청문">청문</span> 누락(2005두15700)</td><td>취소사유</td></tr><tr><td>절차(예외)</td><td><b>환경영향평가를 아예 안 함</b>(2005두14363)</td><td>무효</td></tr><tr><td>내용</td><td>비례원칙 위반</td><td>대체로 취소사유</td></tr></table></div><div class="mn"><div class="t">"말로 한 소방명령은 무효"</div><div class="s">소방공무원이 현장에서 말로만 "고치세요" 하고 문서를 안 주면 그 명령은 휴지. 어겨도 처벌 못 한다</div></div><ul><li>소방 사례의 의미: 명령이 무효이면 그 명령을 어겼다는 이유로 <b>행정형벌을 부과할 수 없습니다</b>.</li></ul><div class="upd">2022년 개정으로 긴급하거나 경미한 사안은 말·전화·문자로도 처분할 수 있습니다(행정절차법 제24조 제2항). 당사자가 요청하면 지체 없이 문서를 주어야 합니다.</div><div class="trap">하자가 중대하기만 하거나 명백하기만 하면 무효가 아닙니다. <b>둘 다</b> 필요합니다.</div>
 <div class="sum">중대 + 명백 = 무효! 주체·형식은 무효 쪽, 절차는 취소 쪽!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③비례원칙 맛보기">
 <h2><span class="n">3</span>너무 무거우면 위법하다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제10조</div><p>대리기사가 주차장 입구를 막은 채 차를 두고 가 버려 몇 미터 운전해 옮겼다면, 면허정지가 적정할까요? 이럴 때 쓰는 잣대가 <b class="k">비례의 원칙</b>입니다.</p><div class="tw"><table><tr><th>단계</th><th>질문</th></tr><tr><td>적합성</td><td>목적 달성에 <b>효과</b>가 있나</td></tr><tr><td>필요성</td><td><b>가장 덜</b> 침해하는 방법인가</td></tr><tr><td>상당성</td><td><b>얻는 공익</b>이 <b>잃는 사익</b>보다 크거나 같은가</td></tr></table></div><div class="mn"><div class="t">"효·덜·저"</div><div class="s">효과 있나, 덜 아픈가, 저울이 맞나</div></div><div class="trap">실제로 이기는지는 음주 수치, 전력 등 사정에 따라 달라집니다. 시험에서는 '비례원칙에 반하면 위법'이라는 구조를 묻습니다.</div>
+<div class="law">행정기본법 제10조</div><p>대리기사가 주차장 입구를 막은 채 차를 두고 가 버려 몇 미터 운전해 옮겼다면, 면허정지가 적정할까요? 이럴 때 쓰는 잣대가 <b class="k"><span class="gt" role="button" tabindex="0" data-t="비례의 원칙">비례의 원칙</span></b>입니다.</p><div class="tw"><table><tr><th>단계</th><th>질문</th></tr><tr><td>적합성</td><td>목적 달성에 <b>효과</b>가 있나</td></tr><tr><td>필요성</td><td><b>가장 덜</b> 침해하는 방법인가</td></tr><tr><td>상당성</td><td><b>얻는 공익</b>이 <b>잃는 사익</b>보다 크거나 같은가</td></tr></table></div><div class="mn"><div class="t">"효·덜·저"</div><div class="s">효과 있나, 덜 아픈가, 저울이 맞나</div></div><div class="trap">실제로 이기는지는 음주 수치, 전력 등 사정에 따라 달라집니다. 시험에서는 '비례원칙에 반하면 위법'이라는 구조를 묻습니다.</div>
 <div class="sum">효과, 최소침해, 저울질! 하나라도 어긋나면 위법!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -227,7 +235,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s4" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s4">최종 점검 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="intro-4.html"><small>← 이전</small>입문 4. 처분의 개념과 종류</a><a class="nx" href="intro-6.html"><small>다음 →</small>입문 6. 판결의 효력</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -399,6 +407,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"비례의 원칙":["比例原則","목적에 맞고, 가장 덜 침해하고, 지나치지 않아야 한다는 원칙","적합성, 필요성, 상당성을 차례로 봅니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"사정판결":["事情判決","위법하지만 공공복리 때문에 취소하지 않고 기각하는 판결","주문에 위법하다고 밝혀야 합니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"의견제출":["意見提出","당사자가 처분 전에 의견을 내는 간단한 절차","10일 이상의 기간을 주어야 합니다."],"제소기간":["提訴期間","소송을 낼 수 있는 기간","취소소송은 안 날부터 90일, 있은 날부터 1년입니다."],"청문":["聽聞","처분 전에 당사자의 의견을 직접 듣고 증거를 조사하는 절차","인허가 취소 등에서 합니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

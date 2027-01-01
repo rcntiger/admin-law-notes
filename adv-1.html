@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①처분인가 아닌가">
 <h2><span class="n">1</span>판례 O/X 모음</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>시험은 사실관계를 길게 쓰지만 물음은 하나입니다. <b>"권리·의무에 직접 영향을 주는가?"</b></p><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td>횡단보도 설치</td><td>도로 이정표·안내판 설치</td></tr><tr><td>건축신고 <b>반려</b>(2008두167)</td><td>행정지도·계도</td></tr><tr><td>약제급여목록·상한금액 고시(2005두2506)</td><td>의료기관 표시판 글자크기 제한 규칙(2005두15168)</td></tr><tr><td>두밀분교 폐지 조례(95누8003)</td><td>일반적·추상적 법령(86누656)</td></tr><tr><td>도시계획결정(80누105)</td><td>내신성적 산정지침(94두33)</td></tr><tr><td>행정규칙에 근거한 징계성 경고(2001두3532)</td><td>군의관의 신체등위판정(93누3356)</td></tr><tr><td>기간제 조교수 <b>재임용 거부</b> 통지(2000두7735)</td><td>계약직 공무원 채용계약 해지(92누4611)</td></tr><tr><td>감면불인정 통지(2010두3541)</td><td>2차·3차 대집행계고(94누5144)</td></tr><tr><td>검사임용 거부(90누5825)</td><td>통고처분(95누4674), 과태료 부과(2011두19369)</td></tr></table></div><ul><li>통고처분과 과태료는 영향이 없어서가 아니라 <b>별도의 불복절차</b>가 있어서 처분이 아닙니다.</li><li>사실행위라도 <b>권력적</b> 사실행위(강제격리, 단수 등)는 처분입니다. 그래서 쟁송법상 처분이 행정행위보다 넓습니다.</li></ul><div class="mn"><div class="t">"효과가 내 몸에 닿으면 처분"</div><div class="s">신체등급표는 아직 종이, 입영통지서는 내 몸에 닿는다</div></div><div class="trap">'법률에 근거가 없다', '절차를 안 거쳤다'는 처분성을 부정하는 이유가 아닙니다. <b>본안</b>에서 위법하다고 할 이유입니다.</div>
+<p>시험은 사실관계를 길게 쓰지만 물음은 하나입니다. <b>"권리·의무에 직접 영향을 주는가?"</b></p><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td>횡단보도 설치</td><td>도로 이정표·안내판 설치</td></tr><tr><td>건축신고 <b>반려</b>(2008두167)</td><td><span class="gt" role="button" tabindex="0" data-t="행정지도">행정지도</span>·계도</td></tr><tr><td>약제급여목록·상한금액 고시(2005두2506)</td><td>의료기관 표시판 글자크기 제한 규칙(2005두15168)</td></tr><tr><td>두밀분교 폐지 조례(95누8003)</td><td>일반적·추상적 법령(86누656)</td></tr><tr><td>도시계획결정(80누105)</td><td>내신성적 산정지침(94두33)</td></tr><tr><td>행정규칙에 근거한 징계성 경고(2001두3532)</td><td>군의관의 신체등위판정(93누3356)</td></tr><tr><td>기간제 조교수 <b>재임용 거부</b> 통지(2000두7735)</td><td>계약직 공무원 채용계약 해지(92누4611)</td></tr><tr><td>감면불인정 통지(2010두3541)</td><td>2차·3차 <span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span>계고(94누5144)</td></tr><tr><td>검사임용 거부(90누5825)</td><td><span class="gt" role="button" tabindex="0" data-t="통고처분">통고처분</span>(95누4674), <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span> 부과(2011두19369)</td></tr></table></div><ul><li>통고처분과 과태료는 영향이 없어서가 아니라 <b>별도의 불복절차</b>가 있어서 처분이 아닙니다.</li><li>사실행위라도 <b>권력적</b> 사실행위(강제격리, 단수 등)는 처분입니다. 그래서 쟁송법상 처분이 행정행위보다 넓습니다.</li></ul><div class="mn"><div class="t">"효과가 내 몸에 닿으면 처분"</div><div class="s">신체등급표는 아직 종이, 입영통지서는 내 몸에 닿는다</div></div><div class="trap">'법률에 근거가 없다', '절차를 안 거쳤다'는 처분성을 부정하는 이유가 아닙니다. <b><span class="gt" role="button" tabindex="0" data-t="본안">본안</span></b>에서 위법하다고 할 이유입니다.</div>
 <div class="sum">처분성은 '직접 영향', 근거와 절차는 본안!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -206,7 +214,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②이름과 실질이 다른 것들">
 <h2><span class="n">2</span>'허가'라고 다 허가가 아니다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th>법조문의 이름</th><th>강학상 성질</th></tr><tr><td>운전<b>면허</b>, 영업<b>허가</b>, 건축<b>허가</b></td><td>허가</td></tr><tr><td>도로점용<b>허가</b>, 행정재산 사용<b>허가</b>, 귀화<b>허가</b></td><td><b>특허</b></td></tr><tr><td>재건축조합설립<b>인가</b></td><td><b>특허</b>(설권)</td></tr><tr><td>토지거래<b>허가</b>, 재단법인 정관변경 <b>허가</b></td><td><b>인가</b></td></tr><tr><td>의무위반을 이유로 한 영업허가 <b>취소</b></td><td><b>철회</b></td></tr><tr><td>시행<b>규칙</b></td><td>법규명령의 형식</td></tr><tr><td>국회·대법원·헌법재판소·중앙선관위·감사원<b>규칙</b></td><td>법규명령(감사원규칙은 학설 대립, 행정기본법은 '법령'에 포함)</td></tr></table></div><h3>재건축·재개발의 처분들</h3><div class="tw"><table><tr><th>단계</th><th>성질</th></tr><tr><td>조합설립<b>인가</b></td><td>설권적 처분(특허). 결의 하자도 <b>인가처분</b>을 항고소송으로</td></tr><tr><td>사업시행계획 <b>인가</b></td><td>재량, 조합의 계획을 보충하는 인가</td></tr><tr><td>관리처분계획 <b>인가</b></td><td>계획 자체가 처분. 인가 후에는 계획을 <b>항고소송</b>으로</td></tr></table></div><div class="mn"><div class="t">"이름표 떼고 하는 일을 보자"</div><div class="s">자유를 풀면 허가, 권리를 주면 특허, 남의 행위를 완성하면 인가</div></div>
+<div class="tw"><table><tr><th>법조문의 이름</th><th>강학상 성질</th></tr><tr><td>운전<b>면허</b>, 영업<b>허가</b>, 건축<b>허가</b></td><td>허가</td></tr><tr><td>도로점용<b>허가</b>, 행정재산 사용<b>허가</b>, 귀화<b>허가</b></td><td><b>특허</b></td></tr><tr><td>재건축조합설립<b>인가</b></td><td><b>특허</b>(<span class="gt" role="button" tabindex="0" data-t="설권">설권</span>)</td></tr><tr><td>토지거래<b>허가</b>, 재단법인 정관변경 <b>허가</b></td><td><b>인가</b></td></tr><tr><td>의무위반을 이유로 한 영업허가 <b>취소</b></td><td><b><span class="gt" role="button" tabindex="0" data-t="철회">철회</span></b></td></tr><tr><td>시행<b>규칙</b></td><td>법규명령의 형식</td></tr><tr><td>국회·대법원·헌법재판소·중앙선관위·감사원<b>규칙</b></td><td>법규명령(감사원규칙은 학설 대립, 행정기본법은 '법령'에 포함)</td></tr></table></div><h3>재건축·재개발의 처분들</h3><div class="tw"><table><tr><th>단계</th><th>성질</th></tr><tr><td>조합설립<b>인가</b></td><td>설권적 처분(특허). 결의 <span class="gt" role="button" tabindex="0" data-t="하자">하자</span>도 <b>인가처분</b>을 항고소송으로</td></tr><tr><td>사업시행계획 <b>인가</b></td><td>재량, 조합의 계획을 보충하는 인가</td></tr><tr><td>관리처분계획 <b>인가</b></td><td>계획 자체가 처분. 인가 후에는 계획을 <b>항고소송</b>으로</td></tr></table></div><div class="mn"><div class="t">"이름표 떼고 하는 일을 보자"</div><div class="s">자유를 풀면 허가, 권리를 주면 특허, 남의 행위를 완성하면 인가</div></div>
 <div class="sum">도로점용허가=특허, 토지거래허가=인가, 조합설립인가=특허!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③반대로 가는 쌍">
 <h2><span class="n">3</span>한 글자 차이로 답이 뒤집힌다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th>쟁점</th><th>A</th><th>B</th></tr><tr><td>제재처분 / 과태료</td><td>고의·과실 <b>불요</b></td><td>고의·과실 <b>필요</b></td></tr><tr><td>시행령 / 시행규칙의 제재기준</td><td>법규명령</td><td>행정규칙</td></tr><tr><td>시행규칙의 제재기준 / 인가기준</td><td>행정규칙</td><td>법규명령</td></tr><tr><td>직권취소 / 철회</td><td>원칙 소급</td><td>장래</td></tr><tr><td>기판력 / 기속력</td><td>인용·기각</td><td>인용만</td></tr><tr><td>집행정지결정 즉시항고 / 과태료재판 즉시항고</td><td>집행 정지 <b>✕</b></td><td>집행 정지 <b>○</b></td></tr><tr><td>심판 / 소송의 '있은 날'</td><td>180일</td><td>1년</td></tr><tr><td>계고→비용납부 / 철거명령→계고</td><td>승계 ○</td><td>승계 ✕</td></tr><tr><td>국가배상 / 부당이득의 선결문제</td><td>위법 판단 ○</td><td>효력 부인 ✕(취소사유)</td></tr><tr><td>경과실 공무원 / 중과실 공무원</td><td>개인책임 ✕</td><td>개인책임 ○</td></tr><tr><td>특정인 공고 / 불특정 다수 고시</td><td>현실로 안 날</td><td>효력발생일</td></tr></table></div><div class="mn"><div class="t">"쌍으로 외우면 반만 외워도 된다"</div><div class="s">하나를 알면 다른 하나는 반대</div></div><div class="trap">지문은 A의 설명에 B의 이름을 붙이는 방식으로 틀립니다. 주어를 먼저 표시하세요.</div>
+<div class="tw"><table><tr><th>쟁점</th><th>A</th><th>B</th></tr><tr><td>제재처분 / <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span></td><td>고의·과실 <b>불요</b></td><td>고의·과실 <b>필요</b></td></tr><tr><td>시행령 / 시행규칙의 제재기준</td><td>법규명령</td><td>행정규칙</td></tr><tr><td>시행규칙의 제재기준 / 인가기준</td><td>행정규칙</td><td>법규명령</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="직권취소">직권취소</span> / <span class="gt" role="button" tabindex="0" data-t="철회">철회</span></td><td>원칙 <span class="gt" role="button" tabindex="0" data-t="소급">소급</span></td><td>장래</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="기판력">기판력</span> / <span class="gt" role="button" tabindex="0" data-t="기속력">기속력</span></td><td><span class="gt" role="button" tabindex="0" data-t="인용">인용</span>·<span class="gt" role="button" tabindex="0" data-t="기각">기각</span></td><td>인용만</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span>결정 즉시항고 / 과태료재판 즉시항고</td><td>집행 정지 <b>✕</b></td><td>집행 정지 <b>○</b></td></tr><tr><td>심판 / 소송의 '있은 날'</td><td>180일</td><td>1년</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="계고">계고</span>→비용납부 / 철거명령→계고</td><td>승계 ○</td><td>승계 ✕</td></tr><tr><td>국가배상 / <span class="gt" role="button" tabindex="0" data-t="부당이득">부당이득</span>의 <span class="gt" role="button" tabindex="0" data-t="선결문제">선결문제</span></td><td>위법 판단 ○</td><td>효력 부인 ✕(취소사유)</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="경과실">경과실</span> 공무원 / <span class="gt" role="button" tabindex="0" data-t="중과실">중과실</span> 공무원</td><td>개인책임 ✕</td><td>개인책임 ○</td></tr><tr><td>특정인 <span class="gt" role="button" tabindex="0" data-t="공고">공고</span> / 불특정 다수 고시</td><td>현실로 안 날</td><td>효력발생일</td></tr></table></div><div class="mn"><div class="t">"쌍으로 외우면 반만 외워도 된다"</div><div class="s">하나를 알면 다른 하나는 반대</div></div><div class="trap">지문은 A의 설명에 B의 이름을 붙이는 방식으로 틀립니다. 주어를 먼저 표시하세요.</div>
 <div class="sum">제재는 무과실 OK, 과태료는 고의·과실!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -222,7 +230,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s4 -->
 <section id="s4" data-nav="④공정력 논쟁">
 <h2><span class="n">4</span>드물지만 나오면 이 표</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="tw"><table><tr><th></th><th>공정력(전통적 견해·판례)</th><th>구성요건적 효력(구별하는 학설)</th></tr><tr><td>누구를</td><td>상대방과 모든 국가기관</td><td><b>다른 국가기관</b></td></tr><tr><td>근거</td><td>법적 안정성</td><td><b>권한 존중</b>, 권력분립</td></tr><tr><td>구별설에서 공정력</td><td>–</td><td>상대방·이해관계인에게만</td></tr></table></div><ul><li>허가는 학설상 반드시 <b>신청</b>을 전제로 하지 않습니다(예: 통행금지 해제). 특허는 신청을 전제로 합니다.</li></ul><div class="mn"><div class="t">"공정력은 안정, 구성요건은 존중"</div><div class="s">근거를 바꿔 놓은 지문이 함정</div></div>
+<div class="tw"><table><tr><th></th><th><span class="gt" role="button" tabindex="0" data-t="공정력">공정력</span>(전통적 견해·판례)</th><th>구성요건적 효력(구별하는 학설)</th></tr><tr><td>누구를</td><td>상대방과 모든 국가기관</td><td><b>다른 국가기관</b></td></tr><tr><td>근거</td><td>법적 안정성</td><td><b>권한 존중</b>, 권력분립</td></tr><tr><td>구별설에서 공정력</td><td>–</td><td>상대방·이해관계인에게만</td></tr></table></div><ul><li>허가는 학설상 반드시 <b>신청</b>을 전제로 하지 않습니다(예: 통행금지 해제). 특허는 신청을 전제로 합니다.</li></ul><div class="mn"><div class="t">"공정력은 안정, 구성요건은 존중"</div><div class="s">근거를 바꿔 놓은 지문이 함정</div></div>
 <div class="sum">구성요건적 효력의 근거는 권한 존중!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
@@ -243,7 +251,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="basic-9.html"><small>← 이전</small>기본 9. 행정소송</a><a class="nx" href="adv-2.html"><small>다음 →</small>심화 2. 사례로 묶어 풀기</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -435,6 +443,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"경과실":["輕過失","보통의 가벼운 부주의","이때 공무원 개인은 피해자에게 책임지지 않습니다."],"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공정력":["公定力","위법해도 취소되기 전까지는 유효하게 통하는 힘","무효인 처분에는 없습니다."],"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"본안":["本案","사건의 알맹이. 처분이 위법한지의 판단","요건을 갖춰야 본안으로 들어갑니다."],"부당이득":["不當利得","법률상 이유 없이 얻은 이익","무효인 과세처분으로 낸 세금은 부당이득이어서 돌려받습니다."],"선결문제":["先決問題","본 재판을 하려면 먼저 풀어야 하는 문제","부당이득 소송에서 과세처분이 무효인지 따지는 것입니다."],"설권":["設權","권리를 새로 설정하는 것","재건축조합 설립인가는 설권적 처분입니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"인용":["認容","주장을 받아들이는 것","원고가 이긴 것입니다. 남의 글을 따오는 인용(引用)과 다릅니다."],"중과실":["重過失","조금만 주의했어도 알 수 있었을 만큼 큰 부주의","공무원 개인은 고의나 중과실일 때만 배상책임을 집니다."],"직권취소":["職權取消","행정청이 스스로 위법하거나 부당한 처분을 취소하는 것","법원이나 위원회가 하는 쟁송취소와 구별합니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"철회":["撤回","적법했던 처분을 나중에 생긴 사정 때문에 없애는 것","장래를 향해 효력이 없어집니다."],"통고처분":["通告處分","벌금에 해당하는 돈을 내면 형사재판을 하지 않겠다고 알리는 것","교통 범칙금 통고입니다. 취소소송의 대상이 아닙니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."],"행정지도":["行政指導","협력을 구하며 권하고 조언하는 것","강제력이 없어 원칙적으로 처분이 아닙니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

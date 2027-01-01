@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①행정심판 청구">
 <h2><span class="n">1</span>누가, 언제까지</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정심판법 제3조, 제5조, 제27조</div><div class="tw"><table><tr><th>종류</th><th>대상</th><th>기간 제한</th></tr><tr><td>취소심판</td><td>위법·<b>부당</b>한 처분</td><td>○</td></tr><tr><td>무효등확인심판</td><td>효력 유무·존재 여부</td><td>✕</td></tr><tr><td>의무이행심판 – <b>거부처분</b></td><td>거부</td><td>○</td></tr><tr><td>의무이행심판 – <b>부작위</b></td><td>부작위</td><td>✕</td></tr></table></div><ul><li>기간: 안 날부터 <b>90일</b>, 있었던 날부터 <b>180일</b>. 소송의 1년과 다릅니다.</li><li><b>대통령</b>의 처분·부작위는 다른 법률에 규정이 없으면 행정심판 ✕</li><li>불가항력: 사유가 없어진 날부터 <b>14일</b>(국외 30일)</li></ul><h3>고지를 잘못했을 때</h3><div class="tw"><table><tr><th>행정청의 잘못</th><th>결과</th></tr><tr><td>기간을 <b>길게 잘못</b> 알림</td><td>그 잘못 알린 기간 안이면 적법</td></tr><tr><td>기간을 <b>안 알림</b></td><td>있었던 날부터 <b>180일</b> 안이면 적법</td></tr><tr><td>고지 자체를 안 함</td><td>처분이 <b>위법해지지는 않음</b>(87누529)</td></tr></table></div><div class="mn"><div class="t">"심판은 반년, 소송은 1년"</div><div class="s">180일 vs 1년</div></div><div class="trap">잘못 알린 기간의 특례는 <b>행정심판</b>에 관한 것입니다. 소송의 제소기간에는 그대로 적용되지 않습니다.</div>
+<div class="law">행정심판법 제3조, 제5조, 제27조</div><div class="tw"><table><tr><th>종류</th><th>대상</th><th>기간 제한</th></tr><tr><td>취소심판</td><td>위법·<b>부당</b>한 처분</td><td>○</td></tr><tr><td>무효등확인심판</td><td>효력 유무·존재 여부</td><td>✕</td></tr><tr><td>의무이행심판 – <b>거부처분</b></td><td>거부</td><td>○</td></tr><tr><td>의무이행심판 – <b><span class="gt" role="button" tabindex="0" data-t="부작위">부작위</span></b></td><td>부작위</td><td>✕</td></tr></table></div><ul><li>기간: 안 날부터 <b>90일</b>, 있었던 날부터 <b>180일</b>. 소송의 1년과 다릅니다.</li><li><b>대통령</b>의 처분·부작위는 다른 법률에 규정이 없으면 행정심판 ✕</li><li>불가항력: 사유가 없어진 날부터 <b>14일</b>(국외 30일)</li></ul><h3>고지를 잘못했을 때</h3><div class="tw"><table><tr><th>행정청의 잘못</th><th>결과</th></tr><tr><td>기간을 <b>길게 잘못</b> 알림</td><td>그 잘못 알린 기간 안이면 적법</td></tr><tr><td>기간을 <b>안 알림</b></td><td>있었던 날부터 <b>180일</b> 안이면 적법</td></tr><tr><td>고지 자체를 안 함</td><td>처분이 <b>위법해지지는 않음</b>(87누529)</td></tr></table></div><div class="mn"><div class="t">"심판은 반년, 소송은 1년"</div><div class="s">180일 vs 1년</div></div><div class="trap">잘못 알린 기간의 특례는 <b>행정심판</b>에 관한 것입니다. 소송의 <span class="gt" role="button" tabindex="0" data-t="제소기간">제소기간</span>에는 그대로 적용되지 않습니다.</div>
 <div class="sum">안 날 90일, 있은 날 180일! 불고지면 180일!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -206,7 +214,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②임시구제와 심리">
 <h2><span class="n">2</span>집행정지와 임시처분</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정심판법 제30조, 제31조, 제47조</div><div class="tw"><table><tr><th></th><th>행정심판</th><th>행정소송</th></tr><tr><td>집행정지 요건</td><td><b>중대한 손해</b></td><td><b>회복하기 어려운 손해</b></td></tr><tr><td>적극적 임시구제</td><td><b class="k">임시처분</b> ○</td><td>✕</td></tr><tr><td>처분 직접 변경</td><td>○</td><td>✕</td></tr></table></div><ul><li><b>임시처분</b>: 처분·부작위가 위법·부당하다고 상당히 의심될 때 임시지위를 정함. <b>집행정지로 목적을 달성할 수 있으면</b> ✕(보충성)</li><li><b>불고불리</b>: 청구한 범위 밖은 재결 ✕</li><li><b>불이익변경금지</b>: 원래 처분보다 청구인에게 불리한 재결 ✕</li><li><b>조정</b>: 당사자의 동의를 받아 가능(제43조의2)</li></ul><div class="mn"><div class="t">"심판은 중대, 소송은 회복곤란"</div><div class="s">심판의 요건이 더 너그럽다</div></div>
+<div class="law">행정심판법 제30조, 제31조, 제47조</div><div class="tw"><table><tr><th></th><th>행정심판</th><th>행정소송</th></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span> 요건</td><td><b>중대한 손해</b></td><td><b>회복하기 어려운 손해</b></td></tr><tr><td>적극적 임시구제</td><td><b class="k"><span class="gt" role="button" tabindex="0" data-t="임시처분">임시처분</span></b> ○</td><td>✕</td></tr><tr><td>처분 직접 변경</td><td>○</td><td>✕</td></tr></table></div><ul><li><b>임시처분</b>: 처분·<span class="gt" role="button" tabindex="0" data-t="부작위">부작위</span>가 위법·부당하다고 상당히 의심될 때 임시지위를 정함. <b>집행정지로 목적을 달성할 수 있으면</b> ✕(보충성)</li><li><b>불고불리</b>: 청구한 범위 밖은 재결 ✕</li><li><b>불이익변경금지</b>: 원래 처분보다 청구인에게 불리한 재결 ✕</li><li><b>조정</b>: 당사자의 동의를 받아 가능(제43조의2)</li></ul><div class="mn"><div class="t">"심판은 중대, 소송은 회복곤란"</div><div class="s">심판의 요건이 더 너그럽다</div></div>
 <div class="sum">임시처분은 심판에만, 그것도 집행정지로 안 될 때만!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③재결">
 <h2><span class="n">3</span>인용재결의 힘</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정심판법 제43조~제51조</div><div class="tw"><table><tr><th>심판</th><th>인용재결의 내용</th></tr><tr><td>취소심판</td><td>취소 / 변경 / <b>변경명령</b></td></tr><tr><td>무효등확인심판</td><td>확인</td></tr><tr><td>의무이행심판</td><td>처분 / <b>처분명령</b></td></tr></table></div><ul><li>재결 기간: 청구서를 받은 날부터 <b>60일</b>, 위원장 직권으로 <b>30일</b> 연장</li><li><b>사정재결</b> ○. 단 <b>무효등확인심판</b>에는 ✕</li><li>기속력: <b>인용재결</b>에만. 처분청은 인용재결에 <b>불복해 소송할 수 없습니다</b>.</li><li>재결이 있으면 같은 처분에 <b>다시 행정심판 ✕</b>(재청구 금지)</li></ul><h3>행정청이 재결을 따르지 않으면</h3><div class="tw"><table><tr><th>수단</th><th>대상</th></tr><tr><td><b>직접처분</b></td><td><b>처분명령재결</b>을 따르지 않을 때. 시정명령 후 직접 처분</td></tr><tr><td><b>간접강제</b></td><td>거부처분 취소·무효확인재결, 처분명령재결, 절차위법 취소재결의 재처분을 안 할 때</td></tr></table></div><div class="mn"><div class="t">"명령했는데 안 하면 직접, 돈으로는 간접"</div><div class="s">직접처분은 처분명령재결에만</div></div><div class="trap">취소심판의 인용재결에 '취소<b>명령</b>재결'은 없습니다.</div><div class="trap">정보공개 명령재결처럼 위원회가 정보를 갖고 있지 않아 <b>성질상 불가능</b>하면 직접처분을 할 수 없습니다.</div>
+<div class="law">행정심판법 제43조~제51조</div><div class="tw"><table><tr><th>심판</th><th><span class="gt" role="button" tabindex="0" data-t="인용">인용</span>재결의 내용</th></tr><tr><td>취소심판</td><td>취소 / 변경 / <b>변경명령</b></td></tr><tr><td>무효등확인심판</td><td>확인</td></tr><tr><td>의무이행심판</td><td>처분 / <b>처분명령</b></td></tr></table></div><ul><li>재결 기간: 청구서를 받은 날부터 <b>60일</b>, 위원장 직권으로 <b>30일</b> 연장</li><li><b>사정재결</b> ○. 단 <b>무효등확인심판</b>에는 ✕</li><li><span class="gt" role="button" tabindex="0" data-t="기속력">기속력</span>: <b>인용재결</b>에만. 처분청은 인용재결에 <b>불복해 소송할 수 없습니다</b>.</li><li>재결이 있으면 같은 처분에 <b>다시 행정심판 ✕</b>(재청구 금지)</li></ul><h3>행정청이 재결을 따르지 않으면</h3><div class="tw"><table><tr><th>수단</th><th>대상</th></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="직접처분">직접처분</span></b></td><td><b>처분명령재결</b>을 따르지 않을 때. 시정명령 후 직접 처분</td></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="간접강제">간접강제</span></b></td><td>거부처분 취소·무효확인재결, 처분명령재결, 절차위법 취소재결의 재처분을 안 할 때</td></tr></table></div><div class="mn"><div class="t">"명령했는데 안 하면 직접, 돈으로는 간접"</div><div class="s">직접처분은 처분명령재결에만</div></div><div class="trap">취소심판의 인용재결에 '취소<b>명령</b>재결'은 없습니다.</div><div class="trap">정보공개 명령재결처럼 위원회가 정보를 갖고 있지 않아 <b>성질상 불가능</b>하면 직접처분을 할 수 없습니다.</div>
 <div class="sum">60일+30일! 직접처분은 처분명령재결에만!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -222,7 +230,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s4 -->
 <section id="s4" data-nav="④이의신청과 재심사">
 <h2><span class="n">4</span>행정기본법의 새 카드</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제36조, 제37조</div><div class="tw"><table><tr><th></th><th>이의신청(제36조)</th><th>재심사(제37조)</th></tr><tr><td>언제</td><td>처분받은 날부터 <b>30일</b></td><td><b>불복할 수 없게 된 뒤</b>, 사유를 안 날부터 <b>60일</b>, 처분일부터 <b>5년</b></td></tr><tr><td>처리</td><td><b>14일</b> + 10일 연장</td><td><b>90일</b>(합의제 180일)</td></tr><tr><td>제외</td><td>공무원 징계, 과태료 등</td><td><b>제재처분·행정상 강제</b>, 법원의 <b>확정판결</b>이 있는 경우, 과태료 등</td></tr></table></div><ul><li>이의신청을 해도 <b>관계없이</b> 행정심판·소송 가능</li><li>이의신청 결과를 통지받았다면 그날부터 <b>90일</b> 안에 심판·소송. 통지가 없으면 통지기간이 끝난 <b>다음 날</b>부터 90일</li></ul><div class="upd">2025년 개정: 이의신청 결과 처분이 <b>변경</b>되었으면 <b>변경된 처분</b>을 대상으로 다툽니다. 행정청은 결과를 통지할 때 불복 방법과 기간도 <b>안내</b>해야 합니다.</div><ul><li>재심사 사유: ① 사실·법률관계가 <b>유리하게</b> 바뀜 ② 유리한 <b>새 증거</b> ③ 민사소송 재심사유에 준하는 사유</li><li>재심사 결과 중 <b>처분을 유지</b>하는 결과에는 불복 ✕</li></ul><div class="mn"><div class="t">"삼십에 이의, 육십에 재심"</div><div class="s">이의신청 30일, 재심사 60일</div></div><div class="trap">영업정지 같은 <b>제재처분은 재심사 대상이 아닙니다</b>.</div>
+<div class="law">행정기본법 제36조, 제37조</div><div class="tw"><table><tr><th></th><th>이의신청(제36조)</th><th>재심사(제37조)</th></tr><tr><td>언제</td><td>처분받은 날부터 <b>30일</b></td><td><b>불복할 수 없게 된 뒤</b>, 사유를 안 날부터 <b>60일</b>, 처분일부터 <b>5년</b></td></tr><tr><td>처리</td><td><b>14일</b> + 10일 연장</td><td><b>90일</b>(합의제 180일)</td></tr><tr><td>제외</td><td>공무원 징계, <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span> 등</td><td><b>제재처분·행정상 강제</b>, 법원의 <b><span class="gt" role="button" tabindex="0" data-t="확정판결">확정판결</span></b>이 있는 경우, 과태료 등</td></tr></table></div><ul><li>이의신청을 해도 <b>관계없이</b> 행정심판·소송 가능</li><li>이의신청 결과를 통지받았다면 그날부터 <b>90일</b> 안에 심판·소송. 통지가 없으면 통지기간이 끝난 <b>다음 날</b>부터 90일</li></ul><div class="upd">2025년 개정: 이의신청 결과 처분이 <b>변경</b>되었으면 <b>변경된 처분</b>을 대상으로 다툽니다. 행정청은 결과를 통지할 때 불복 방법과 기간도 <b>안내</b>해야 합니다.</div><ul><li>재심사 사유: ① 사실·법률관계가 <b>유리하게</b> 바뀜 ② 유리한 <b>새 증거</b> ③ 민사소송 재심사유에 준하는 사유</li><li>재심사 결과 중 <b>처분을 유지</b>하는 결과에는 불복 ✕</li></ul><div class="mn"><div class="t">"삼십에 이의, 육십에 <span class="gt" role="button" tabindex="0" data-t="재심">재심</span>"</div><div class="s">이의신청 30일, 재심사 60일</div></div><div class="trap">영업정지 같은 <b>제재처분은 재심사 대상이 아닙니다</b>.</div>
 <div class="sum">이의 30일, 답 14일, 불복 90일! 재심사는 제재 제외!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
@@ -243,7 +251,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="basic-7.html"><small>← 이전</small>기본 7. 국가배상과 손실보상</a><a class="nx" href="basic-9.html"><small>다음 →</small>기본 9. 행정소송</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -443,6 +451,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"간접강제":["間接强制","따를 때까지 돈을 물게 해 압박하는 것","거부처분 취소판결 뒤 다시 처분하지 않는 행정청에 씁니다."],"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"부작위":["不作爲","하지 않는 것","\"영업하지 마라\"는 부작위의무입니다. 행정소송에서는 뜻이 더 좁아서, 신청을 받은 행정청이 처분할 의무가 있는데도 상당한 기간 아무 답을 하지 않는 것을 말합니다."],"인용":["認容","주장을 받아들이는 것","원고가 이긴 것입니다. 남의 글을 따오는 인용(引用)과 다릅니다."],"임시처분":["臨時處分","행정심판에서 임시로 지위를 정해 주는 것","집행정지로 안 될 때만 합니다. 행정소송에는 없습니다."],"재심":["再審","확정판결에 중대한 흠이 있을 때 다시 재판하는 것","책임 없이 참가하지 못한 제3자도 청구할 수 있습니다."],"제소기간":["提訴期間","소송을 낼 수 있는 기간","취소소송은 안 날부터 90일, 있은 날부터 1년입니다."],"직접처분":["直接處分","행정청이 재결을 따르지 않을 때 위원회가 대신 처분하는 것","처분명령재결을 따르지 않을 때만 합니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"확정판결":["確定判決","더 이상 상소로 다툴 수 없게 된 판결","이때 기판력과 기속력이 생깁니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

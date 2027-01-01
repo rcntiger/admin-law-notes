@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①법치행정">
 <h2><span class="n">1</span>법치행정의 두 기둥: 우위와 유보</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제8조</div><p>세금 부과, 영업정지, 집합금지처럼 국민에게 영향을 주는 일은 공무원 마음대로 할 수 없습니다. 국민이 뽑은 국회가 만든 <b>법률</b>에 따라야 합니다. 이것이 <b class="k">법치행정</b>입니다.</p><div class="tw"><table><tr><th>구분</th><th>법률우위</th><th>법률유보</th></tr><tr><td>뜻</td><td>법을 <b>어기지 마라</b></td><td>법에 <b>근거가 있어야</b> 한다</td></tr><tr><td>적용 범위</td><td><b>모든</b> 행정작용</td><td>권리 제한·의무 부과 + 국민생활에 <b>중요한</b> 영향</td></tr><tr><td>위반 예</td><td>상한 20만원인데 30만원 부과</td><td>법에 없는 과태료를 부과</td></tr></table></div><ul><li>'유보'는 일본식 법률용어로, 여기서는 <b>근거</b>라고 읽으면 됩니다.</li></ul><div class="mn"><div class="t">"우위는 위반 금지, 유보는 근거 필요"</div><div class="s">우위는 법이 행정의 '위'에 있으니 어기면 안 되고, 유보는 법이 '허락'해 줘야 움직인다고 떠올리기</div></div><div class="trap">유보는 모든 행정에 필요하지 않습니다. 부서 점심시간, 당직 순서처럼 국민과 무관한 내부 일에는 법률 근거가 필요 없습니다.</div>
+<div class="law">행정기본법 제8조</div><p>세금 부과, 영업정지, 집합금지처럼 국민에게 영향을 주는 일은 공무원 마음대로 할 수 없습니다. 국민이 뽑은 국회가 만든 <b>법률</b>에 따라야 합니다. 이것이 <b class="k">법치행정</b>입니다.</p><div class="tw"><table><tr><th>구분</th><th><span class="gt" role="button" tabindex="0" data-t="법률우위">법률우위</span></th><th><span class="gt" role="button" tabindex="0" data-t="법률유보">법률유보</span></th></tr><tr><td>뜻</td><td>법을 <b>어기지 마라</b></td><td>법에 <b>근거가 있어야</b> 한다</td></tr><tr><td>적용 범위</td><td><b>모든</b> 행정작용</td><td>권리 제한·의무 부과 + 국민생활에 <b>중요한</b> 영향</td></tr><tr><td>위반 예</td><td>상한 20만원인데 30만원 부과</td><td>법에 없는 <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span>를 부과</td></tr></table></div><ul><li>'유보'는 일본식 법률용어로, 여기서는 <b>근거</b>라고 읽으면 됩니다.</li></ul><div class="mn"><div class="t">"우위는 위반 금지, 유보는 근거 필요"</div><div class="s">우위는 법이 행정의 '위'에 있으니 어기면 안 되고, 유보는 법이 '허락'해 줘야 움직인다고 떠올리기</div></div><div class="trap">유보는 모든 행정에 필요하지 않습니다. 부서 점심시간, 당직 순서처럼 국민과 무관한 내부 일에는 법률 근거가 필요 없습니다.</div>
 <div class="sum">우위는 모든 행정, 유보는 기본권과 중요한 것만!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③행정입법">
 <h2><span class="n">3</span>행정부가 만드는 법: 법규명령과 행정규칙</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>국회가 모든 세부사항을 정할 수는 없습니다. 그래서 법률이 큰 틀(상한 등)을 정하고 나머지를 행정부에 <b>위임</b>합니다. 이렇게 행정부가 만든 규범이 <b class="k">행정입법</b>입니다.</p><ul><li>법의 순서: <b>헌법 → 법률 → 명령 → 조례·규칙</b>. 아래가 위를 어기면 효력이 없습니다.</li><li>행정입법의 성격: <b>일반적</b>(불특정 다수에게) + <b>추상적</b>(앞으로의 모든 사건에)</li></ul><div class="tw"><table><tr><th>구분</th><th>법규명령</th><th>행정규칙</th></tr><tr><td>쉬운 말</td><td>국민도 지키는 법</td><td>기관 내부 사규</td></tr><tr><td>위임</td><td>원칙적으로 <b>필요</b></td><td>필요 없음</td></tr><tr><td>대외적 구속력</td><td><b>있음</b> → 어긴 처분은 위법</td><td><b>없음</b> → 어겨도 곧바로 위법은 아님</td></tr><tr><td>예</td><td>대통령령(<b>시행령</b>), 총리령·부령(<b>시행규칙</b>)</td><td>훈령·예규·고시·지침, 당직근무 규칙</td></tr></table></div><div class="mn"><div class="t">"령은 밖까지, 규칙(내규)은 안에서만"</div><div class="s">대외적 구속력 = 기관 담장 '밖'의 국민과 법원까지 묶는 힘</div></div><div class="trap">'시행<b>규칙</b>'은 이름에 규칙이 붙어도 <b>법규명령</b>(총리령·부령)입니다. '행정<b>규칙</b>'과 다릅니다.</div><div class="trap">그런데 시행규칙에 들어 있는 <b>제재처분 기준</b>(예: 1차 위반 영업정지 2개월)은 판례가 <b>행정규칙</b>으로 봅니다. 자세한 것은 기본편 1단원에서 봅니다.</div>
+<p>국회가 모든 세부사항을 정할 수는 없습니다. 그래서 법률이 큰 틀(상한 등)을 정하고 나머지를 행정부에 <b>위임</b>합니다. 이렇게 행정부가 만든 규범이 <b class="k">행정입법</b>입니다.</p><ul><li>법의 순서: <b>헌법 → 법률 → 명령 → 조례·규칙</b>. 아래가 위를 어기면 효력이 없습니다.</li><li>행정입법의 성격: <b>일반적</b>(불특정 다수에게) + <b>추상적</b>(앞으로의 모든 사건에)</li></ul><div class="tw"><table><tr><th>구분</th><th>법규명령</th><th>행정규칙</th></tr><tr><td>쉬운 말</td><td>국민도 지키는 법</td><td>기관 내부 사규</td></tr><tr><td>위임</td><td>원칙적으로 <b>필요</b></td><td>필요 없음</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="대외적 구속력">대외적 구속력</span></td><td><b>있음</b> → 어긴 처분은 위법</td><td><b>없음</b> → 어겨도 곧바로 위법은 아님</td></tr><tr><td>예</td><td>대통령령(<b>시행령</b>), 총리령·부령(<b>시행규칙</b>)</td><td>훈령·예규·고시·지침, 당직근무 규칙</td></tr></table></div><div class="mn"><div class="t">"령은 밖까지, 규칙(내규)은 안에서만"</div><div class="s">대외적 구속력 = 기관 담장 '밖'의 국민과 법원까지 묶는 힘</div></div><div class="trap">'시행<b>규칙</b>'은 이름에 규칙이 붙어도 <b>법규명령</b>(총리령·부령)입니다. '행정<b>규칙</b>'과 다릅니다.</div><div class="trap">그런데 시행규칙에 들어 있는 <b>제재처분 기준</b>(예: 1차 위반 영업정지 2개월)은 판례가 <b>행정규칙</b>으로 봅니다. 자세한 것은 기본편 1단원에서 봅니다.</div>
 <div class="sum">위임받은 법규명령은 밖까지 묶고, 내부용 행정규칙은 안에서만!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -227,7 +235,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s4" data-title="최종 점검"></div>
 <label class="chk"><input type="checkbox" data-k="s4">최종 점검 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="intro-0.html"><small>← 이전</small>입문 한눈에 보기</a><a class="nx" href="intro-2.html"><small>다음 →</small>입문 2. 행정쟁송의 종류</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -403,6 +411,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"대외적 구속력":["對外的 拘束力","기관 밖의 국민과 법원까지 묶는 힘","법규명령에는 있고 행정규칙에는 원칙적으로 없습니다."],"법률우위":["法律優位","모든 행정은 법률을 어길 수 없다는 원칙","상한이 20만 원인데 30만 원을 부과하면 위반입니다."],"법률유보":["法律留保","일정한 행정은 법률에 근거가 있어야 한다는 원칙","'유보'는 여기서 '근거'라고 읽으면 쉽습니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>

@@ -127,6 +127,7 @@ body[data-r="7"] .q.okd{display:none}
 
 .tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
 .sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
 .el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
 section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
 section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
@@ -138,7 +139,7 @@ section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{fon
 .lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
 .r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
 body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
-.home,.vbtn{padding:5px 10px!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
 /* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
 .top{max-width:1240px;margin:0 auto}
 html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
@@ -172,6 +173,13 @@ html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
 .seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
 .seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -198,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①대집행">
 <h2><span class="n">1</span>대신하고 비용을 받는다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정대집행법 제2조~제7조</div><p>요건 세 가지: <b>대체적 작위의무</b> 불이행 + 다른 수단으로 확보 <b>곤란</b> + 방치하면 <b>심히 공익을 해침</b></p><div class="tw"><table><tr><th>단계</th><th>내용</th><th>처분성</th></tr><tr><td>① <b>계고</b></td><td>상당한 이행기한, <b>문서</b></td><td>○</td></tr><tr><td>② <b>영장통지</b></td><td>시기, 집행책임자, 비용 견적</td><td>○</td></tr><tr><td>③ <b>실행</b></td><td>해 뜨기 전·해 진 뒤 금지</td><td>○</td></tr><tr><td>④ <b>비용납부명령</b></td><td>실제 비용, 문서, 국세징수 예</td><td>○</td></tr></table></div><ul><li>비상시에는 계고와 영장통지를 <b>생략</b>할 수 있습니다.</li><li>철거명령과 계고를 <b>한 장의 문서</b>로 동시에 해도 됩니다(91누13564).</li><li>2차, 3차 계고는 새 의무를 부과하지 않으므로 <b>처분이 아닙니다</b>(94누5144).</li><li>금지규정만 있다고 원상복구 같은 <b>작위의무가 당연히 나오지 않습니다</b>. 시정명령의 근거가 따로 있어야 합니다(96누4374).</li><li>철거 대집행을 할 수 있으면 <b>민사소송으로 철거를 구할 수 없고</b>, 철거 과정에서 점유자를 <b>퇴거</b>시킬 수 있습니다(2016다213916).</li><li>실행이 <b>끝나면</b> 계고의 취소를 구할 이익이 없습니다(93누14271).</li></ul><div class="mn"><div class="t">"계·영·실·비"</div><div class="s">계영이가 실비로 철거했다 — 계고, 영장, 실행, 비용</div></div><div class="trap">토지·건물의 <b>인도</b>는 대집행이 안 되지만, 철거에 <b>부수하는 퇴거</b>는 됩니다.</div>
+<div class="law">행정대집행법 제2조~제7조</div><p>요건 세 가지: <b><span class="gt" role="button" tabindex="0" data-t="대체적 작위의무">대체적 작위의무</span></b> 불이행 + 다른 수단으로 확보 <b>곤란</b> + 방치하면 <b>심히 공익을 해침</b></p><div class="tw"><table><tr><th>단계</th><th>내용</th><th>처분성</th></tr><tr><td>① <b><span class="gt" role="button" tabindex="0" data-t="계고">계고</span></b></td><td>상당한 이행기한, <b>문서</b></td><td>○</td></tr><tr><td>② <b>영장통지</b></td><td>시기, 집행책임자, 비용 견적</td><td>○</td></tr><tr><td>③ <b>실행</b></td><td>해 뜨기 전·해 진 뒤 금지</td><td>○</td></tr><tr><td>④ <b>비용납부명령</b></td><td>실제 비용, 문서, 국세징수 예</td><td>○</td></tr></table></div><ul><li>비상시에는 계고와 영장통지를 <b>생략</b>할 수 있습니다.</li><li>철거명령과 계고를 <b>한 장의 문서</b>로 동시에 해도 됩니다(91누13564).</li><li>2차, 3차 계고는 새 의무를 부과하지 않으므로 <b>처분이 아닙니다</b>(94누5144).</li><li>금지규정만 있다고 원상복구 같은 <b><span class="gt" role="button" tabindex="0" data-t="작위">작위</span>의무가 당연히 나오지 않습니다</b>. 시정명령의 근거가 따로 있어야 합니다(96누4374).</li><li>철거 <span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span>을 할 수 있으면 <b>민사소송으로 철거를 구할 수 없고</b>, 철거 과정에서 점유자를 <b>퇴거</b>시킬 수 있습니다(2016다213916).</li><li>실행이 <b>끝나면</b> 계고의 취소를 구할 이익이 없습니다(93누14271).</li></ul><div class="mn"><div class="t">"계·영·실·비"</div><div class="s">계영이가 실비로 철거했다 — 계고, 영장, 실행, 비용</div></div><div class="trap">토지·건물의 <b>인도</b>는 대집행이 안 되지만, 철거에 <b>부수하는 퇴거</b>는 됩니다.</div>
 <div class="sum">계영실비! 첫 계고만 처분, 2차·3차는 아니다!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -206,7 +214,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②이행강제금·직접강제·즉시강제">
 <h2><span class="n">2</span>압박, 최후수단, 긴급수단</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제31조~제33조</div><h3>이행강제금</h3><ul><li>부과 전 <b>문서로 계고</b> → 기한까지 이행 안 하면 금액·사유·시기를 <b>문서로 통지</b></li><li>의무를 이행할 때까지 <b>반복</b> 부과 가능. 이행하면 새 부과는 <b>즉시 중지</b>, 이미 부과한 것은 <b>징수</b></li><li>시정명령 기한이 지났어도 <b>부과 전에 이행</b>했다면 부과할 수 없습니다(2015두35116).</li><li>이행 기회를 주지 않은 <b>과거 기간분</b>을 한꺼번에 부과하면 <b>무효</b>입니다(2015두46598).</li><li><b>일신전속적</b>이라 상속되지 않습니다. 부과받은 사람이 사망하면 절차가 끝납니다(2006마470).</li></ul><h3>직접강제와 즉시강제</h3><div class="tw"><table><tr><th></th><th>직접강제</th><th>즉시강제</th></tr><tr><td>의무 부과</td><td>있음</td><td><b>없음</b></td></tr><tr><td>보충성</td><td>대집행·이행강제금으로 <b>안 될 때</b></td><td>다른 수단으로 <b>안 될 때</b></td></tr><tr><td>절차</td><td>계고·통지, 증표</td><td>증표, 이유·내용 고지(사후 가능)</td></tr><tr><td>예</td><td>영업소 폐쇄조치</td><td>소방 강제처분, 강제격리</td></tr></table></div><div class="mn"><div class="t">"이행하면 멈추고, 죽으면 끝난다"</div><div class="s">이행강제금은 그 사람을 압박하는 돈이라 이행하면 목적 달성, 사망하면 상속 ✕</div></div>
+<div class="law">행정기본법 제31조~제33조</div><h3>이행강제금</h3><ul><li>부과 전 <b>문서로 <span class="gt" role="button" tabindex="0" data-t="계고">계고</span></b> → 기한까지 이행 안 하면 금액·사유·시기를 <b>문서로 통지</b></li><li>의무를 이행할 때까지 <b>반복</b> 부과 가능. 이행하면 새 부과는 <b>즉시 중지</b>, 이미 부과한 것은 <b>징수</b></li><li>시정명령 기한이 지났어도 <b>부과 전에 이행</b>했다면 부과할 수 없습니다(2015두35116).</li><li>이행 기회를 주지 않은 <b>과거 기간분</b>을 한꺼번에 부과하면 <b>무효</b>입니다(2015두46598).</li><li><b><span class="gt" role="button" tabindex="0" data-t="일신전속">일신전속</span>적</b>이라 상속되지 않습니다. 부과받은 사람이 사망하면 절차가 끝납니다(2006마470).</li></ul><h3>직접강제와 즉시강제</h3><div class="tw"><table><tr><th></th><th><span class="gt" role="button" tabindex="0" data-t="직접강제">직접강제</span></th><th><span class="gt" role="button" tabindex="0" data-t="즉시강제">즉시강제</span></th></tr><tr><td>의무 부과</td><td>있음</td><td><b>없음</b></td></tr><tr><td>보충성</td><td><span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span>·<span class="gt" role="button" tabindex="0" data-t="이행강제금">이행강제금</span>으로 <b>안 될 때</b></td><td>다른 수단으로 <b>안 될 때</b></td></tr><tr><td>절차</td><td>계고·통지, 증표</td><td>증표, 이유·내용 고지(사후 가능)</td></tr><tr><td>예</td><td>영업소 폐쇄조치</td><td>소방 강제처분, 강제격리</td></tr></table></div><div class="mn"><div class="t">"이행하면 멈추고, 죽으면 끝난다"</div><div class="s">이행강제금은 그 사람을 압박하는 돈이라 이행하면 목적 달성, 사망하면 상속 ✕</div></div>
 <div class="sum">이행강제금은 계고 → 통지 → 반복, 이행하면 중지!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -214,7 +222,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③행정벌">
 <h2><span class="n">3</span>형벌은 법원, 과태료는 이의제기</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">질서위반행위규제법</div><div class="tw"><table><tr><th>항목</th><th>내용</th></tr><tr><td>법 적용 시점</td><td>행위 시. 유리하게 바뀌면 변경된 법</td></tr><tr><td>책임</td><td><b>고의·과실</b> 필요, 위법성 착오에 <b>정당한 이유</b>면 면제</td></tr><tr><td>나이</td><td><b>14세</b> 미만은 부과 ✕ (다른 법률에 규정 있으면 예외)</td></tr><tr><td>여러 명 가담</td><td>각자가 위반한 것으로 봄. 신분 없는 사람도 성립</td></tr><tr><td>한 행위가 여러 위반</td><td>가장 <b>중한</b> 과태료 하나</td></tr><tr><td>사전통지</td><td><b>10일</b> 이상 의견제출 기회</td></tr><tr><td><b>이의제기</b></td><td>통지받은 날부터 <b>60일</b>, 서면 → 부과처분 <b>효력 상실</b></td></tr><tr><td>법원 통보</td><td>이의제기받은 날부터 <b>14일</b></td></tr><tr><td>제척기간 / 소멸시효</td><td>위반 종료일부터 <b>5년</b> / 확정 후 <b>5년</b></td></tr><tr><td>가산금</td><td>3% + 매월 1.2% 중가산금</td></tr></table></div><ul><li>과태료 재판에 대한 즉시항고는 <b>집행정지 효력이 있습니다</b>(제38조). 행정소송의 집행정지결정에 대한 즉시항고와 반대입니다.</li><li><b>통고처분</b>도 취소소송 대상이 아닙니다(95누4674). 납부하지 않으면 즉결심판·형사절차로 갑니다.</li><li>과태료와 형사처벌을 함께 해도 일사부재리에 반하지 않습니다(96도158).</li><li>행정형벌에서 과실범 처벌은 명문 규정이 있거나 해석상 과실도 벌할 뜻이 명확해야 합니다.</li></ul><div class="mn"><div class="t">"육십에 이의하면 십사에 법원으로"</div><div class="s">60일 이의제기, 14일 법원 통보</div></div><div class="trap">이의제기를 하면 과태료 처분의 집행이 '정지'되는 것이 아니라 <b>효력을 잃습니다</b>.</div>
+<div class="law">질서위반행위규제법</div><div class="tw"><table><tr><th>항목</th><th>내용</th></tr><tr><td>법 적용 시점</td><td>행위 시. 유리하게 바뀌면 변경된 법</td></tr><tr><td>책임</td><td><b>고의·과실</b> 필요, 위법성 착오에 <b>정당한 이유</b>면 면제</td></tr><tr><td>나이</td><td><b>14세</b> 미만은 부과 ✕ (다른 법률에 규정 있으면 예외)</td></tr><tr><td>여러 명 가담</td><td>각자가 위반한 것으로 봄. 신분 없는 사람도 성립</td></tr><tr><td>한 행위가 여러 위반</td><td>가장 <b>중한</b> <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span> 하나</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span></td><td><b>10일</b> 이상 <span class="gt" role="button" tabindex="0" data-t="의견제출">의견제출</span> 기회</td></tr><tr><td><b>이의제기</b></td><td>통지받은 날부터 <b>60일</b>, 서면 → 부과처분 <b>효력 상실</b></td></tr><tr><td>법원 통보</td><td>이의제기받은 날부터 <b>14일</b></td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="제척기간">제척기간</span> / <span class="gt" role="button" tabindex="0" data-t="소멸시효">소멸시효</span></td><td>위반 종료일부터 <b>5년</b> / 확정 후 <b>5년</b></td></tr><tr><td>가산금</td><td>3% + 매월 1.2% 중가산금</td></tr></table></div><ul><li>과태료 재판에 대한 즉시항고는 <b><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span> 효력이 있습니다</b>(제38조). 행정소송의 집행정지결정에 대한 즉시항고와 반대입니다.</li><li><b><span class="gt" role="button" tabindex="0" data-t="통고처분">통고처분</span></b>도 취소소송 대상이 아닙니다(95누4674). 납부하지 않으면 즉결심판·형사절차로 갑니다.</li><li>과태료와 형사처벌을 함께 해도 일사부재리에 반하지 않습니다(96도158).</li><li>행정형벌에서 과실범 처벌은 명문 규정이 있거나 해석상 과실도 벌할 뜻이 명확해야 합니다.</li></ul><div class="mn"><div class="t">"육십에 이의하면 십사에 법원으로"</div><div class="s">60일 이의제기, 14일 법원 통보</div></div><div class="trap">이의제기를 하면 과태료 처분의 집행이 '정지'되는 것이 아니라 <b>효력을 잃습니다</b>.</div>
 <div class="sum">과태료: 고의·과실 필요, 60일 이의 → 효력 상실 → 14일 법원 통보!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -222,7 +230,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s4 -->
 <section id="s4" data-nav="④과징금과 제재처분">
 <h2><span class="n">4</span>5년이 지나면 못 한다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제22조, 제23조, 제28조, 제29조</div><ul><li><b class="k">과징금</b>: 의무 위반에 대한 금전 제재. <b>법률</b>에 근거가 있어야 하고 주체·사유·<b>상한액</b>을 명확히 규정</li><li>한꺼번에 내는 것이 원칙. 재해 손실, 사업 위기, 자금 사정이면 <b>연기·분할</b> 가능(담보를 요구할 수 있음)</li><li>제재처분은 원칙적으로 위반자의 <b>고의·과실이 없어도</b> 할 수 있습니다(2002두5177). 과태료와 반대입니다.</li></ul><h3>제재처분의 제척기간</h3><ul><li>위반행위가 <b>종료된 날부터 5년</b>이 지나면 제재처분 ✕</li><li>대상: 인허가의 정지·취소·철회, 등록 말소, 영업소 폐쇄, <b>정지를 갈음하는 과징금</b></li></ul><div class="tw"><table><tr><th>5년이 지나도 할 수 있는 경우</th></tr><tr><td>거짓이나 부정한 방법으로 인허가를 받거나 신고</td></tr><tr><td>위법성을 알았거나 중대한 과실로 몰랐음</td></tr><tr><td>정당한 이유 없이 조사·출입·검사를 기피·방해·거부해 기간이 지남</td></tr><tr><td>제재하지 않으면 국민의 <b>안전·생명 또는 환경</b>을 심각하게 해칠 우려</td></tr></table></div><ul><li>재결·판결로 제재가 취소되면 확정일부터 <b>1년</b>(합의제행정기관 <b>2년</b>) 안에 취지에 따른 새 제재 가능</li><li>다른 법률이 더 짧거나 길게 정하면 그 법률에 따름</li></ul><div class="mn"><div class="t">"거짓·알고도·막고·위험"</div><div class="s">5년 방패가 통하지 않는 네 사람</div></div><div class="trap">'정지를 <b>갈음하지 않는</b>' 단순 과징금은 제23조의 제척기간 대상 제재처분이 아닙니다.</div><ul><li>제23조는 <b>2023.3.24. 이후</b>에 발생한 위반행위부터 적용됩니다(부칙 제3조).</li></ul>
+<div class="law">행정기본법 제22조, 제23조, 제28조, 제29조</div><ul><li><b class="k"><span class="gt" role="button" tabindex="0" data-t="과징금">과징금</span></b>: 의무 위반에 대한 금전 제재. <b>법률</b>에 근거가 있어야 하고 주체·사유·<b>상한액</b>을 명확히 규정</li><li>한꺼번에 내는 것이 원칙. 재해 손실, 사업 위기, 자금 사정이면 <b>연기·분할</b> 가능(담보를 요구할 수 있음)</li><li>제재처분은 원칙적으로 위반자의 <b>고의·과실이 없어도</b> 할 수 있습니다(2002두5177). <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span>와 반대입니다.</li></ul><h3>제재처분의 제척기간</h3><ul><li>위반행위가 <b>종료된 날부터 5년</b>이 지나면 제재처분 ✕</li><li>대상: 인허가의 정지·취소·<span class="gt" role="button" tabindex="0" data-t="철회">철회</span>, 등록 말소, 영업소 폐쇄, <b>정지를 갈음하는 과징금</b></li></ul><div class="tw"><table><tr><th>5년이 지나도 할 수 있는 경우</th></tr><tr><td>거짓이나 부정한 방법으로 인허가를 받거나 신고</td></tr><tr><td>위법성을 알았거나 중대한 과실로 몰랐음</td></tr><tr><td>정당한 이유 없이 조사·출입·검사를 기피·방해·거부해 기간이 지남</td></tr><tr><td>제재하지 않으면 국민의 <b>안전·생명 또는 환경</b>을 심각하게 해칠 우려</td></tr></table></div><ul><li>재결·판결로 제재가 취소되면 확정일부터 <b>1년</b>(합의제행정기관 <b>2년</b>) 안에 취지에 따른 새 제재 가능</li><li>다른 법률이 더 짧거나 길게 정하면 그 법률에 따름</li></ul><div class="mn"><div class="t">"거짓·알고도·막고·위험"</div><div class="s">5년 방패가 통하지 않는 네 사람</div></div><div class="trap">'정지를 <b>갈음하지 않는</b>' 단순 과징금은 제23조의 <span class="gt" role="button" tabindex="0" data-t="제척기간">제척기간</span> 대상 제재처분이 아닙니다.</div><ul><li>제23조는 <b>2023.3.24. 이후</b>에 발생한 위반행위부터 적용됩니다(부칙 제3조).</li></ul>
 <div class="sum">제재는 5년! 거짓·악의·방해·안전은 예외! 재제재는 1년(합의제 2년)!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
@@ -243,7 +251,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz final" data-set="s6" data-title="기출유형 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s6">기출유형 완료</label>
 </section>
-<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요.</p>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
 <div class="pn"><a href="basic-5.html"><small>← 이전</small>기본 5. 행정절차·정보공개·개인정보·행정조사</a><a class="nx" href="basic-7.html"><small>다음 →</small>기본 7. 국가배상과 손실보상</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
@@ -443,6 +451,15 @@ save();paintR();
   let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"과징금":["課徵金","의무를 어긴 사람에게 물리는 금전 제재","영업정지 대신 물리기도 합니다. 취소소송의 대상입니다."],"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"대체적 작위의무":["代替的 作爲義務","남이 대신해 줄 수 있는 '하는 의무'","건물 철거는 남이 대신할 수 있지만, 집에서 나가는 퇴거는 본인만 할 수 있습니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"소멸시효":["消滅時效","권리를 오래 쓰지 않으면 권리가 없어지는 제도","제척기간과 달리 중단될 수 있습니다."],"의견제출":["意見提出","당사자가 처분 전에 의견을 내는 간단한 절차","10일 이상의 기간을 주어야 합니다."],"이행강제금":["履行强制金","의무를 지킬 때까지 물리는 돈","형벌이 아니어서 벌금과 함께 부과할 수 있습니다."],"일신전속":["一身專屬","그 사람에게만 속해 넘기거나 물려줄 수 없는 것","이행강제금 납부의무는 상속되지 않습니다."],"작위":["作爲","무언가를 하는 것","\"건물을 철거하라\"처럼 해야 할 의무가 작위의무입니다."],"제척기간":["除斥期間","그 기간이 지나면 권한이나 권리가 없어지는 기간","위반행위가 끝난 날부터 5년이 지나면 원칙적으로 제재처분을 못 합니다."],"즉시강제":["卽時强制","급해서 의무를 명할 틈 없이 바로 힘을 쓰는 것","소방차를 막은 차를 치우는 것입니다."],"직접강제":["直接强制","의무자의 몸이나 재산에 직접 힘을 써서 의무를 실현하는 것","영업소를 폐쇄하는 것입니다. 최후의 수단입니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"철회":["撤回","적법했던 처분을 나중에 생긴 사정 때문에 없애는 것","장래를 향해 효력이 없어집니다."],"통고처분":["通告處分","벌금에 해당하는 돈을 내면 형사재판을 하지 않겠다고 알리는 것","교통 범칙금 통고입니다. 취소소송의 대상이 아닙니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
 })();
 </script>
 </body>
