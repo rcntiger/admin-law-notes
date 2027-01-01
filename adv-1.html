@@ -180,6 +180,15 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -197,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">심화</span><h1>1. 이름에 속지 않기: 형식과 실질</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①처분인가 아닌가</a><a href="#s2">②이름과 실질이 다른 것들</a><a href="#s3">③반대로 가는 쌍</a><a href="#s4">④공정력 논쟁</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
+  <nav id="nav"><a href="#s1">①처분인가 아닌가</a><a href="#s2">②이름과 실질이 다른 것들</a><a href="#s3">③반대로 가는 쌍</a><a href="#s4">④공정력 논쟁</a><a href="#x1">⑤반대로 가는 쌍 2</a><a href="#s5">최종점검</a><a href="#s6">기출유형</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -206,7 +215,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①처분인가 아닌가">
 <h2><span class="n">1</span>판례 O/X 모음</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>시험은 사실관계를 길게 쓰지만 물음은 하나입니다. <b>"권리·의무에 직접 영향을 주는가?"</b></p><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td>횡단보도 설치</td><td>도로 이정표·안내판 설치</td></tr><tr><td>건축신고 <b>반려</b>(2008두167)</td><td><span class="gt" role="button" tabindex="0" data-t="행정지도">행정지도</span>·계도</td></tr><tr><td>약제급여목록·상한금액 고시(2005두2506)</td><td>의료기관 표시판 글자크기 제한 규칙(2005두15168)</td></tr><tr><td>두밀분교 폐지 조례(95누8003)</td><td>일반적·추상적 법령(86누656)</td></tr><tr><td>도시계획결정(80누105)</td><td>내신성적 산정지침(94두33)</td></tr><tr><td>행정규칙에 근거한 징계성 경고(2001두3532)</td><td>군의관의 신체등위판정(93누3356)</td></tr><tr><td>기간제 조교수 <b>재임용 거부</b> 통지(2000두7735)</td><td>계약직 공무원 채용계약 해지(92누4611)</td></tr><tr><td>감면불인정 통지(2010두3541)</td><td>2차·3차 <span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span>계고(94누5144)</td></tr><tr><td>검사임용 거부(90누5825)</td><td><span class="gt" role="button" tabindex="0" data-t="통고처분">통고처분</span>(95누4674), <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span> 부과(2011두19369)</td></tr></table></div><ul><li>통고처분과 과태료는 영향이 없어서가 아니라 <b>별도의 불복절차</b>가 있어서 처분이 아닙니다.</li><li>사실행위라도 <b>권력적</b> 사실행위(강제격리, 단수 등)는 처분입니다. 그래서 쟁송법상 처분이 행정행위보다 넓습니다.</li></ul><div class="mn"><div class="t">"효과가 내 몸에 닿으면 처분"</div><div class="s">신체등급표는 아직 종이, 입영통지서는 내 몸에 닿는다</div></div><div class="trap">'법률에 근거가 없다', '절차를 안 거쳤다'는 처분성을 부정하는 이유가 아닙니다. <b><span class="gt" role="button" tabindex="0" data-t="본안">본안</span></b>에서 위법하다고 할 이유입니다.</div>
+<p>시험은 사실관계를 길게 쓰지만 물음은 하나입니다. <b>"권리·의무에 직접 영향을 주는가?"</b></p><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td>횡단보도 설치</td><td>도로 이정표·안내판 설치</td></tr><tr><td>건축신고 <b>반려</b>(<span class="cn">2008두167</span>)</td><td><span class="gt" role="button" tabindex="0" data-t="행정지도">행정지도</span>·계도</td></tr><tr><td>약제급여목록·상한금액 고시(<span class="cn">2005두2506</span>)</td><td>의료기관 표시판 글자크기 제한 규칙(<span class="cn">2005두15168</span>)</td></tr><tr><td>두밀분교 폐지 조례(<span class="cn">95누8003</span>)</td><td>일반적·추상적 법령(<span class="cn">86누656</span>)</td></tr><tr><td>도시계획결정(<span class="cn">80누105</span>)</td><td>내신성적 산정지침(<span class="cn">94두33</span>)</td></tr><tr><td>행정규칙에 근거한 징계성 경고(<span class="cn">2001두3532</span>)</td><td>군의관의 신체등위판정(<span class="cn">93누3356</span>)</td></tr><tr><td>기간제 조교수 <b>재임용 거부</b> 통지(<span class="cn">2000두7735</span>)</td><td>계약직 공무원 채용계약 해지(<span class="cn">92누4611</span>)</td></tr><tr><td>감면불인정 통지(<span class="cn">2010두3541</span>)</td><td>2차·3차 <span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span>계고(<span class="cn">94누5144</span>)</td></tr><tr><td>검사임용 거부(<span class="cn">90누5825</span>)</td><td><span class="gt" role="button" tabindex="0" data-t="통고처분">통고처분</span>(<span class="cn">95누4674</span>), <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span> 부과(<span class="cn">2011두19369</span>)</td></tr></table></div><ul><li>통고처분과 과태료는 영향이 없어서가 아니라 <b>별도의 불복절차</b>가 있어서 처분이 아닙니다.</li><li>사실행위라도 <b>권력적</b> 사실행위(강제격리, 단수 등)는 처분입니다. 그래서 쟁송법상 처분이 행정행위보다 넓습니다.</li></ul><div class="mn"><div class="t">"효과가 내 몸에 닿으면 처분"</div><div class="s">신체등급표는 아직 종이, 입영통지서는 내 몸에 닿는다</div></div><div class="trap">'법률에 근거가 없다', '절차를 안 거쳤다'는 처분성을 부정하는 이유가 아닙니다. <b><span class="gt" role="button" tabindex="0" data-t="본안">본안</span></b>에서 위법하다고 할 이유입니다.</div>
 <div class="sum">처분성은 '직접 영향', 근거와 절차는 본안!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -235,6 +244,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
 </section>
+<!-- x1 -->
+<section id="x1" data-nav="⑤반대로 가는 쌍 2">
+<h2><span class="n">5</span>기본 10~15단원에서 뒤집히는 짝</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<div class="tw"><table><tr><th>쟁점</th><th>A</th><th>B</th></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="변상금">변상금</span> 부과 / 일반재산 대부</td><td>처분</td><td>사법상 계약</td></tr><tr><td>공기업의 법률상 입찰참가제한 / 입찰보증금 귀속</td><td>처분</td><td>민사</td></tr><tr><td>지목변경 반려 / 토지대장 소유자명의변경 거부</td><td>처분 <b>○</b></td><td>처분 <b>✕</b></td></tr><tr><td>환경영향평가 누락 / 사전환경성검토 누락</td><td><b>무효</b></td><td><b>취소사유</b></td></tr><tr><td>위헌결정 <b>뒤</b>의 체납처분 / 위헌결정 <b>전</b>의 과세</td><td>무효</td><td>취소사유</td></tr><tr><td>등기우편 / 보통우편</td><td>도달 <span class="gt" role="button" tabindex="0" data-t="추정">추정</span> <b>○</b></td><td>추정 <b>✕</b></td></tr><tr><td>이사취임승인 취소의 취소 / 과세처분 취소의 취소</td><td>되살아남</td><td>되살아나지 않음</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="공매">공매</span>처분 / 공매통지</td><td>처분 <b>○</b></td><td>처분 <b>✕</b></td></tr><tr><td>건축법 / 농지법 <span class="gt" role="button" tabindex="0" data-t="이행강제금">이행강제금</span></td><td>항고소송</td><td><span class="gt" role="button" tabindex="0" data-t="비송사건">비송사건</span>절차</td></tr><tr><td>자치사무 / 기관위임사무의 <span class="gt" role="button" tabindex="0" data-t="양벌규정">양벌규정</span></td><td>지자체 처벌 <b>○</b></td><td>처벌 <b>✕</b></td></tr><tr><td>관용차 / 자기 차 사고의 <span class="gt" role="button" tabindex="0" data-t="경과실">경과실</span> 공무원</td><td>개인책임 <b>✕</b></td><td>개인책임 <b>○</b></td></tr><tr><td>주거이전비 / 환매금액</td><td><span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></td><td>민사소송</td></tr><tr><td>재외동포 / 일반 외국인의 <span class="gt" role="button" tabindex="0" data-t="사증">사증</span>발급 거부</td><td><span class="gt" role="button" tabindex="0" data-t="원고적격">원고적격</span> <b>○</b></td><td>원고적격 <b>✕</b></td></tr><tr><td>국가공무원 퇴직연금의 첫 결정 / 확정된 급여의 일부 거부</td><td>항고소송</td><td>당사자소송</td></tr><tr><td>행정심판 피청구인 경정 / 소송 피고경정</td><td>직권으로도 <b>○</b></td><td>원고 신청</td></tr><tr><td>대리 / 위임의 피고</td><td>피대리 행정청</td><td>수임청</td></tr></table></div><div class="mn"><div class="t">"짝을 가리고 반대쪽을 말해 보기"</div><div class="s">B칸을 손으로 가리고 A만 보고 답하기</div></div><div class="trap">지문은 한쪽의 결론을 다른 쪽에 붙입니다. '통지'인지 '처분'인지, '대리'인지 '위임'인지 낱말 하나를 확인하세요.</div>
+<div class="sum">한 낱말이 바뀌면 답이 뒤집힌다!</div>
+<div class="quiz" data-set="x1" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="x1">이 단원 암기 완료</label>
+</section>
 <!-- s5 -->
 <section id="s5" class="fin" data-nav="최종점검">
 <h2><span class="n">✔</span>최종 점검</h2>
@@ -257,15 +274,15 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
 const S={"s1":[["의료기관 표시판의 글자 크기를 제한하는 시행규칙 조항은 그 자체로 항고소송의 대상이 된다.",["O","X"],
-1,"일반적·추상적 법령일 뿐입니다(2005두15168)."],
+1,"일반적·추상적 법령일 뿐입니다(<span class=\"cn\">2005두15168<\/span>)."],
 ["기간제로 임용된 국공립대 조교수에 대한 임용기간 만료 통지는 처분에 해당한다.",["O","X"],
-0,"재임용 여부에 관한 합리적 심사를 받을 신청권이 있습니다(2000두7735)."],
+0,"재임용 여부에 관한 합리적 심사를 받을 신청권이 있습니다(<span class=\"cn\">2000두7735<\/span>)."],
 ["절차를 거치지 않은 처분은 처분으로서 존재하지 않으므로 소를 각하해야 한다.",["O","X"],
 1,"처분은 존재하고 위법 여부를 본안에서 판단합니다."]],
 "s2":[["행정재산의 사용·수익허가는 사법상 임대차계약에 해당한다.",["O","X"],
-1,"강학상 특허인 처분입니다(99두509)."],
+1,"강학상 특허인 처분입니다(<span class=\"cn\">99두509<\/span>)."],
 ["재건축조합설립인가는 조합설립행위를 보충하는 강학상 인가에 불과하다.",["O","X"],
-1,"설권적 처분입니다(2008다60568)."],
+1,"설권적 처분입니다(<span class=\"cn\">2008다60568<\/span>)."],
 ["적법하게 받은 영업허가를 이후의 법규 위반을 이유로 취소하는 것은 강학상 철회에 해당한다.",["O","X"],
 0,"성립 당시의 하자가 아니라 후발적 사유이기 때문입니다."]],
 "s3":[["과태료 재판에 대한 즉시항고에는 집행정지의 효력이 없다.",["O","X"],
@@ -273,29 +290,34 @@ const S={"s1":[["의료기관 표시판의 글자 크기를 제한하는 시행�
 ["영업정지처분과 과태료 부과는 모두 위반자의 고의 또는 과실을 요건으로 한다.",["O","X"],
 1,"영업정지 같은 제재처분은 원칙적으로 필요 없습니다."]],
 "s4":[["구성요건적 효력을 공정력과 구별하는 견해는 그 근거를 법적 안정성에서 찾는다.",["O","X"],
-1,"국가기관 상호 간의 권한 존중과 권력분립에서 찾습니다."]],
+1,"국가기관 상호 간의 권한 존중과 권력분립에서 찾습니다."]],"x1":[["환경영향평가를 거치지 않은 처분과 사전환경성검토를 거치지 않은 처분은 모두 당연무효이다.",["O","X"],
+1,"앞은 무효, 뒤는 취소사유입니다(<span class=\"cn\">2005두14363<\/span>, <span class=\"cn\">2009두2825<\/span>)."],
+["공매처분은 처분이지만 공매통지 자체는 처분이 아니다.",["O","X"],
+0,"<span class=\"cn\">84누201<\/span>, <span class=\"cn\">2010두25527<\/span>."],
+["권한의 대리와 위임에서 항고소송의 피고는 모두 처분을 실제로 한 기관이다.",["O","X"],
+1,"대리는 피대리 행정청, 위임은 수임청입니다."]],
 "s5":[["처분성이 부정되는 것은?",["건축신고 반려행위","약제급여목록 고시","도시계획결정","대집행 2차 계고"],
-3,"94누5144."],
+3,"<span class=\"cn\">94누5144<\/span>."],
 ["이름과 강학상 성질의 연결이 옳은 것은?",["재건축조합설립인가 – 특허","토지거래허가 – 특허","도로점용허가 – 허가","운전면허 – 특허"],
-0,"2008다60568."],
+0,"<span class=\"cn\">2008다60568<\/span>."],
 ["옳지 않은 것은?",["기각판결에도 기판력이 있다","직권취소의 효과는 원칙적으로 장래를 향한다","시행규칙의 인가기준은 법규명령이다","경과실만 있는 공무원 개인은 배상책임이 없다"],
 1,"원칙적으로 소급합니다(행정기본법 제18조 제1항)."]],
 "s6":[["<span class=\"tg\">2025 소방 7번 주제<\/span><br>항고소송의 대상이 되는 처분을 모두 고른 것은? (판례에 의함)<span class=\"sts\"><span>ㄱ. 병무청장의 병역의무 기피자 인적사항 공개결정<\/span><span>ㄴ. 수도의 단수처분<\/span><span>ㄷ. 군의관의 신체등위판정<\/span><span>ㄹ. 세무조사결정<\/span><span>ㅁ. 도로교통법상 통고처분<\/span><\/span>",["ㄱ, ㄴ, ㄷ","ㄱ, ㄴ, ㄹ","ㄴ, ㄹ, ㅁ","ㄷ, ㄹ, ㅁ"],
-1,"<span class=\"el\"><b>ㄱ<\/b> ○ 2018두49130.<\/span><span class=\"el\"><b>ㄴ<\/b> ○ 79누218.<\/span><span class=\"el\"><b>ㄷ<\/b> ✕ 그에 따른 병역처분이 대상입니다(93누3356).<\/span><span class=\"el\"><b>ㄹ<\/b> ○ 2009두23617.<\/span><span class=\"el\"><b>ㅁ<\/b> ✕ 별도의 불복절차가 있습니다(95누4674).<\/span>"],
+1,"<span class=\"el\"><b>ㄱ<\/b> ○ <span class=\"cn\">2018두49130<\/span>.<\/span><span class=\"el\"><b>ㄴ<\/b> ○ <span class=\"cn\">79누218<\/span>.<\/span><span class=\"el\"><b>ㄷ<\/b> ✕ 그에 따른 병역처분이 대상입니다(<span class=\"cn\">93누3356<\/span>).<\/span><span class=\"el\"><b>ㄹ<\/b> ○ <span class=\"cn\">2009두23617<\/span>.<\/span><span class=\"el\"><b>ㅁ<\/b> ✕ 별도의 불복절차가 있습니다(<span class=\"cn\">95누4674<\/span>).<\/span>"],
 ["<span class=\"tg\">2026 소방 8번 주제<\/span><br>처분성에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["과징금 감면신청에 대한 감면불인정 통지는 행정규칙에 근거했더라도 처분이다","근로복지공단의 개별 사업장 사업종류 변경결정은 보험료 부과를 위한 내부 준비행위여서 처분이 아니다","내부전산망에 입력했을 뿐 당사자에게 알리지 않은 입국금지결정은 처분이 아니다","처분인지 분명하지 않으면 상대방의 인식가능성과 예측가능성을 중요하게 고려한다"],
-1,"<span class=\"el\"><b>①<\/b> ○ 2010두3541.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 처분입니다(2019두61137).<\/span><span class=\"el\"><b>③<\/b> ○ 외부에 표시되지 않아 처분이 성립하지 않습니다(2017두38874).<\/span><span class=\"el\"><b>④<\/b> ○ 2019두61137.<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2010두3541<\/span>.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 처분입니다(<span class=\"cn\">2019두61137<\/span>).<\/span><span class=\"el\"><b>③<\/b> ○ 외부에 표시되지 않아 처분이 성립하지 않습니다(<span class=\"cn\">2017두38874<\/span>).<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">2019두61137<\/span>.<\/span>"],
 ["<span class=\"tg\">2025 소방 9번 주제<\/span><br>법조문의 이름과 강학상 성질을 바르게 연결한 것은? (판례에 의함)",["행정재산 사용·수익허가 – 사법상 계약","토지거래계약허가 – 인가","체류자격 변경허가 – 확인","재단법인 정관변경 허가 – 허가"],
-1,"<span class=\"el\"><b>①<\/b> 특허에 해당하는 처분입니다(99두509).<\/span><span class=\"el ok\"><b>②<\/b> 계약의 효력을 완성시킵니다(90다12243).<\/span><span class=\"el\"><b>③<\/b> 권한을 새로 주는 설권적 처분이고 재량행위입니다(2015두48846).<\/span><span class=\"el\"><b>④<\/b> 인가입니다(95누4810).<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> 특허에 해당하는 처분입니다(<span class=\"cn\">99두509<\/span>).<\/span><span class=\"el ok\"><b>②<\/b> 계약의 효력을 완성시킵니다(<span class=\"cn\">90다12243<\/span>).<\/span><span class=\"el\"><b>③<\/b> 권한을 새로 주는 설권적 처분이고 재량행위입니다(<span class=\"cn\">2015두48846<\/span>).<\/span><span class=\"el\"><b>④<\/b> 인가입니다(<span class=\"cn\">95누4810<\/span>).<\/span>"],
 ["무효와 취소의 구별에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["무효인 과세처분이라도 민사법원은 취소판결이 없으면 세금을 돌려주라고 판결할 수 없다","무효선언을 구하는 의미의 취소소송도 제소기간을 지켜야 한다","과세의 근거 법률이 위헌으로 결정된 뒤에 하는 체납처분은 당연무효이다","처분을 한 뒤에 근거 법률이 위헌으로 결정되면 그 사유는 원칙적으로 취소사유이다"],
-0,"<span class=\"el ok\"><b>①<\/b> ✕ 무효라면 민사법원이 바로 판단해 부당이득 반환을 명할 수 있습니다.<\/span><span class=\"el\"><b>②<\/b> ○ 형식이 취소소송이기 때문입니다.<\/span><span class=\"el\"><b>③<\/b> ○ 2010두10907.<\/span><span class=\"el\"><b>④<\/b> ○ 처분 당시에는 하자가 명백하지 않았습니다(92누9463).<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 무효라면 민사법원이 바로 판단해 부당이득 반환을 명할 수 있습니다.<\/span><span class=\"el\"><b>②<\/b> ○ 형식이 취소소송이기 때문입니다.<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2010두10907<\/span>.<\/span><span class=\"el\"><b>④<\/b> ○ 처분 당시에는 하자가 명백하지 않았습니다(<span class=\"cn\">92누9463<\/span>).<\/span>"],
 ["<span class=\"tg\">2026 소방 23번 주제<\/span><br>기속력과 기판력에 대한 설명으로 옳은 것은? (판례에 의함)",["기각판결에도 기속력이 있어 행정청은 그 처분을 직권으로 취소할 수 없다","행정심판 재결이 확정되면 기판력이 생긴다","취소소송에서 패소가 확정되면 그 기판력은 같은 처분의 무효확인소송에도 미친다","변론종결 전에 있던 같은 사유로 다시 한 거부처분은 취소사유가 있을 뿐이다"],
-2,"<span class=\"el\"><b>①<\/b> ✕ 기속력은 인용판결에만 있습니다.<\/span><span class=\"el\"><b>②<\/b> ✕ 생기지 않습니다(2013다6759).<\/span><span class=\"el ok\"><b>③<\/b> ○ 98다10854.<\/span><span class=\"el\"><b>④<\/b> ✕ 확정판결에 저촉되어 당연무효입니다(90누3560).<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 기속력은 인용판결에만 있습니다.<\/span><span class=\"el\"><b>②<\/b> ✕ 생기지 않습니다(<span class=\"cn\">2013다6759<\/span>).<\/span><span class=\"el ok\"><b>③<\/b> ○ <span class=\"cn\">98다10854<\/span>.<\/span><span class=\"el\"><b>④<\/b> ✕ 확정판결에 저촉되어 당연무효입니다(<span class=\"cn\">90누3560<\/span>).<\/span>"],
 ["공정력과 선결문제에 대한 설명으로 옳은 것을 모두 고른 것은? (판례에 의함)<span class=\"sts\"><span>ㄱ. 위법한 처분으로 손해를 입은 사람은 취소판결을 받지 않아도 국가배상을 청구할 수 있다<\/span><span>ㄴ. 과세처분에 취소사유만 있어도 민사법원은 바로 부당이득 반환을 명할 수 있다<\/span><span>ㄷ. 말로 한 소방 시정명령이 무효라면 형사법원은 명령 위반죄로 처벌할 수 없다<\/span><span>ㄹ. 나이를 속여 받은 운전면허라도 취소되기 전의 운전은 무면허운전이 아니다<\/span><\/span>",["ㄱ, ㄴ","ㄴ, ㄷ","ㄱ, ㄴ, ㄹ","ㄱ, ㄷ, ㄹ"],
-3,"<span class=\"el\"><b>ㄱ<\/b> ○ 72다337.<\/span><span class=\"el\"><b>ㄴ<\/b> ✕ 취소되기 전까지는 유효합니다(94다28000).<\/span><span class=\"el\"><b>ㄷ<\/b> ○ 2011도11109.<\/span><span class=\"el\"><b>ㄹ<\/b> ○ 80도2646.<\/span>"],
+3,"<span class=\"el\"><b>ㄱ<\/b> ○ <span class=\"cn\">72다337<\/span>.<\/span><span class=\"el\"><b>ㄴ<\/b> ✕ 취소되기 전까지는 유효합니다(<span class=\"cn\">94다28000<\/span>).<\/span><span class=\"el\"><b>ㄷ<\/b> ○ <span class=\"cn\">2011도11109<\/span>.<\/span><span class=\"el\"><b>ㄹ<\/b> ○ <span class=\"cn\">80도2646<\/span>.<\/span>"],
 ["<span class=\"tg\">2026 소방 17번 주제<\/span><br>일부취소에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["영업정지 기간이 지나치게 길면 법원은 적정한 기간을 넘는 부분만 취소할 수 있다","처분사유 일부가 인정되지 않아도 나머지 사유로 처분이 정당하면 처분을 취소하지 않는다","비공개 사유가 있는 부분과 없는 부분을 나눌 수 있으면 정보공개거부처분의 일부만 취소할 수 있다","과징금이 법정 최고한도액을 넘었다면 과징금 부과처분 전부를 취소한다"],
-0,"<span class=\"el ok\"><b>①<\/b> ✕ 기간을 정하는 것은 행정청의 재량이므로 전부를 취소해야 합니다.<\/span><span class=\"el\"><b>②<\/b> ○ 2003두1264.<\/span><span class=\"el\"><b>③<\/b> ○ 2003두12707.<\/span><span class=\"el\"><b>④<\/b> ○ 98두2270.<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 기간을 정하는 것은 행정청의 재량이므로 전부를 취소해야 합니다.<\/span><span class=\"el\"><b>②<\/b> ○ <span class=\"cn\">2003두1264<\/span>.<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2003두12707<\/span>.<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">98두2270<\/span>.<\/span>"],
 ["<span class=\"tg\">2024 소방 16번 주제<\/span><br>절차의 하자에 대한 설명으로 옳은 것은? (판례에 의함)",["환경영향평가를 거쳤어도 내용이 다소 부실하면 승인처분은 당연히 위법하다","이유제시의 흠은 소송이 진행되는 동안 언제든지 보완해 치유할 수 있다","사전통지를 하지 않은 침해적 처분은 당연무효이다","절차 위반으로 취소된 뒤 절차를 갖추어 같은 내용으로 다시 처분해도 기속력에 어긋나지 않는다"],
-3,"<span class=\"el\"><b>①<\/b> ✕ 평가를 안 한 것과 다름없을 정도가 아니면 당연히 위법하지는 않습니다(2003두12073).<\/span><span class=\"el\"><b>②<\/b> ✕ 불복 여부를 정하고 불복신청을 하는 데 지장이 없는 때까지 해야 합니다(82누420).<\/span><span class=\"el\"><b>③<\/b> ✕ 원칙적으로 취소사유입니다(99두5870).<\/span><span class=\"el ok\"><b>④<\/b> ○ 판결에서 지적한 위법사유를 보완한 새 처분입니다(97두22).<\/span>"]]};
+3,"<span class=\"el\"><b>①<\/b> ✕ 평가를 안 한 것과 다름없을 정도가 아니면 당연히 위법하지는 않습니다(<span class=\"cn\">2003두12073<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 불복 여부를 정하고 불복신청을 하는 데 지장이 없는 때까지 해야 합니다(<span class=\"cn\">82누420<\/span>).<\/span><span class=\"el\"><b>③<\/b> ✕ 원칙적으로 취소사유입니다(<span class=\"cn\">99두5870<\/span>).<\/span><span class=\"el ok\"><b>④<\/b> ○ 판결에서 지적한 위법사유를 보완한 새 처분입니다(<span class=\"cn\">97두22<\/span>).<\/span>"]]};
 const KEY='adm_adv1';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -444,7 +466,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"경과실":["輕過失","보통의 가벼운 부주의","이때 공무원 개인은 피해자에게 책임지지 않습니다."],"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공정력":["公定力","위법해도 취소되기 전까지는 유효하게 통하는 힘","무효인 처분에는 없습니다."],"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"본안":["本案","사건의 알맹이. 처분이 위법한지의 판단","요건을 갖춰야 본안으로 들어갑니다."],"부당이득":["不當利得","법률상 이유 없이 얻은 이익","무효인 과세처분으로 낸 세금은 부당이득이어서 돌려받습니다."],"선결문제":["先決問題","본 재판을 하려면 먼저 풀어야 하는 문제","부당이득 소송에서 과세처분이 무효인지 따지는 것입니다."],"설권":["設權","권리를 새로 설정하는 것","재건축조합 설립인가는 설권적 처분입니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"인용":["認容","주장을 받아들이는 것","원고가 이긴 것입니다. 남의 글을 따오는 인용(引用)과 다릅니다."],"중과실":["重過失","조금만 주의했어도 알 수 있었을 만큼 큰 부주의","공무원 개인은 고의나 중과실일 때만 배상책임을 집니다."],"직권취소":["職權取消","행정청이 스스로 위법하거나 부당한 처분을 취소하는 것","법원이나 위원회가 하는 쟁송취소와 구별합니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"철회":["撤回","적법했던 처분을 나중에 생긴 사정 때문에 없애는 것","장래를 향해 효력이 없어집니다."],"통고처분":["通告處分","벌금에 해당하는 돈을 내면 형사재판을 하지 않겠다고 알리는 것","교통 범칙금 통고입니다. 취소소송의 대상이 아닙니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."],"행정지도":["行政指導","협력을 구하며 권하고 조언하는 것","강제력이 없어 원칙적으로 처분이 아닙니다."]};
+const GL={"경과실":["輕過失","보통의 가벼운 부주의","이때 공무원 개인은 피해자에게 책임지지 않습니다."],"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공매":["公賣","압류한 재산을 공공기관이 공개적으로 파는 것","법원이 하는 경매와 비슷합니다."],"공정력":["公定力","위법해도 취소되기 전까지는 유효하게 통하는 힘","무효인 처분에는 없습니다."],"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"당사자소송":["當事者訴訟","대등한 당사자 사이의 공법 관계를 다투는 소송","소방공무원 초과근무수당 청구가 대표적입니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"변상금":["辨償金","나라 땅을 허락 없이 쓴 사람에게 물리는 돈","벌칙의 성격이 있는 처분이라 항고소송으로 다툽니다."],"본안":["本案","사건의 알맹이. 처분이 위법한지의 판단","요건을 갖춰야 본안으로 들어갑니다."],"부당이득":["不當利得","법률상 이유 없이 얻은 이익","무효인 과세처분으로 낸 세금은 부당이득이어서 돌려받습니다."],"비송사건":["非訟事件","다툼을 가리는 소송과 달리 법원이 간단한 절차로 처리하는 사건","농지법의 이행강제금은 이 절차로 다툽니다."],"사증":["査證","외국인이 우리나라에 들어올 수 있게 해 주는 허락. 비자","재외동포와 일반 외국인은 소송할 수 있는지가 다릅니다."],"선결문제":["先決問題","본 재판을 하려면 먼저 풀어야 하는 문제","부당이득 소송에서 과세처분이 무효인지 따지는 것입니다."],"설권":["設權","권리를 새로 설정하는 것","재건축조합 설립인가는 설권적 처분입니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"양벌규정":["兩罰規定","위반한 직원과 그 사업주를 함께 처벌하는 규정","사업주가 감독을 다했다면 처벌하지 않습니다."],"원고적격":["原告適格","소송을 낼 자격","법률상 이익이 있어야 합니다."],"이행강제금":["履行强制金","의무를 지킬 때까지 물리는 돈","형벌이 아니어서 벌금과 함께 부과할 수 있습니다."],"인용":["認容","주장을 받아들이는 것","원고가 이긴 것입니다. 남의 글을 따오는 인용(引用)과 다릅니다."],"중과실":["重過失","조금만 주의했어도 알 수 있었을 만큼 큰 부주의","공무원 개인은 고의나 중과실일 때만 배상책임을 집니다."],"직권취소":["職權取消","행정청이 스스로 위법하거나 부당한 처분을 취소하는 것","법원이나 위원회가 하는 쟁송취소와 구별합니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"철회":["撤回","적법했던 처분을 나중에 생긴 사정 때문에 없애는 것","장래를 향해 효력이 없어집니다."],"추정":["推定","반대 증거가 나올 때까지 일단 그렇다고 보는 것","'~으로 추정한다'로 씁니다. 반대 증거로 뒤집을 수 있습니다."],"통고처분":["通告處分","벌금에 해당하는 돈을 내면 형사재판을 하지 않겠다고 알리는 것","교통 범칙금 통고입니다. 취소소송의 대상이 아닙니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."],"행정지도":["行政指導","협력을 구하며 권하고 조언하는 것","강제력이 없어 원칙적으로 처분이 아닙니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');

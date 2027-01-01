@@ -180,6 +180,15 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -206,7 +215,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①행정심판 청구">
 <h2><span class="n">1</span>누가, 언제까지</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정심판법 제3조, 제5조, 제27조</div><div class="tw"><table><tr><th>종류</th><th>대상</th><th>기간 제한</th></tr><tr><td>취소심판</td><td>위법·<b>부당</b>한 처분</td><td>○</td></tr><tr><td>무효등확인심판</td><td>효력 유무·존재 여부</td><td>✕</td></tr><tr><td>의무이행심판 – <b>거부처분</b></td><td>거부</td><td>○</td></tr><tr><td>의무이행심판 – <b><span class="gt" role="button" tabindex="0" data-t="부작위">부작위</span></b></td><td>부작위</td><td>✕</td></tr></table></div><ul><li>기간: 안 날부터 <b>90일</b>, 있었던 날부터 <b>180일</b>. 소송의 1년과 다릅니다.</li><li><b>대통령</b>의 처분·부작위는 다른 법률에 규정이 없으면 행정심판 ✕</li><li>불가항력: 사유가 없어진 날부터 <b>14일</b>(국외 30일)</li></ul><h3>고지를 잘못했을 때</h3><div class="tw"><table><tr><th>행정청의 잘못</th><th>결과</th></tr><tr><td>기간을 <b>길게 잘못</b> 알림</td><td>그 잘못 알린 기간 안이면 적법</td></tr><tr><td>기간을 <b>안 알림</b></td><td>있었던 날부터 <b>180일</b> 안이면 적법</td></tr><tr><td>고지 자체를 안 함</td><td>처분이 <b>위법해지지는 않음</b>(87누529)</td></tr></table></div><div class="mn"><div class="t">"심판은 반년, 소송은 1년"</div><div class="s">180일 vs 1년</div></div><div class="trap">잘못 알린 기간의 특례는 <b>행정심판</b>에 관한 것입니다. 소송의 <span class="gt" role="button" tabindex="0" data-t="제소기간">제소기간</span>에는 그대로 적용되지 않습니다.</div>
+<div class="law">행정심판법 제3조, 제5조, 제27조</div><div class="tw"><table><tr><th>종류</th><th>대상</th><th>기간 제한</th></tr><tr><td>취소심판</td><td>위법·<b>부당</b>한 처분</td><td>○</td></tr><tr><td>무효등확인심판</td><td>효력 유무·존재 여부</td><td>✕</td></tr><tr><td>의무이행심판 – <b>거부처분</b></td><td>거부</td><td>○</td></tr><tr><td>의무이행심판 – <b><span class="gt" role="button" tabindex="0" data-t="부작위">부작위</span></b></td><td>부작위</td><td>✕</td></tr></table></div><ul><li>기간: 안 날부터 <b>90일</b>, 있었던 날부터 <b>180일</b>. 소송의 1년과 다릅니다.</li><li><b>대통령</b>의 처분·부작위는 다른 법률에 규정이 없으면 행정심판 ✕</li><li>불가항력: 사유가 없어진 날부터 <b>14일</b>(국외 30일)</li></ul><h3>고지를 잘못했을 때</h3><div class="tw"><table><tr><th>행정청의 잘못</th><th>결과</th></tr><tr><td>기간을 <b>길게 잘못</b> 알림</td><td>그 잘못 알린 기간 안이면 적법</td></tr><tr><td>기간을 <b>안 알림</b></td><td>있었던 날부터 <b>180일</b> 안이면 적법</td></tr><tr><td>고지 자체를 안 함</td><td>처분이 <b>위법해지지는 않음</b>(<span class="cn">87누529</span>)</td></tr></table></div><div class="mn"><div class="t">"심판은 반년, 소송은 1년"</div><div class="s">180일 vs 1년</div></div><div class="trap">잘못 알린 기간의 특례는 <b>행정심판</b>에 관한 것입니다. 소송의 <span class="gt" role="button" tabindex="0" data-t="제소기간">제소기간</span>에는 그대로 적용되지 않습니다.</div>
 <div class="sum">안 날 90일, 있은 날 180일! 불고지면 180일!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -261,7 +270,7 @@ const S={"s1":[["처분이 있었던 날부터 1년 안이면 행정심판을 �
 ["행정청이 심판청구 기간을 알리지 않았다면 처분이 있었던 날부터 180일 안에 청구할 수 있다.",["O","X"],
 0,"제27조 제6항."],
 ["행정심판 고지의무를 이행하지 않은 처분은 그 자체로 위법하다.",["O","X"],
-1,"심판청구 기간이 늘어날 뿐입니다(87누529)."],
+1,"심판청구 기간이 늘어날 뿐입니다(<span class=\"cn\">87누529<\/span>)."],
 ["부작위에 대한 의무이행심판도 청구기간의 제한을 받는다.",["O","X"],
 1,"적용되지 않습니다(제27조 제7항)."]],
 "s2":[["행정심판위원회는 집행정지로 목적을 달성할 수 있는 경우에도 임시처분을 할 수 있다.",["O","X"],
@@ -289,13 +298,13 @@ const S={"s1":[["처분이 있었던 날부터 1년 안이면 행정심판을 �
 ["행정기본법상 처분의 재심사에 대한 설명으로 옳은 것은?",["확정판결이 있어도 신청할 수 있다","처분이 있은 날부터 5년이 지나면 신청할 수 없다","안 날부터 90일 안에 신청해야 한다","처분을 유지한다는 결과에 대해 소송할 수 있다"],
 1,"제37조 제3항. 신청기간은 안 날부터 60일입니다."]],
 "s6":[["<span class=\"tg\">2025 소방 23번 주제<\/span><br>행정심판의 고지에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["이해관계인이 요구하면 행정심판의 대상인지 등을 지체 없이 알려 주어야 한다","청구기간을 실제보다 길게 알렸다면 그 기간 안에 한 심판청구는 적법하다","청구기간을 길게 잘못 알린 경우의 특례가 행정소송의 제소기간에 당연히 적용되지는 않는다","행정심판을 청구할 수 있다는 사실을 알리지 않은 처분은 그 자체로 위법하다"],
-3,"<span class=\"el\"><b>①<\/b> ○ 제58조 제2항.<\/span><span class=\"el\"><b>②<\/b> ○ 행정심판법 제27조 제5항.<\/span><span class=\"el\"><b>③<\/b> ○ 2000두6916.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 청구기간이 늘어날 뿐 처분이 위법해지지는 않습니다(87누529).<\/span>"],
+3,"<span class=\"el\"><b>①<\/b> ○ 제58조 제2항.<\/span><span class=\"el\"><b>②<\/b> ○ 행정심판법 제27조 제5항.<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2000두6916<\/span>.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 청구기간이 늘어날 뿐 처분이 위법해지지는 않습니다(<span class=\"cn\">87누529<\/span>).<\/span>"],
 ["<span class=\"tg\">2024 소방 25번 주제<\/span><br>행정심판의 청구에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["부작위에 대한 의무이행심판은 90일 안에 청구해야 한다","제목이 '진정서'여도 처분의 시정을 구하는 내용이면 행정심판청구로 볼 수 있다","대통령의 처분도 원칙적으로 행정심판의 대상이다","대표자가 정해진 비법인 사단이라도 자기 이름으로 심판을 청구할 수 없다"],
-1,"<span class=\"el\"><b>①<\/b> ✕ 기간 제한이 없습니다(제27조 제7항).<\/span><span class=\"el ok\"><b>②<\/b> ○ 98두2621.<\/span><span class=\"el\"><b>③<\/b> ✕ 다른 법률에 규정이 없으면 대상이 아닙니다(제3조 제2항).<\/span><span class=\"el\"><b>④<\/b> ✕ 할 수 있습니다(제14조).<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 기간 제한이 없습니다(제27조 제7항).<\/span><span class=\"el ok\"><b>②<\/b> ○ <span class=\"cn\">98두2621<\/span>.<\/span><span class=\"el\"><b>③<\/b> ✕ 다른 법률에 규정이 없으면 대상이 아닙니다(제3조 제2항).<\/span><span class=\"el\"><b>④<\/b> ✕ 할 수 있습니다(제14조).<\/span>"],
 ["<span class=\"tg\">2026 소방 21번 주제<\/span><br>재결의 이행을 확보하는 수단에 대한 설명으로 옳지 않은 것은?",["거부처분을 취소하는 재결을 행정청이 따르지 않으면 위원회가 직접 처분할 수 있다","처분의 성질 때문에 위원회가 직접 처분할 수 없는 경우에는 하지 않아도 된다","청구인은 간접강제 결정에 불복해 행정소송을 낼 수 있다","처분명령재결을 따르지 않는 행정청에도 간접강제를 할 수 있다"],
 0,"<span class=\"el ok\"><b>①<\/b> ✕ 직접 처분은 처분명령재결을 따르지 않을 때 합니다(제50조 제1항). 이 경우는 간접강제를 씁니다.<\/span><span class=\"el\"><b>②<\/b> ○ 제50조 제1항 단서.<\/span><span class=\"el\"><b>③<\/b> ○ 제50조의2 제4항.<\/span><span class=\"el\"><b>④<\/b> ○ 제50조의2 제1항.<\/span>"],
 ["<span class=\"tg\">2026 소방 21번 주제<\/span><br>재결의 효력에 대한 설명으로 옳은 것은? (판례에 의함)",["제3자의 청구로 허가가 취소되는 재결이 나오면 허가를 받았던 사람은 다툴 방법이 없다","재결이 확정되면 법원도 그와 다른 판단을 할 수 없다","재결의 기속력은 주문과 그 전제가 된 구체적 위법사유의 판단에 미친다","재결취소소송에서 재결 자체의 고유한 위법이 없으면 법원은 소를 각하한다"],
-2,"<span class=\"el\"><b>①<\/b> ✕ 재결 고유의 하자를 이유로 재결취소소송을 할 수 있습니다(96누10911).<\/span><span class=\"el\"><b>②<\/b> ✕ 재결에는 기판력이 없습니다(2013다6759).<\/span><span class=\"el ok\"><b>③<\/b> ○ 2003두7705.<\/span><span class=\"el\"><b>④<\/b> ✕ 기각합니다(93누16901).<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 재결 고유의 하자를 이유로 재결취소소송을 할 수 있습니다(<span class=\"cn\">96누10911<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 재결에는 기판력이 없습니다(<span class=\"cn\">2013다6759<\/span>).<\/span><span class=\"el ok\"><b>③<\/b> ○ <span class=\"cn\">2003두7705<\/span>.<\/span><span class=\"el\"><b>④<\/b> ✕ 기각합니다(<span class=\"cn\">93누16901<\/span>).<\/span>"],
 ["<span class=\"tg\">2025 소방 23번 주제<\/span><br>행정심판의 재결에 대한 설명으로 옳지 않은 것은?",["위원회는 심리 결과 위반이 중하다고 보면 원처분보다 무거운 처분으로 바꿀 수 있다","사정재결을 할 때에는 주문에 처분이 위법하거나 부당함을 밝혀야 한다","재결은 심판청구서를 받은 날부터 60일 안에 하고, 부득이하면 30일을 연장할 수 있다","무효등확인심판에서는 사정재결을 할 수 없다"],
 0,"<span class=\"el ok\"><b>①<\/b> ✕ 불이익변경이 금지됩니다(제47조 제2항).<\/span><span class=\"el\"><b>②<\/b> ○ 제44조 제1항.<\/span><span class=\"el\"><b>③<\/b> ○ 제45조 제1항.<\/span><span class=\"el\"><b>④<\/b> ○ 제44조 제3항.<\/span>"],
 ["행정심판의 집행정지와 임시처분에 대한 설명으로 옳은 것은?",["행정심판의 집행정지는 '회복하기 어려운 손해'를 요건으로 한다","임시처분은 집행정지로 목적을 달성할 수 있으면 허용되지 않는다","행정심판을 청구하면 처분의 집행이 자동으로 정지된다","행정소송법에도 임시처분 제도가 있다"],

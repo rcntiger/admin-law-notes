@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>판결의 효력 · 행정법총론 입문</title>
-<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 판결의 효력 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
+<title>판결이 난 뒤 · 행정법총론 입문</title>
+<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 판결이 난 뒤 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 4단계(읽기·문제·빈칸·복습)로 공부한다.">
 <style>
 
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--sub:#5b6475;--line:#e3e6ec;--acc:#2f9e44;--acc2:#1c7ed6;--mn:#fff4e6;--mnb:#ffa94d;--ok:#2f9e44;--trap:#fff5f5;--trapb:#fa5252;--hl:#fff3bf;--dim:#b4bac5}
@@ -180,6 +180,25 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
+
+/* 입문 4단계 */
+.rd{flex-wrap:wrap;gap:6px;overflow:visible;max-width:640px;margin:0 auto}
+.rd button,html[data-m="tab"] .rd button{flex:1;width:auto;height:34px;border-radius:9px;font-size:14px;font-weight:600;white-space:nowrap}
+.rd button i{font-style:normal;font-size:12px;opacity:.75;margin-right:4px}
+.rd .h{flex:1 0 100%;margin:0;font-size:12.5px;text-align:center}
+.chk7 button{width:auto;padding:0 12px;font-size:13.5px}
+section{scroll-margin-top:170px}
+body[data-r="4"] section .trap{display:block!important}
+th,td{word-break:keep-all;overflow-wrap:break-word}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -195,43 +214,43 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </head>
 <body>
 <header>
-  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>6. 판결의 효력</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
+  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>6. 판결이 난 뒤</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①판결과 사정판결</a><a href="#s2">②형성력</a><a href="#s3">③기판력</a><a href="#s4">④기속력</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①처분이 사라진다</a><a href="#s2">②다시 꺼내지 않는다</a><a href="#s3">③행정청도 따라야 한다</a><a href="#s4">④졌지만 네 말이 맞다</a><a href="#s5">최종점검</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
-<div class="part">이긴 뒤에 생기는 세 가지 힘 (어려우면 2회독 때 다시)</div>
+<div class="part">이기면 무엇이 달라질까 (어려우면 기본을 본 뒤 다시)</div>
 
 <!-- s1 -->
-<section id="s1" data-nav="①판결과 사정판결">
-<h2><span class="n">1</span>이유는 있지만 기각합니다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정소송법 제28조</div><ul><li>판결문은 결론인 <b>주문</b>과 근거인 <b>이유</b>로 나뉩니다.</li><li>판결은 선고된다고 끝이 아닙니다. 더 다툴 수 없게 되어야 <b>확정</b>됩니다.</li></ul><p><b class="k"><span class="gt" role="button" tabindex="0" data-t="사정판결">사정판결</span></b>: 처분이 위법해도 취소하면 <b>현저히 공공복리에 적합하지 않을 때</b> 원고의 청구를 <b><span class="gt" role="button" tabindex="0" data-t="기각">기각</span></b>하는 판결</p><ul><li>예: 재개발 아파트가 다 지어져 수천 가구가 입주 직전인데, 초기 인가의 <span class="gt" role="button" tabindex="0" data-t="하자">하자</span>가 발견된 경우</li><li>주문에 처분이 <b>위법함을 명시</b>합니다.</li><li>소송비용은 <b>피고(행정청)</b>가 부담합니다.</li><li>원고는 손해배상 등 구제방법을 같은 소송에 병합해 청구할 수 있습니다.</li></ul><div class="mn"><div class="t">"졌지만 네 말이 맞다"</div><div class="s">기각이지만 주문에 '위법' 두 글자를 적고, 돈은 행정청이 낸다</div></div><div class="trap">사정판결은 <b><span class="gt" role="button" tabindex="0" data-t="인용">인용</span>이 아니라 기각</b>판결입니다. 그리고 <b>무효</b>인 처분에는 할 수 없습니다.</div>
-<div class="sum">위법하지만 공익 때문에 기각! 주문에 위법 명시, 비용은 피고!</div>
+<section id="s1" data-nav="①처분이 사라진다">
+<h2><span class="n">1</span>취소판결은 과거까지 지운다</h2>
+<div class="law">행정소송법 제29조</div><div class="st">식당 허가가 취소됐는데 사장님이 계속 장사했습니다. 무허가 영업으로 벌을 받을 처지입니다. 그런데 얼마 뒤 소송에서 이겨 "허가 취소는 잘못이었다"는 판결이 났습니다. 그동안의 장사는 무허가였을까요?</div><dl class="vo"><div><dt>확정</dt><dd>더 이상 다툴 수 없게 되어 판결이 굳어지는 것</dd></div></dl><ul><li>취소판결이 확정되면 처분은 <b>처음부터 없던 일</b>이 됩니다. 행정청이 따로 취소하지 않아도 됩니다.</li><li>그래서 사장님의 장사는 <b class="k">무허가 영업이 아닙니다</b>.</li><li>이 효력은 소송에 참여하지 않은 <b>다른 사람에게도</b> 미칩니다.</li></ul><div class="mn"><div class="t">"취소판결은 처음까지 지우는 지우개"</div><div class="s">오늘부터 없애는 것이 아니라 처분한 날까지 거슬러 지운다</div></div><div class="trap">"판결이 난 <b>때부터 앞으로</b> 효력을 잃는다"는 틀린 지문입니다.</div>
+<div class="sum">취소판결이 확정되면 처음부터 없던 일!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
 </section>
 <!-- s2 -->
-<section id="s2" data-nav="②형성력">
-<h2><span class="n">2</span>판결만으로 처분이 사라진다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원 1993.6.25. 93도277</div><p>취소판결이 확정되면 행정청이 따로 취소하지 않아도 처분은 <b>바로</b>, <b>처음부터</b> 없던 것이 됩니다.</p><ul><li><b>형성효</b>: 별도 행위 없이 효력 소멸 / <b><span class="gt" role="button" tabindex="0" data-t="소급">소급</span>효</b>: 처분 당시로 거슬러 / <b><span class="gt" role="button" tabindex="0" data-t="제3자효">제3자효</span></b>: 소송 밖의 사람에게도(제29조)</li></ul><p>사례: 영업허가가 취소된 뒤에도 영업한 업주가 나중에 취소소송에서 이겼다면?</p><ul><li>허가취소처분이 처음부터 없던 것이 되므로 그동안의 영업은 <b class="k">무허가영업이 아닙니다</b>.</li></ul><div class="mn"><div class="t">"지우개는 처음까지 지운다"</div><div class="s">취소판결은 처분한 날까지 거슬러 지우는 지우개</div></div><div class="trap">'취소판결이 확정된 때부터 장래를 향해 효력을 잃는다'는 지문은 틀립니다. 소급합니다.</div>
-<div class="sum">판결 확정 = 처분은 처음부터 없던 일!</div>
+<section id="s2" data-nav="②다시 꺼내지 않는다">
+<h2><span class="n">2</span>끝난 재판은 끝난 것</h2>
+<div class="st">친구와 다툰 일을 선생님이 정리해 주셨습니다. 그런데 다음 날 똑같은 일로 또 따집니다. 이러면 끝이 없습니다. 재판도 같습니다.</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="기판력">기판력</span></dt><dd>확정된 판결과 반대되는 말을 다시 하지 못하게 막는 힘</dd></div></dl><div class="tw"><table><tr><th>확정된 판결</th><th>다음부터 할 수 없는 말</th></tr><tr><td>처분이 위법하다 (원고 승)</td><td>"그 처분은 적법했다"</td></tr><tr><td>처분이 적법하다 (원고 패)</td><td>"그 처분은 위법하니 무효다"</td></tr></table></div><ul><li>이기든 지든 <b>둘 다</b> 생깁니다.</li></ul><div class="mn"><div class="t">"끝난 일은 다시 꺼내지 않기"</div><div class="s">기판력은 재탕 금지</div></div>
+<div class="sum">이긴 판결도 진 판결도 다시 뒤집지 못한다!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
 </section>
 <!-- s3 -->
-<section id="s3" data-nav="③기판력">
-<h2><span class="n">3</span>끝난 재판은 다시 뒤집지 못한다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원 1998.7.24. 98다10854</div><p><b class="k"><span class="gt" role="button" tabindex="0" data-t="기판력">기판력</span></b>: 확정된 판단과 <b>모순되는 주장과 판단을 막는 힘</b>. 같은 다툼이 끝없이 반복되면 안 되기 때문입니다.</p><ul><li><span class="gt" role="button" tabindex="0" data-t="인용">인용</span>판결 확정 → 처분이 <b>위법</b>하다는 점에 기판력</li><li><span class="gt" role="button" tabindex="0" data-t="기각">기각</span>판결 확정 → 처분이 <b>적법</b>하다는 점에 기판력</li><li>그래서 취소소송에서 져서 확정되면, 같은 처분에 <b>무효확인소송</b>을 내도 이길 수 없습니다.</li><li>미치는 범위: 판결 <b>주문</b>에 포함된 것</li></ul><div class="mn"><div class="t">"기판력은 재탕 금지"</div><div class="s">끝난 판결은 다시 끓이지 않는다</div></div>
-<div class="sum">인용도 기각도 기판력! 주문에만 미친다!</div>
+<section id="s3" data-nav="③행정청도 따라야 한다">
+<h2><span class="n">3</span>똑같은 일을 또 할 수 없다</h2>
+<div class="law">행정소송법 제30조</div><div class="st">법원이 "비상구를 막은 적이 없다"며 사용금지를 취소했습니다. 그런데 소방서장이 며칠 뒤 <b>똑같은 이유로</b> 또 사용금지를 했습니다. 판결이 소용없어집니다. 그래서 법은 행정청을 묶어 둡니다.</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="기속력">기속력</span></dt><dd>원고가 <b>이긴</b> 판결을 행정청이 따르도록 묶는 힘</dd></div></dl><div class="tw"><table><tr><th>다시 한 처분</th><th>할 수 있나</th></tr><tr><td><b>같은</b> 비상구를 막았다는 같은 이유로 또</td><td>✕ 무효</td></tr><tr><td>다른 날 소화기가 없었다는 <b>다른</b> 이유로</td><td>○</td></tr><tr><td>미리 알리지 않아서 취소됐는데, 이번에는 <b>제대로 알리고</b></td><td>○</td></tr></table></div><ul><li>신청을 거절한 처분이 취소되면, 행정청은 <b>다시 답을 해야</b> 합니다.</li></ul><div class="mn"><div class="t">"같은 이유는 안 되고, 다른 이유는 된다"</div><div class="s">이유가 되는 사실이 같은지 본다</div></div><div class="trap">기속력은 원고가 <b>이긴 판결에만</b> 있습니다. <span class="gt" role="button" tabindex="0" data-t="기판력">기판력</span>과 다른 점입니다.</div>
+<div class="sum">같은 이유로 다시 하면 무효, 잘못을 고쳐서 다시 하면 가능!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
 </section>
 <!-- s4 -->
-<section id="s4" data-nav="④기속력">
-<h2><span class="n">4</span>행정청은 판결에 따라야 한다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정소송법 제30조</div><p><b class="k"><span class="gt" role="button" tabindex="0" data-t="기속력">기속력</span></b>: 취소<b><span class="gt" role="button" tabindex="0" data-t="인용">인용</span></b>판결이 확정되면 행정청이 판결의 취지에 <b>따르도록 묶는 힘</b></p><ul><li><b>반복금지</b>: 같은 사유로 같은 처분을 다시 못 함</li><li><b>재처분의무</b>: 거부처분이 취소되면 다시 답을 해야 함</li></ul><p>핵심은 "<b>같은 사유</b>인가"입니다. <b><span class="gt" role="button" tabindex="0" data-t="기본적 사실관계">기본적 사실관계</span>가 동일</b>하면 안 되고, 다르면 됩니다.</p><div class="tw"><table><tr><th>판결에서 잘못이라고 한 것</th><th>다시 한 처분의 사유</th><th>가능?</th></tr><tr><td>비상구를 폐쇄한 사실이 없다</td><td>또 그 비상구 폐쇄를 이유로</td><td>✕ 기속력 위반</td></tr><tr><td>비상구를 폐쇄한 사실이 없다</td><td>다른 날 소화기 미비치를 이유로</td><td>○ 다른 사실</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>를 안 했다(절차)</td><td>사전통지를 제대로 거쳐 다시</td><td>○ <span class="gt" role="button" tabindex="0" data-t="하자">하자</span> 보완</td></tr></table></div><div class="mn"><div class="t">"팩트가 같으면 반항, 다르면 새 처분"</div><div class="s">날짜·사람·내용이 같은 사건이면 판결에 대드는 것</div></div><div class="trap">기속력을 어긴 처분은 <b>당연무효</b>입니다(90누3560).</div><div class="trap">기속력은 <b>인용판결에만</b> 있습니다. <span class="gt" role="button" tabindex="0" data-t="기각">기각</span>판결 뒤에 행정청이 스스로 처분을 취소하는 것은 가능합니다.</div>
-<div class="sum">인용판결만 기속력! 같은 사유 반복은 무효, 다른 사유는 가능!</div>
+<section id="s4" data-nav="④졌지만 네 말이 맞다">
+<h2><span class="n">4</span>사정판결</h2>
+<div class="law">행정소송법 제28조</div><div class="st">재개발 허가가 위법했다는 것이 드러났습니다. 그런데 아파트가 다 지어져 수천 가족이 이사를 기다리고 있습니다. 지금 취소하면 어떻게 될까요?</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="사정판결">사정판결</span></dt><dd>처분이 위법하지만, 취소하면 모두에게 너무 큰 피해가 생겨 원고를 <b>지게</b> 하는 판결</dd></div></dl><ul><li>결과는 <b><span class="gt" role="button" tabindex="0" data-t="기각">기각</span></b>(원고 패소)입니다.</li><li>대신 판결문에 "<b>처분이 위법하다</b>"고 분명히 적습니다.</li><li>소송 비용은 이긴 <b>행정청</b>이 냅니다. 원고는 손해를 물어 달라고 할 수 있습니다.</li></ul><div class="mn"><div class="t">"졌지만 네 말이 맞다"</div><div class="s">기각인데 '위법'이라고 적고, 돈은 행정청이 낸다</div></div><div class="trap"><b>무효</b>인 처분에는 사정판결을 할 수 없습니다. 지킬 처분이 처음부터 없기 때문입니다.</div>
+<div class="sum">위법하지만 모두를 위해 기각. 위법하다고 적고 비용은 행정청!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
 </section>
@@ -245,31 +264,32 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
-<div class="pn"><a href="intro-5.html"><small>← 이전</small>입문 5. 처분의 하자: 무효와 취소</a><a class="nx" href="intro-7.html"><small>다음 →</small>입문 7. 행정의 실효성 확보수단</a></div>
+<div class="pn"><a href="intro-5.html"><small>← 이전</small>입문 5. 잘못된 처분: 무효와 취소</a><a class="nx" href="intro-7.html"><small>다음 →</small>입문 7. 의무를 지키게 하는 방법</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
-const S={"s1":[["사정판결을 할 때 법원은 판결의 주문에서 처분이 위법함을 명시해야 한다.",["O","X"],
-0,"행정소송법 제28조 제1항."],
-["사정판결로 원고가 패소하면 소송비용은 원고가 부담한다.",["O","X"],
-1,"피고가 부담합니다(제32조)."]],
-"s2":[["영업허가취소처분이 나중에 쟁송으로 취소되어도 그 사이의 영업은 무허가영업이다.",["O","X"],
-1,"93도277."],
-["처분을 취소하는 확정판결은 소송에 참여하지 않은 제3자에게도 효력이 있다.",["O","X"],
-0,"행정소송법 제29조 제1항."]],
-"s3":[["취소소송에서 기각판결이 확정되어도 그 처분의 무효확인소송에는 기판력이 미치지 않는다.",["O","X"],
-1,"미칩니다(98다10854)."],
-["기판력은 인용판결뿐 아니라 기각판결에도 인정된다.",["O","X"],
-0,"기속력과 다른 점입니다."]],
-"s4":[["절차상 하자로 처분이 취소된 뒤 적법한 절차를 거쳐 다시 같은 내용의 처분을 할 수 있다.",["O","X"],
-0,"하자를 보완한 새 처분입니다(86누91)."],
-["기각판결이 확정되면 행정청은 그 처분을 직권으로 취소할 수 없다.",["O","X"],
-1,"기속력은 인용판결에만 있으므로 직권취소할 수 있습니다."],
-["취소판결의 기속력에 어긋나는 처분은 취소사유가 있을 뿐 당연무효는 아니다.",["O","X"],
-1,"당연무효입니다."]],
-"s5":[["기판력과 기속력의 비교로 옳은 것은?",["기속력은 기각판결에도 있다","기판력은 판결 이유 전체에 미친다","기판력은 인용판결에만 있다","기속력은 주문과 이유 중 위법사유 판단에 미친다"],
-3,"기속력은 주문과 그 전제가 된 구체적 위법사유 판단에 미칩니다."],
-["사정판결에 대한 설명으로 틀린 것은?",["무효확인소송에서도 할 수 있다","청구를 기각하는 판결이다","주문에 위법함을 명시한다","원고는 손해배상 청구를 병합할 수 있다"],
-0,"무효등확인소송에는 사정판결 규정이 준용되지 않습니다."]]};
+const S={"s1":[["취소판결이 확정되면 처분은 처음부터 없던 것이 된다.",["O","X"],
+0,"거슬러 올라가 효력을 잃습니다."],
+["허가 취소가 잘못이었다는 판결이 나도, 그동안 장사한 것은 무허가 영업으로 처벌된다.",["O","X"],
+1,"취소처분이 처음부터 없던 일이 됩니다."]],
+"s2":[["취소소송에서 져서 확정됐다면, 같은 처분을 무효라고 주장하는 소송을 내도 이기기 어렵다.",["O","X"],
+0,"이미 적법하다고 정해졌기 때문입니다."],
+["기판력은 원고가 이긴 판결에만 생긴다.",["O","X"],
+1,"진 판결에도 생깁니다."]],
+"s3":[["절차를 어겨 취소된 처분은 절차를 제대로 지켜도 다시 할 수 없다.",["O","X"],
+1,"잘못을 고쳤으므로 다시 할 수 있습니다."],
+["판결에서 잘못이라고 한 이유로 똑같은 처분을 또 하면 무효이다.",["O","X"],
+0,"기속력을 어긴 처분입니다."]],
+"s4":[["사정판결을 할 때는 처분이 위법하다는 것을 판결문의 결론 부분에 적어야 한다.",["O","X"],
+0,"이 결론 부분을 '주문'이라고 합니다."],
+["사정판결로 원고가 지면 소송 비용도 원고가 낸다.",["O","X"],
+1,"처분이 위법했으므로 행정청이 냅니다."]],
+"s5":[["원고가 이긴 판결에만 생기는 힘은?",["기속력","기판력","공정력","불가쟁력"],
+0,"행정청이 판결을 따르도록 묶는 힘입니다."],
+["사정판결에 대한 설명으로 틀린 것은?",["원고가 진다","처분이 위법하다고 적는다","무효인 처분에도 할 수 있다","비용은 행정청이 낸다"],
+2,"무효인 처분에는 할 수 없습니다."],
+["거절한 처분이 판결로 취소되면 행정청은 신청에 다시 답해야 한다.",["O","X"],
+0,"기속력 때문입니다."]]};
+try{const k='adm_intro6';if(!localStorage.getItem(k+'_v2')){localStorage.removeItem(k+'_wrong');localStorage.setItem(k+'_v2','1')}}catch(e){}
 const KEY='adm_intro6';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -296,44 +316,44 @@ function mount(box){
 }
 document.querySelectorAll('.quiz').forEach(mount);
 let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-const links=document.querySelectorAll('#nav a'),RK=KEY+'_round';
-const HINT=['','제목·소제목·요약만 훑기','흐름 읽기 · 굵은 글씨만 진하게','핵심 키워드 잡기','본문 정독 + 연상 암기','함정 확인 + 단원 문제','빈칸 떠올리기 · 탭하면 보임','요약·연상 → 최종 점검 · 틀린 문제'];
-let R=1;try{R=+localStorage.getItem(RK)||+localStorage.getItem('adm_round')||1}catch(e){}
-st._r=st._r||{};
+const links=document.querySelectorAll('#nav a'),RK=KEY+'_step';
+const M=[0,4,5,6,7],NM=['','읽기','문제','빈칸','복습'],HINT=['','본문을 읽습니다. 모르는 말은 점선을 누르세요','읽은 날 바로 풉니다. 틀려도 해설까지 보세요','다음 날, 가린 말을 떠올립니다. 누르면 보입니다','3~4일 뒤, 틀린 문제만 다시 풉니다'];
+let R=1;try{const o=+localStorage.getItem(KEY+'_round')||0;R=+localStorage.getItem(RK)||(o?Math.max(1,o-3):0)||+localStorage.getItem('adm_step')||1;if(!M[R])R=1}catch(e){}
+st._r=st._r||{};st._s=st._s||{};
 const C7=[...document.querySelectorAll('.chk')].map(lb=>{
   const k=lb.querySelector('input').dataset.k;
-  if(!st._r[k])st._r[k]=st[k]===true?'1000000':'0000000';
+  if(!st._s[k])st._s[k]=(st._r[k]||'0000000').slice(3);
   const d=document.createElement('div');d.className='chk chk7';d.dataset.k=k;
-  d.innerHTML='<span>회독 체크</span>'+[1,2,3,4,5,6,7].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');
+  d.innerHTML='<span>마친 단계</span>'+[1,2,3,4].map(n=>'<button type="button" data-n="'+n+'">'+NM[n]+'</button>').join('');
   lb.replaceWith(d);
   d.addEventListener('click',e=>{const n=+e.target.dataset.n;if(!n)return;
-    const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
-    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
+    const a=st._s[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._s[k]=a.join('');st[k]=st._s[k]==='1111';save();paintR();
+    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._s[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.innerHTML='📝 최종 점검 문제는 <b>문제</b>와 <b>복습</b> 단계에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
-function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
+function doneIn(r){return C7.filter(c=>st._s[c.dataset.k][r-1]==='1').length}
 function paintR(){
-  document.body.dataset.r=R;
-  C7.forEach((c,i)=>{const s=st._r[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
+  document.body.dataset.r=M[R];
+  C7.forEach((c,i)=>{const s=st._s[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
     if(links[i])links[i].classList.toggle('done',s[R-1]==='1')});
   const n=doneIn(R);
-  document.getElementById('prog').textContent=R+'회독 '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
-  document.getElementById('rd').innerHTML='<small>회독</small>'+[1,2,3,4,5,6,7].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'">'+r+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
+  document.getElementById('prog').textContent=NM[R]+' '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
+  document.getElementById('rd').innerHTML=[1,2,3,4].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'"><i>'+r+'</i>'+NM[r]+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
 }
-function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_round',r)}catch(e){}
+function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_step',r)}catch(e){}
   document.querySelectorAll('.bl.open').forEach(x=>x.classList.remove('open'));
   document.querySelectorAll('.quiz').forEach(applyWrong);paintR();if(window.repage)window.repage()}
-document.getElementById('rd').addEventListener('click',e=>{const r=+e.target.dataset.r;if(r)setRound(r)});
+document.getElementById('rd').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setRound(+b.dataset.r)});
 function toast(r){const old=document.querySelector('.toast');if(old)old.remove();
   const t=document.createElement('div');t.className='toast';
-  t.innerHTML='<span>✅ '+r+'회독 완료!</span>'+(r<7?'<button type="button">'+(r+1)+'회독 시작</button>':'')+'<button type="button" class="x">✕</button>';
+  t.innerHTML='<span>'+['','읽기 완료! 이어서 바로 문제를 풀어 보세요','문제 완료! 빈칸은 내일 하면 더 오래 남습니다','빈칸 완료! 복습은 3~4일 뒤에 하세요','이 단원은 끝났습니다'][r]+'</span>'+(r<4?'<button type="button">'+NM[r+1]+' 시작</button>':'')+'<button type="button" class="x">✕</button>';
   t.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;if(!e.target.classList.contains('x'))setRound(r+1);t.remove()});
   document.body.appendChild(t);setTimeout(()=>t.remove(),8000)}
 /* 6회독 빈칸: 핵심어·수치·연상 풀이 */
-document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
-document.addEventListener('click',e=>{if(R!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
+document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s,main section .vo dt').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
+document.addEventListener('click',e=>{if(M[R]!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
 save();paintR();
 /* 보기 방식: card(카드 넘기기) / one(한 단원씩) / all(전체) */
 (function(){
@@ -355,10 +375,12 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=M[R]===5||M[R]===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];
+    if(M[R]===5){quiz.els=body.els.filter(x=>x.tagName==='H2').concat(quiz.els);return[quiz]}
+    if(M[R]===7)return[{els:kids,t:'📖 요약 + 📝 틀린 문제',quiz:1}];
     if(!body.els.some(x=>x.tagName!=='H2'&&!x.classList.contains('law'))){quiz.els=body.els.concat(quiz.els);return[quiz]}
     return[body,quiz];
   }
@@ -418,7 +440,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기본적 사실관계":["基本的 事實關係","법률 평가를 하기 전의 구체적인 사건 자체","같은 날 같은 행위면 근거 조문이 달라도 동일합니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"사정판결":["事情判決","위법하지만 공공복리 때문에 취소하지 않고 기각하는 판결","주문에 위법하다고 밝혀야 합니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"인용":["認容","주장을 받아들이는 것","원고가 이긴 것입니다. 남의 글을 따오는 인용(引用)과 다릅니다."],"제3자효":["第三者效","판결의 효력이 소송 밖의 사람에게도 미치는 것","취소판결의 효력은 제3자에게도 있습니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
+const GL={"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"사정판결":["事情判決","위법하지만 공공복리 때문에 취소하지 않고 기각하는 판결","주문에 위법하다고 밝혀야 합니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');

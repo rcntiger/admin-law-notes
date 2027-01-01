@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>행정행위 자세히 · 행정법총론 기본</title>
+<meta name="claude:search" content="소방 공채 행정법총론 기본 단계 학습노트. 행정행위 자세히 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
+<style>
+
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--sub:#5b6475;--line:#e3e6ec;--acc:#1c6fd1;--acc2:#1c7ed6;--mn:#fff4e6;--mnb:#ffa94d;--ok:#2f9e44;--trap:#fff5f5;--trapb:#fa5252;--hl:#fff3bf;--dim:#b4bac5}
+@media (prefers-color-scheme:dark){:root{--bg:#14161b;--card:#1d2027;--ink:#e7e9ee;--sub:#9aa3b2;--line:#2c313b;--acc:#5aa9ff;--acc2:#4dabf7;--mn:#2b2218;--mnb:#c77a2c;--ok:#51cf66;--trap:#2b1a1c;--trapb:#e03131;--hl:#4a3f12;--dim:#5d6470}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.6;font-size:15.5px}
+a{color:var(--acc2)}
+header{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:8px;padding:6px 12px}
+.top h1{font-size:15px;margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .home{font-size:12px;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:2px 8px;color:var(--sub);flex:none}
+.prog{font-size:12px;color:var(--sub);flex:none}
+.bar{height:3px;background:var(--line)}.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+nav{display:flex;gap:6px;overflow-x:auto;padding:6px 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav a.done{border-color:var(--ok);color:var(--ok)}
+nav a.cur{background:var(--acc);border-color:var(--acc);color:#fff}
+.vbtn{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 8px;color:var(--sub);background:var(--card);flex:none;cursor:pointer}
+body.one main>section,body.one main>.part{display:none}
+body.one main>section.cur,body.one main>.part.cur{display:block}
+.snav{display:none;gap:8px;margin-top:14px}
+body.one .snav{display:flex}
+.snav button{flex:1;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:14px;cursor:pointer}
+.snav button:disabled{opacity:.35;cursor:default}
+main{max-width:760px;margin:0 auto;padding:8px 8px 40px}
+.part{font-size:13px;font-weight:700;color:var(--sub);margin:18px 6px 2px;letter-spacing:.02em}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;scroll-margin-top:84px}
+h2{font-size:18px;margin:2px 0 4px;display:flex;align-items:center;gap:8px}
+h2 .n{background:var(--acc);color:#fff;border-radius:6px;font-size:12px;padding:1px 7px;flex:none}
+h3{font-size:15.5px;margin:16px 0 6px;color:var(--acc2)}
+.law{font-size:12.5px;color:var(--sub);margin-bottom:6px}
+p{margin:4px 0}
+ul{padding-left:18px;margin:4px 0}li{margin:2px 0}
+b.k{color:var(--acc)}
+.mn{background:var(--mn);border-left:4px solid var(--mnb);border-radius:8px;padding:8px 10px;margin:8px 0}
+.mn .t{font-weight:700}
+.mn .s{font-size:14px;color:var(--sub)}
+.trap{background:var(--trap);border-left:4px solid var(--trapb);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
+.trap:before{content:"⚠ 함정 ";font-weight:700;color:var(--trapb)}
+mark{background:var(--hl);color:inherit;padding:0 2px;border-radius:3px}
+.tw{overflow-x:auto;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0}
+th,td{border:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px;border:1px solid var(--line)}
+.chk{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;color:var(--sub);cursor:pointer;user-select:none}
+.chk input{width:18px;height:18px;accent-color:var(--ok)}
+.sum{text-align:center;font-weight:700;padding:10px;border-radius:8px;background:var(--bg);margin-top:10px}
+.q{border-top:1px solid var(--line);padding:10px 0}
+.q p{margin:0 0 6px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:4px 0;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:14.5px;cursor:pointer}
+.opt.right{border-color:var(--ok);background:rgba(47,158,68,.12)}
+.opt.wrong{border-color:var(--trapb);background:rgba(250,82,82,.12)}
+.exp{display:none;margin-top:6px;font-size:14px;background:var(--bg);border-radius:8px;padding:7px 10px}
+.q.show .exp{display:block}
+.score{font-size:13px;color:var(--sub)}
+.quiz{margin-top:14px;border-top:2px solid var(--acc2);padding-top:8px}
+.quiz.final{border-top:0;padding-top:0}
+.qh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.qh b{color:var(--acc2)}
+.rs{margin-left:auto;font-size:12px;padding:3px 9px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--sub);cursor:pointer}
+.pn{display:flex;gap:8px;max-width:760px;margin:0 auto;padding:0 8px 40px}
+.pn a{flex:1;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px}
+.pn a small{display:block;color:var(--sub);font-size:12px}
+.pn a.nx{text-align:right}
+.note{font-size:12.5px;color:var(--sub);margin:8px 6px}
+/* 카드 넘기기 */
+body.card main>section,body.card main>.part{display:none}
+body.card main>section.cur,body.card main>.part.cur{display:block}
+body.card section.cur>.pg-x,body.card .quiz .q.pg-x,body.card .quiz.pg-x{display:none}
+body.card main{padding-bottom:84px;overflow-x:clip}
+body.card .snav,body.card main>.note,body.card .pn{display:none}
+body.card.end .pn{display:flex;padding-bottom:90px}
+body.card section.cur{min-height:calc(100vh - 240px);animation:pgin .18s ease}
+@keyframes pgin{from{opacity:.4;transform:translateX(var(--dx,0))}to{opacity:1;transform:none}}
+.cbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;align-items:center}
+body.card .cbar{display:flex}
+.cbar button{flex:none;width:30%;max-width:160px;padding:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:15px;font-weight:600;cursor:pointer}
+.cbar button.nx{background:var(--acc);border-color:var(--acc);color:#fff}
+.cbar button:disabled{opacity:.35}
+.cbar .ci{flex:1;min-width:0;text-align:center;font-size:12.5px;color:var(--sub);line-height:1.3}
+.cbar .ci b{display:block;color:var(--ink);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cdots{display:flex;gap:3px;justify-content:center;margin-top:4px}.cdots i{width:6px;height:6px;border-radius:3px;background:var(--line)}.cdots i.on{background:var(--acc);width:14px}
+
+/* 7회독 */
+.rd{display:flex;align-items:center;gap:4px;padding:0 10px 6px;overflow-x:auto;scrollbar-width:none}
+.rd::-webkit-scrollbar{display:none}
+.rd small{font-size:11.5px;color:var(--sub);flex:none;margin-right:2px}
+.rd button{flex:none;width:28px;height:24px;padding:0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:12.5px;cursor:pointer}
+.rd button.dn{border-color:var(--ok);color:var(--ok);font-weight:700}
+.rd button.on{background:var(--acc2);border-color:var(--acc2);color:#fff}
+.rd .h{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;margin-left:4px}
+.chk7{flex-wrap:wrap;gap:5px;cursor:default}
+.chk7 span{margin-right:2px}
+.chk7 button{width:30px;height:30px;padding:0;border-radius:15px;border:1px solid var(--line);background:var(--card);color:var(--sub);font-size:13px;cursor:pointer}
+.chk7 button.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.chk7 button.cur{outline:2px solid var(--acc2);outline-offset:1px}
+.fmsg{display:none;color:var(--sub);font-size:14px;padding:16px 0;text-align:center}
+body[data-r="1"] .fmsg,body[data-r="2"] .fmsg,body[data-r="3"] .fmsg,body[data-r="4"] .fmsg,body[data-r="6"] .fmsg{display:block}
+body[data-r="1"] section>:not(h2):not(h3):not(.sum):not(.chk):not(.snav):not(.fmsg):not(.r1){display:none!important}
+body[data-r="2"] section .quiz,body[data-r="2"] section .mn,body[data-r="2"] section .trap,
+body[data-r="3"] section .quiz,body[data-r="3"] section .mn,body[data-r="3"] section .trap,
+body[data-r="4"] section .quiz,body[data-r="4"] section .trap,
+body[data-r="6"] section .quiz,body[data-r="6"] section .trap{display:none!important}
+body[data-r="2"] section :is(p,li,td,th,.law){color:var(--dim)}
+body[data-r="2"] section :is(b,mark){color:var(--ink)}
+body[data-r="3"] section :is(p,li,td,th,.law){color:var(--dim)}
+body[data-r="3"] section :is(b.k,mark){color:var(--ink);background:var(--hl);font-weight:700}
+body[data-r="2"] section .quiz *,body[data-r="3"] section .quiz *{color:inherit}
+body[data-r="5"] .trap{border-left-width:8px;font-weight:600}
+body[data-r="6"] .bl,body[data-r="6"] .bl *{color:transparent!important;background:var(--line);border-radius:4px;cursor:pointer}
+body[data-r="6"] .bl.open,body[data-r="6"] .bl.open *{color:var(--ink)!important;background:var(--hl)}
+body[data-r="7"] section>:not(h2):not(.sum):not(.mn):not(.quiz):not(.chk):not(.snav):not(.fmsg){display:none!important}
+body[data-r="7"] .mn .s{display:none}
+body[data-r="7"] .q.okd{display:none}
+.wn{display:none;font-size:12px;color:var(--trapb)}body[data-r="7"] .wn{display:inline}
+.toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:30;max-width:520px;margin:0 auto;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.toast span{flex:1}.toast button{border:0;border-radius:8px;padding:7px 10px;background:var(--acc);color:#fff;font-weight:600;font-size:13px;cursor:pointer}.toast button.x{background:transparent;color:var(--card);padding:7px 4px}
+
+.tg{display:inline-block;vertical-align:1px;font-size:12px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 6px;margin:0 0 4px}
+.sts{display:block;font-weight:400;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:7px 0 2px}.sts span{display:block;padding:2px 0 2px 1.35em;text-indent:-1.35em}
+.sts.case{line-height:1.65;padding:9px 12px}
+.el{display:block;padding:3px 0 0 1.45em;text-indent:-1.45em}.el.ok{font-weight:600}
+section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz,section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.gin{display:block!important}section.gi .quiz *{color:inherit}
+section.gi :is(.q p,.opt,.sts span){color:var(--ink)}section.gi .opt.right,section.gi .opt.wrong{color:inherit}
+section.gi .tg{color:var(--acc)}section.gi .fmsg{display:none!important}.gin{font-size:14px;color:var(--sub)!important;margin:2px 0 6px}
+
+.upd{background:rgba(28,126,214,.09);border-left:4px solid var(--acc2);border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
+.upd:before{content:"🔄 업데이트 ";font-weight:700;color:var(--acc2)}
+.ox{display:flex;gap:8px}.ox .opt{flex:1;text-align:center;font-weight:700;font-size:16px;padding:9px 0}
+.lv{font-size:11.5px;font-weight:700;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px;flex:none}
+.r1{display:none;font-size:12.5px;color:var(--sub);margin:2px 0 8px}body[data-r="1"] .r1{display:block!important}
+body[data-r="2"] section .upd,body[data-r="3"] section .upd{display:none!important}
+.home,.vbtn{padding:5px 10px!important}.top h1{word-break:keep-all}
+/* 화면 모드: 모바일(1단) / 태블릿(내용+문제 2단) */
+.top{max-width:1240px;margin:0 auto}
+html[data-m="mob"] main,html[data-m="mob"] .pn{max-width:640px}
+html[data-m="mob"] .prog{display:none}
+html[data-m="mob"] .top h1{font-size:13.5px;line-height:1.25;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+section{scroll-margin-top:140px}
+html[data-m="tab"] body{font-size:17px}
+html[data-m="tab"] main,html[data-m="tab"] .pn{max-width:1240px;padding-left:18px;padding-right:18px}
+html[data-m="tab"] .top h1{font-size:18px}
+html[data-m="tab"] nav,html[data-m="tab"] .rd{justify-content:center}
+html[data-m="tab"] nav a{font-size:14.5px;padding:6px 14px;border-radius:18px}
+html[data-m="tab"] .rd button{width:36px;height:30px;border-radius:15px;font-size:14px}
+html[data-m="tab"] .rd .h{font-size:13.5px}
+html[data-m="tab"] h2{font-size:21px}html[data-m="tab"] h3{font-size:17px}
+html[data-m="tab"] section{padding:18px 22px}
+html[data-m="tab"] table{font-size:15px}html[data-m="tab"] th,html[data-m="tab"] td{padding:7px 9px}
+html[data-m="tab"] .opt{font-size:15.5px;padding:9px 12px}
+html[data-m="tab"] .cbar{justify-content:center}html[data-m="tab"] .cbar .ci{max-width:420px}html[data-m="tab"] .cbar .ci b{font-size:15px}
+html[data-m="tab"] body:is([data-r="1"],[data-r="2"],[data-r="3"],[data-r="6"]) main{max-width:900px}
+html[data-m="tab"] body[data-r="4"] section .quiz:not(.final){display:block!important}
+@media(min-width:740px){
+html[data-m="tab"] body:is([data-r="4"],[data-r="5"],[data-r="7"]) section:not(.fin){display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:repeat(58,auto) 1fr;column-gap:28px;align-items:start}
+html[data-m="tab"] body.one section:not(.cur),html[data-m="tab"] body.card section:not(.cur){display:none!important}
+html[data-m="tab"] section:not(.fin)>*{grid-column:1}
+html[data-m="tab"] section:not(.fin)>h2{grid-column:1/-1}
+html[data-m="tab"] section:not(.fin)>.quiz{grid-column:2;grid-row:2/span 58;margin-top:6px;border-top:0;border-left:2px solid var(--line);padding:0 0 0 22px}
+html[data-m="tab"] .quiz.final,html[data-m="tab"] section.gi.gi.gi.gi.gi.gi.gi.gi.gi>.quiz{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+html[data-m="tab"] .quiz.final>.qh{grid-column:1/-1}
+}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.seg button{border:0;background:var(--card);color:var(--sub);font:inherit;font-size:12px;padding:6px 9px;cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--card);font-weight:700}
+.seg button:focus-visible,.opt:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+
+.gt{border-bottom:1.5px dotted var(--acc2);cursor:pointer}.gt:focus-visible{outline:2px solid var(--acc2);outline-offset:2px;border-radius:2px}
+body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
+.gs{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);color:var(--ink);border-top:3px solid var(--acc2);box-shadow:0 -6px 24px rgba(0,0,0,.2);padding:14px 18px max(16px,env(safe-area-inset-bottom));max-width:720px;margin:0 auto;border-radius:14px 14px 0 0;font-size:16px;line-height:1.6}
+.gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
+.gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
+.gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
+</style>
+<script>
+/* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
+(function(){var d=document.documentElement,K='adm_mode',m;try{m=localStorage.getItem(K)}catch(e){}
+var small=Math.min(screen.width,screen.height)<600;if(m!=='mob'&&m!=='tab')m=small?'mob':'tab';
+function vp(){var v=document.querySelector('meta[name=viewport]');if(v)v.content=(small&&d.dataset.m==='tab')?'width=1024':'width=device-width, initial-scale=1'}
+d.dataset.m=m;vp();
+window.setMode=function(x){d.dataset.m=x;try{localStorage.setItem(K,x)}catch(e){}vp();document.querySelectorAll('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.mode===x)});if(window.repage)window.repage()};
+document.addEventListener('click',function(e){var b=e.target.closest('[data-mode]');if(b)setMode(b.dataset.mode)});
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('[data-mode]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.mode===d.dataset.m)})});
+})();
+</script>
+</head>
+<body>
+<header>
+  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">기본</span><h1>11. 행정행위 자세히</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
+  <div class="bar"><i id="bar"></i></div>
+  <nav id="nav"><a href="#s1">①재량심사</a><a href="#s2">②종류별 판례</a><a href="#s3">③성립과 효력</a><a href="#s4">④무효냐 취소냐</a><a href="#s5">⑤치유와 재취소</a><a href="#s6">⑥인허가의제와 자동처분</a><a href="#s7">⑦부관·계획·계약 더 보기</a><a href="#s8">최종점검</a><a href="#s9">기출유형</a></nav>
+  <div class="rd" id="rd"></div>
+</header>
+<main>
+<div class="part">2부 빈틈 채우기 · 재량심사·성립과 도달·무효와 취소 판례·의제</div>
+
+<!-- s1 -->
+<section id="s1" data-nav="①재량심사">
+<h2><span class="n">1</span>법원은 어디까지 보나</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<div class="tw"><table><tr><th></th><th><span class="gt" role="button" tabindex="0" data-t="기속행위">기속행위</span></th><th><span class="gt" role="button" tabindex="0" data-t="재량행위">재량행위</span></th></tr><tr><td>법원의 심사</td><td>스스로 <b>결론을 내리고</b> 처분과 비교</td><td>결론을 내리지 않고 <b><span class="gt" role="button" tabindex="0" data-t="일탈·남용">일탈·남용</span></b>만 심사(<span class="cn">98두17593</span>)</td></tr><tr><td>누가 증명</td><td>행정청이 적법함을</td><td>일탈·남용은 <b>다투는 사람</b>이</td></tr></table></div><h3>이러면 일탈·남용</h3><ul><li>사실을 잘못 안 경우, 평등·비례원칙 위반, 목적에 어긋난 동기</li><li><b>재량 불행사</b>: 재량이 있는데 없다고 착각해 이익을 전혀 비교하지 않은 경우(<span class="cn">2017두38874</span>)</li><li>감경사유가 있는데 <b>전혀 고려하지 않거나</b> 해당하지 않는다고 오인한 경우(<span class="cn">2010두7031</span>)</li></ul><h3>판단여지</h3><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="판단여지">판단여지</span></dt><dd>시험 채점, 교과서 검정처럼 전문가의 평가를 법원이 존중하는 영역</dd></div></dl><ul><li>학설은 재량과 나누기도 하지만, <b>판례는 재량의 문제로</b> 봅니다(교과서 검정 <span class="cn">91누6634</span>).</li><li>총장 임용제청 같은 <b>정성적 평가</b>는 현저히 부당하지 않으면 존중합니다(<span class="cn">2016두57564</span>).</li></ul><div class="tw"><table><tr><th>재량행위</th><th>기속행위</th></tr><tr><td>체류자격 변경허가(<span class="cn">2015두48846</span>)</td><td>육아휴직 사유가 없어졌을 때의 <b>복직명령</b>(<span class="cn">2012두4852</span>)</td></tr><tr><td>재외동포 <span class="gt" role="button" tabindex="0" data-t="사증">사증</span>발급(<span class="cn">2017두38874</span>)</td><td>명의신탁 <span class="gt" role="button" tabindex="0" data-t="과징금">과징금</span>의 <b>부과 여부</b>(<span class="cn">2005두17287</span>)</td></tr><tr><td>개발행위·농지전용이 함께 필요한 <b>건축허가</b>(<span class="cn">2016두55490</span>)</td><td>일반적인 건축허가(<span class="cn">2009두8946</span>)</td></tr></table></div><div class="mn"><div class="t">"안 재 본 저울은 고장 난 저울"</div><div class="s">재량이 있는데 저울질을 안 하면 그것만으로 위법</div></div><div class="trap">일반 건축허가는 기속행위지만 <b>중대한 공익상 필요</b>가 있으면 법에 없는 사유로도 거부할 수 있습니다(<span class="cn">2009두8946</span>).</div>
+<div class="sum">재량은 일탈·남용만, 불행사도 위법!</div>
+<div class="quiz" data-set="s1" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
+</section>
+<!-- s2 -->
+<section id="s2" data-nav="②종류별 판례">
+<h2><span class="n">2</span>허가·특허·확인·공증</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<h3>허가</h3><ul><li>허가기간이 사업의 성질에 비해 <b>부당하게 짧으면</b>, 그 기간은 허가의 수명이 아니라 <b>허가조건의 존속기간</b>으로 봅니다. 다만 끝나기 <b>전에</b> 연장신청을 해야 합니다(<span class="cn">2003두12837</span>, <span class="cn">2005두12404</span>).</li><li>허가를 <b>갱신</b>해도 갱신 전의 위반이 없어지지 않습니다(<span class="cn">81누174</span>).</li><li><b><span class="gt" role="button" tabindex="0" data-t="예외적 승인">예외적 승인</span></b>: 개발제한구역 안의 건축처럼 사회에 해로워 금지한 것을 풀어 줌. <b><span class="gt" role="button" tabindex="0" data-t="재량행위">재량행위</span></b>(<span class="cn">98두17593</span>)</li></ul><h3>특허·인가</h3><div class="tw"><table><tr><th>행위</th><th>성질</th></tr><tr><td>하천점용허가(89다카23022), 공유수면매립면허(<span class="cn">88누9206</span>)</td><td>특허</td></tr><tr><td>체류자격 변경허가(<span class="cn">2015두48846</span>)</td><td>특허(<span class="gt" role="button" tabindex="0" data-t="설권">설권</span>적 처분)</td></tr><tr><td>학교법인 임원취임 승인</td><td>인가</td></tr></table></div><h3>준법률행위적 행정행위</h3><div class="tw"><table><tr><th>종류</th><th>예</th></tr><tr><td>확인</td><td>친일재산 <b>국가귀속결정</b>(<span class="cn">2008두13491</span>), 발명특허, 준공검사</td></tr><tr><td>공증</td><td>각종 등록·등재, 증명서 발급</td></tr><tr><td>통지</td><td><span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span> <span class="gt" role="button" tabindex="0" data-t="계고">계고</span>, 납세 독촉</td></tr></table></div><h3>장부에 적는 행위는 처분인가</h3><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td><b>지목변경</b> 신청 반려(<span class="cn">2003두9015</span>)</td><td>토지대장의 <b>소유자명의변경</b> 거부(<span class="cn">2010두12354</span>)</td></tr><tr><td>건축물대장 <b>작성신청</b> 거부(<span class="cn">2007두17359</span>)</td><td>무허가건물관리대장에서 <b>삭제</b>(<span class="cn">2008두11525</span>)</td></tr><tr><td>건축물대장 <b>용도변경</b> 거부(<span class="cn">2007두7277</span>)</td><td>당연퇴직의 <b>인사발령 통보</b>(<span class="cn">95누2036</span>)</td></tr></table></div><div class="mn"><div class="t">"지목·용도는 땅값이 걸려 처분, 이름 바꾸기는 등기로"</div><div class="s">소유자는 등기가 정하므로 대장의 이름은 처분이 아니다</div></div>
+<div class="sum">지목변경은 처분, 소유자명의변경은 처분 아님!</div>
+<div class="quiz" data-set="s2" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
+</section>
+<!-- s3 -->
+<section id="s3" data-nav="③성립과 효력">
+<h2><span class="n">3</span>언제부터 처분인가</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<div class="tw"><table><tr><th>단계</th><th>기준</th></tr><tr><td><b>성립</b></td><td>행정의사가 <b>외부에 표시</b>되어 행정청이 마음대로 취소·<span class="gt" role="button" tabindex="0" data-t="철회">철회</span>할 수 없게 된 때(<span class="cn">2017두38874</span>)</td></tr><tr><td><b>효력 발생</b></td><td>상대방에게 <b>도달</b>한 때</td></tr></table></div><ul><li>법무부장관이 입국금지를 <b>내부 전산망에 입력만</b> 했다면 아직 처분이 아닙니다(<span class="cn">2017두38874</span>).</li><li>상대방이 홈페이지 등 <b>다른 경로로</b> 내용을 알았더라도, 고지되지 않았다면 효력이 없습니다(<span class="cn">2019두38656</span>).</li></ul><div class="tw"><table><tr><th>우편</th><th>도달을 <span class="gt" role="button" tabindex="0" data-t="추정">추정</span>하나</th></tr><tr><td><b>보통</b>우편</td><td>✕(<span class="cn">2007두20140</span>)</td></tr><tr><td><b>등기</b>우편</td><td>○(<span class="cn">91누3819</span>)</td></tr></table></div><ul><li>아파트 경비원이 평소 등기우편을 대신 받아 왔다면 <b>수령권한을 위임</b>한 것으로 볼 수 있습니다(<span class="cn">99두9346</span>).</li></ul><div class="mn"><div class="t">"보통은 모른다, 등기는 받았다"</div><div class="s">보통우편은 증명할 수 없다</div></div>
+<div class="sum">밖으로 표시하면 성립, 도달하면 효력!</div>
+<div class="quiz" data-set="s3" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
+</section>
+<!-- s4 -->
+<section id="s4" data-nav="④무효냐 취소냐">
+<h2><span class="n">4</span>결론만 외우면 맞히는 판례</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<div class="tw"><table><tr><th><b>무효</b></th><th><b>취소사유</b></th></tr><tr><td>환경영향평가를 <b>아예</b> 안 함(<span class="cn">2005두14363</span>)</td><td><b>사전환경성검토</b>를 안 함(<span class="cn">2009두2825</span>)</td></tr><tr><td>납세자가 아닌 <b>제3자</b> 재산의 압류(<span class="cn">2000다68924</span>)</td><td>학교환경위생정화위원회 <b>심의 누락</b>(<span class="cn">2006두15806</span>)</td></tr><tr><td><b>과세전적부심사</b> 기회를 안 주고 한 과세(<span class="cn">2016두49228</span>)</td><td><b>무효인 조례</b>에 근거한 처분(<span class="cn">94누4615</span>)</td></tr><tr><td>근거법률 <b>위헌결정 후</b>의 체납처분(<span class="cn">2010두10907</span>)</td><td>처분 <b>뒤에</b> 근거법률이 위헌으로 결정됨(<span class="cn">92누9463</span>)</td></tr><tr><td>토지 소유·동의요건을 갖추지 못한 사업시행자 지정(<span class="cn">2016두35120</span>)</td><td>권한 위임 없는 <b>세관출장소장</b>의 관세 부과(<span class="cn">2003두2403</span>)</td></tr><tr><td>단속 경찰관 명의의 면허정지(<span class="cn">97누2313</span>)</td><td></td></tr></table></div><ul><li><b>위헌결정과 처분</b>: 처분 뒤에 근거법률이 위헌이 되면 원칙적으로 취소사유입니다. 이미 <b><span class="gt" role="button" tabindex="0" data-t="불가쟁력">불가쟁력</span></b>이 생긴 처분에는 위헌결정의 <span class="gt" role="button" tabindex="0" data-t="소급">소급</span>효가 미치지 않습니다(<span class="cn">92누9463</span>).</li><li>그래도 위헌결정 <b>뒤에</b> 새로 압류 같은 집행으로 나아가면 <b>무효</b>입니다(<span class="cn">2010두10907</span>).</li><li>권한 없는 기관의 처분을 취소할 권한은 원칙적으로 그 <b>처분을 한 행정청</b>에게 있습니다(<span class="cn">84누463</span>).</li></ul><div class="mn"><div class="t">"영향평가는 무효, 환경성검토는 취소"</div><div class="s">이름이 비슷해서 시험이 바꿔 놓는다</div></div><div class="trap">환경영향평가를 <b>거쳤지만 부실</b>한 정도라면 그것만으로 곧바로 위법해지지 않습니다. 안 한 것과 같을 정도여야 합니다.</div>
+<div class="sum">평가 안 함·제3자 압류·위헌 후 집행은 무효!</div>
+<div class="quiz" data-set="s4" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
+</section>
+<!-- s5 -->
+<section id="s5" data-nav="⑤치유와 재취소">
+<h2><span class="n">5</span>고치고, 되돌리고</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<h3>하자의 치유</h3><div class="tw"><table><tr><th></th><th>가능한가</th></tr><tr><td><b>취소사유</b>인 절차·형식의 <span class="gt" role="button" tabindex="0" data-t="하자">하자</span></td><td>예외적으로 ○</td></tr><tr><td><b>무효</b>인 처분</td><td>✕(<span class="cn">88누8869</span>)</td></tr><tr><td><b>내용</b>의 하자</td><td>✕(<span class="cn">90누1359</span>)</td></tr></table></div><ul><li>시기: <b>불복 여부를 결정하고 불복신청을 할 수 있는 상당한 기간 안</b>(<span class="cn">83누393</span>)</li><li><span class="gt" role="button" tabindex="0" data-t="청문">청문</span> 통지가 조금 늦었지만 영업자가 이의 없이 출석해 충분히 방어했다면 치유됩니다(<span class="cn">92누2844</span>).</li></ul><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="하자의 전환">하자의 전환</span></dt><dd>무효인 처분을 요건이 맞는 다른 처분으로 바꿔 인정하는 것</dd></div></dl><h3>취소를 다시 취소하면 되살아나나</h3><div class="tw"><table><tr><th>되살아남 ○</th><th>되살아남 ✕</th></tr><tr><td>의료법인 <b>이사취임승인</b> 취소의 취소(<span class="cn">96누3401</span>)</td><td><b>과세처분</b> 취소의 취소(<span class="cn">94누7027</span>)</td></tr><tr><td></td><td><b>병역처분</b> 변경의 취소(<span class="cn">2001두9653</span>)</td></tr></table></div><ul><li>일부만 떼어 낼 수 있으면 <b>일부취소</b> ○. 재량인 <b><span class="gt" role="button" tabindex="0" data-t="과징금">과징금</span></b>은 법원이 적정액을 정할 수 없어 <b>전부</b> 취소합니다(<span class="cn">98두2270</span>).</li><li>어린이집 <b>평가인증 취소</b>는 <span class="gt" role="button" tabindex="0" data-t="철회">철회</span>입니다. 별도 근거 없이 과거로 <span class="gt" role="button" tabindex="0" data-t="소급">소급</span>할 수 없습니다(<span class="cn">2015두58195</span>).</li></ul><div class="mn"><div class="t">"이사는 되살아나고, 세금과 군대는 다시"</div><div class="s">불이익을 되살리려면 새로 처분해야 한다</div></div><div class="trap"><span class="gt" role="button" tabindex="0" data-t="직권취소">직권취소</span> 사유(하자)와 취소할 필요성의 <b>증명책임은 행정청</b>에게 있습니다(<span class="cn">2011두23375</span>).</div>
+<div class="sum">무효와 내용 하자는 치유 ✕! 세금·병역은 되살아나지 않는다!</div>
+<div class="quiz" data-set="s5" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s5">이 단원 암기 완료</label>
+</section>
+<!-- s6 -->
+<section id="s6" data-nav="⑥인허가의제와 자동처분">
+<h2><span class="n">6</span>하나로 여러 개, 사람 없이</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<div class="law">행정기본법 제20조, 제24조~제26조</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="인허가의제">인허가의제</span></dt><dd>주된 인허가 하나를 받으면 법률이 정한 관련 인허가도 받은 것으로 보는 제도</dd></div></dl><div class="tw"><table><tr><th>쟁점</th><th>내용</th></tr><tr><td>근거</td><td><b>법률</b>에 규정이 있어야 함</td></tr><tr><td>서류</td><td>주된 인허가를 신청할 때 관련 인허가 서류도 <b>함께</b> 제출</td></tr><tr><td>협의</td><td>미리 협의. <b>20일</b> 안에 의견이 없으면 협의된 것으로 봄</td></tr><tr><td>효과의 범위</td><td>그 법률에 규정된 <b>관련 인허가에 한정</b></td></tr><tr><td>관리·감독</td><td><b>관련 인허가 행정청</b>이 직접 한 것으로 보고 관리</td></tr></table></div><h3>어느 것을 다투나</h3><ul><li><span class="gt" role="button" tabindex="0" data-t="의제">의제</span>된 인허가만 위법하다고 다투는 이해관계인 → <b>의제된 인허가</b>의 취소를 구함(<span class="cn">2016두38792</span>)</li><li>관련 인허가 사유로 <b>주된 인허가가 거부</b>됨 → <b>주된 거부처분</b>을 다투면서 그 사유도 주장(<span class="cn">99두10988</span>)</li></ul><h3>자동적 처분</h3><ul><li><b>법률</b>로 정하면 인공지능을 포함한 완전 자동화 시스템으로 처분할 수 있습니다. 다만 <b>재량이 있는 처분은 ✕</b></li></ul><div class="mn"><div class="t">"통과했으면 낱개로, 떨어졌으면 통째로"</div><div class="s">의제된 것은 그것만, 거부됐으면 주된 거부를 다툰다</div></div>
+<div class="sum">의제는 법률로, 협의 20일, 자동처분은 재량이면 ✕!</div>
+<div class="quiz" data-set="s6" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s6">이 단원 암기 완료</label>
+</section>
+<!-- s7 -->
+<section id="s7" data-nav="⑦부관·계획·계약 더 보기">
+<h2><span class="n">7</span>기출 보기로 나온 판례</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
+<h3>부관</h3><div class="tw"><table><tr><th>쟁점</th><th>결론</th></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="부관">부관</span>으로 못 붙일 의무를 <b>사법상 계약</b>으로 맺어 지움</td><td><b>위법</b>. 법치행정을 피하는 것(<span class="cn">2007다63966</span>)</td></tr><tr><td>미리 <b>협약</b>을 맺고 그 내용을 <span class="gt" role="button" tabindex="0" data-t="부담">부담</span>으로 붙임</td><td>○(<span class="cn">2005다65500</span>)</td></tr><tr><td>그 뒤 법이 바뀌어 부관을 붙일 수 없게 됨</td><td>이미 한 협약의 효력은 <b>없어지지 않음</b>(<span class="cn">2005다65500</span>)</td></tr><tr><td>공익법인 <b>기본재산 처분허가</b>에 조건을 붙임</td><td>○(<span class="cn">2004다50044</span>)</td></tr></table></div><h3>행정계획</h3><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td>도시관리계획(도시계획)결정(<span class="cn">80누105</span>)</td><td><b>도시기본계획</b>: 구속력 없는 지침(<span class="cn">2000두8226</span>)</td></tr><tr><td>재건축조합의 사업시행계획(인가·고시 후)</td><td>4대강 살리기 마스터플랜(<span class="cn">2010무111</span>)</td></tr><tr><td></td><td>혁신도시 최종입지 선정(<span class="cn">2007두10198</span>)</td></tr></table></div><h3>공법상 계약</h3><div class="tw"><table><tr><th>사안</th><th>결론</th></tr><tr><td>중소기업 정보화지원 협약의 <b>해지·환수 통보</b>(<span class="cn">2015두41449</span>)</td><td>대등한 당사자의 의사표시. 처분 ✕</td></tr><tr><td>지방계약직공무원의 <b>보수 삭감</b>(<span class="cn">2006두16328</span>)</td><td><b>징계절차</b>를 거쳐야 함</td></tr><tr><td>민간투자사업 실시협약의 <b>재정지원금</b> 청구(<span class="cn">2017두46455</span>)</td><td><b><span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></b></td></tr><tr><td>법령이 정한 요건·절차를 안 거친 공공계약(<span class="cn">2003다14812</span>)</td><td><b>무효</b></td></tr></table></div><div class="mn"><div class="t">"기본은 지침, 관리는 처분"</div><div class="s">도시기본계획은 큰 그림, 도시관리계획은 내 땅 이야기</div></div>
+<div class="sum">부관 회피 계약은 위법! 도시기본계획은 처분 ✕!</div>
+<div class="quiz" data-set="s7" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s7">이 단원 암기 완료</label>
+</section>
+<!-- s8 -->
+<section id="s8" class="fin" data-nav="최종점검">
+<h2><span class="n">✔</span>최종 점검</h2>
+
+
+<div class="quiz final" data-set="s8" data-title="최종 점검"></div>
+<label class="chk"><input type="checkbox" data-k="s8">최종 점검 완료</label>
+</section>
+<!-- s9 -->
+<section id="s9" class="fin gi" data-nav="기출유형">
+<h2><span class="n">기출</span>기출유형 문제</h2>
+<p class="law gin">새로 만든 문제입니다. 문항 옆 표시는 같은 주제가 나온 실제 소방 공채 문항입니다.</p>
+
+<div class="quiz final" data-set="s9" data-title="기출유형 문제"></div>
+<label class="chk"><input type="checkbox" data-k="s9">기출유형 완료</label>
+</section>
+<p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
+</main>
+<div class="pn"><a href="basic-10.html"><small>← 이전</small>기본 10. 행정법 관계와 공권</a><a class="nx" href="basic-12.html"><small>다음 →</small>기본 12. 절차·정보공개·개인정보 자세히</a></div>
+<div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
+<script>
+const S={"s1":[["재량행위에 대해 법원은 스스로 어떤 결정이 옳은지 결론을 낸 뒤 처분과 비교한다.",["O","X"],
+1,"그것은 기속행위의 심사방식입니다(<span class=\"cn\">98두17593<\/span>)."],
+["행정청이 재량이 없다고 착각해 이익을 전혀 비교·형량하지 않았다면 그 자체로 위법하다.",["O","X"],
+0,"<span class=\"cn\">2017두38874<\/span>."],
+["감경사유가 있는데 전혀 고려하지 않고 과징금을 매겼더라도 임의적 감경이므로 위법하지 않다.",["O","X"],
+1,"재량권을 일탈·남용한 것입니다(<span class=\"cn\">2010두7031<\/span>)."]],
+"s2":[["지목변경신청을 반려한 행위는 행정사무의 편의를 위한 것이라 처분이 아니다.",["O","X"],
+1,"처분입니다(<span class=\"cn\">2003두9015<\/span>)."],
+["토지대장의 소유자명의변경신청을 거부한 행위는 처분이 아니다.",["O","X"],
+0,"소유권은 등기로 정해집니다(<span class=\"cn\">2010두12354<\/span>)."],
+["허가가 갱신되면 갱신 전의 법 위반을 이유로 허가를 취소할 수 없다.",["O","X"],
+1,"취소할 수 있습니다(<span class=\"cn\">81누174<\/span>)."]],
+"s3":[["처분이 고지되지 않았더라도 상대방이 인터넷에서 내용을 확인했다면 효력이 생긴다.",["O","X"],
+1,"생기지 않습니다(<span class=\"cn\">2019두38656<\/span>)."],
+["보통우편으로 보냈다는 사실만으로는 상당한 기간 안에 도달했다고 추정할 수 없다.",["O","X"],
+0,"<span class=\"cn\">2007두20140<\/span>."],
+["내부 전산망에 입력된 입국금지결정은 그 자체로 처분으로 성립한다.",["O","X"],
+1,"외부에 표시되지 않았습니다(<span class=\"cn\">2017두38874<\/span>)."]],
+"s4":[["사전환경성검토를 거치지 않은 처분은 당연무효이다.",["O","X"],
+1,"취소사유입니다(<span class=\"cn\">2009두2825<\/span>)."],
+["과세처분의 근거 법률이 위헌으로 결정된 뒤 그 세금을 걷기 위해 한 압류는 당연무효이다.",["O","X"],
+0,"<span class=\"cn\">2010두10907<\/span>."],
+["과세예고 통지 뒤 과세전적부심사 청구 기회를 주지 않고 한 과세처분은 취소사유가 있을 뿐이다.",["O","X"],
+1,"원칙적으로 무효입니다(<span class=\"cn\">2016두49228<\/span>)."],
+["무효인 조례에 근거한 처분은 언제나 당연무효이다.",["O","X"],
+1,"명백하지 않으면 취소사유입니다(<span class=\"cn\">94누4615<\/span>)."]],
+"s5":[["당연무효인 징계처분도 징계받은 사람이 받아들이면 하자가 치유된다.",["O","X"],
+1,"치유되지 않습니다(<span class=\"cn\">88누8869<\/span>)."],
+["과세관청은 과세처분의 취소를 다시 취소해 원래의 과세처분을 되살릴 수 있다.",["O","X"],
+1,"새로 부과처분을 해야 합니다(<span class=\"cn\">94누7027<\/span>)."],
+["과징금이 법정 한도를 넘어 위법하면 법원은 한도를 넘는 부분만이 아니라 전부를 취소해야 한다.",["O","X"],
+0,"재량행위이기 때문입니다(<span class=\"cn\">98두2270<\/span>)."]],
+"s6":[["의제된 인허가에 위법이 있다고 주장하는 이해관계인은 주된 인허가의 취소를 구해야 한다.",["O","X"],
+1,"의제된 인허가의 취소를 구해야 합니다(<span class=\"cn\">2016두38792<\/span>)."],
+["행정청은 재량이 있는 처분도 법률로 정하면 완전히 자동화된 시스템으로 할 수 있다.",["O","X"],
+1,"재량이 있으면 할 수 없습니다(제20조 단서)."],
+["건축불허가처분이 농지전용 불허 사유로 이루어졌다면 건축불허가처분 취소소송에서 그 사유를 다툴 수 있다.",["O","X"],
+0,"<span class=\"cn\">99두10988<\/span>."]],
+"s7":[["법이 바뀌어 부관을 붙일 수 없게 되면 전에 협약으로 정한 부담의 효력도 곧바로 소멸한다.",["O","X"],
+1,"소멸하지 않습니다(<span class=\"cn\">2005다65500<\/span>)."],
+["부관으로 붙일 수 없는 부담을 처분 상대방과 사법상 계약을 맺는 방식으로 지우는 것은 위법하다.",["O","X"],
+0,"<span class=\"cn\">2007다63966<\/span>."],
+["지방계약직공무원의 보수는 징계절차 없이 계약에 따라 삭감할 수 있다.",["O","X"],
+1,"원칙적으로 징계절차를 거쳐야 합니다(<span class=\"cn\">2006두16328<\/span>)."],
+["도시기본계획은 국민에 대해 직접 구속력이 있으므로 항고소송의 대상이다.",["O","X"],
+1,"행정청에도 직접 구속력이 없는 지침입니다(<span class=\"cn\">2000두8226<\/span>)."]],
+"s8":[["당연무효인 것은?",["심의를 누락한 처분","사전환경성검토를 누락한 처분","무효인 조례에 근거한 처분","납세자가 아닌 제3자의 재산을 압류한 처분"],
+3,"<span class=\"cn\">2000다68924<\/span>."],
+["처분에 해당하지 않는 것은?",["지목변경신청 반려","토지대장 소유자명의변경 거부","건축물대장 작성신청 거부","건축물대장 용도변경 거부"],
+1,"<span class=\"cn\">2010두12354<\/span>."],
+["하자의 치유에 대한 설명으로 옳은 것은?",["절차의 하자는 불복 여부를 정하는 데 도움이 되는 기간 안에 치유될 수 있다","무효인 처분도 치유된다","내용의 하자도 치유된다","대법원 판결 때까지 치유할 수 있다"],
+0,"<span class=\"cn\">83누393<\/span>."]],
+"s9":[["<span class=\"tg\">2024 소방 15번 주제<\/span><br>기속행위와 재량행위에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["총장 후보자에 대한 정성적 평가는 현저히 부당하지 않으면 존중된다","체류자격 변경허가는 설권적 처분이고 재량행위이다","일반적인 건축허가는 원칙적으로 기속행위이다","재량행위를 심사할 때 법원은 스스로 결론을 내린 뒤 행정청의 판단과 비교한다"],
+3,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2016두57564<\/span>.<\/span><span class=\"el\"><b>②<\/b> ○ <span class=\"cn\">2015두48846<\/span>.<\/span><span class=\"el\"><b>③<\/b> ○ 다만 중대한 공익상 필요가 있으면 거부할 수 있습니다(<span class=\"cn\">2009두8946<\/span>).<\/span><span class=\"el ok\"><b>④<\/b> ✕ 그것은 기속행위의 심사방식입니다(<span class=\"cn\">98두17593<\/span>).<\/span>"],
+["<span class=\"tg\">2025 소방 8번 주제<\/span><br>기속행위에 해당하는 것은? (판례에 의함)",["재외동포에 대한 사증발급","개발제한구역 안의 건축허가","귀화허가","육아휴직 사유가 없어진 공무원의 복직신청에 따른 복직명령"],
+3,"<span class=\"el\"><b>①<\/b> 재량행위입니다(<span class=\"cn\">2017두38874<\/span>).<\/span><span class=\"el\"><b>②<\/b> 예외적 승인으로 재량행위입니다(<span class=\"cn\">98두17593<\/span>).<\/span><span class=\"el\"><b>③<\/b> 재량행위입니다(<span class=\"cn\">2009두19069<\/span>).<\/span><span class=\"el ok\"><b>④<\/b> <span class=\"cn\">2012두4852<\/span>.<\/span>"],
+["<span class=\"tg\">2026 소방 6번 주제<\/span><br>재량권의 일탈·남용에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["감경사유가 있는데 전혀 고려하지 않고 과징금을 감경하지 않았다면 위법하다","일탈·남용이 있다는 점은 처분을 다투는 사람이 증명한다","재량이 없다고 잘못 알고 이익형량을 하지 않았더라도 결과가 적정하면 위법하지 않다","법원은 재량행위에 대해 일탈·남용이 있는지만 심사한다"],
+2,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2010두7031<\/span>.<\/span><span class=\"el\"><b>②<\/b> ○ 행정청이 적법성을 증명하는 것과 구별합니다.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 재량 불행사 자체가 위법 사유입니다(<span class=\"cn\">2017두38874<\/span>).<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">98두17593<\/span>.<\/span>"],
+["<span class=\"tg\">2025 소방 10번 주제<\/span><br>처분의 성립과 효력에 대한 설명으로 옳은 것은? (판례에 의함)",["처분이 고지되지 않았다면 상대방이 다른 경로로 내용을 알았어도 효력이 생기지 않는다","내부 전산망에 입력된 입국금지결정은 처분으로 성립한다","정보통신망을 이용한 송달은 상대방의 동의가 없어도 할 수 있다","보통우편으로 보낸 처분서는 상당한 기간 안에 도달한 것으로 추정된다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ <span class=\"cn\">2019두38656<\/span>.<\/span><span class=\"el\"><b>②<\/b> ✕ 외부에 표시되지 않았습니다(<span class=\"cn\">2017두38874<\/span>).<\/span><span class=\"el\"><b>③<\/b> ✕ 동의하는 경우에만 할 수 있습니다(행정절차법 제14조 제3항).<\/span><span class=\"el\"><b>④<\/b> ✕ 추정되지 않습니다(<span class=\"cn\">2007두20140<\/span>).<\/span>"],
+["<span class=\"tg\">2024 소방 17번 주제<\/span><br>당연무효인 것을 모두 고른 것은? (판례에 의함)<span class=\"sts\"><span>ㄱ. 환경영향평가를 거치지 않은 사업승인<\/span><span>ㄴ. 사전환경성검토를 거치지 않은 승인<\/span><span>ㄷ. 과세전적부심사 청구 기회를 주지 않고 한 과세처분<\/span><span>ㄹ. 학교환경위생정화위원회의 심의를 누락한 처분<\/span><\/span>",["ㄱ, ㄷ","ㄱ, ㄴ","ㄴ, ㄹ","ㄷ, ㄹ"],
+0,"<span class=\"el\"><b>ㄱ<\/b> ○ <span class=\"cn\">2005두14363<\/span>.<\/span><span class=\"el\"><b>ㄴ<\/b> ✕ 취소사유(<span class=\"cn\">2009두2825<\/span>).<\/span><span class=\"el\"><b>ㄷ<\/b> ○ 원칙적 무효(<span class=\"cn\">2016두49228<\/span>).<\/span><span class=\"el\"><b>ㄹ<\/b> ✕ 취소사유(<span class=\"cn\">2006두15806<\/span>).<\/span>"],
+["<span class=\"tg\">2024 소방 16번 주제<\/span><br>하자의 치유에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["처분의 내용에 관한 하자는 치유되지 않는다","당연무효인 징계처분이라도 당사자가 이를 받아들이면 하자가 치유된다","치유는 불복 여부를 결정할 수 있는 상당한 기간 안에 해야 한다","청문서가 늦게 도달했어도 이의 없이 출석해 충분히 방어했다면 치유될 수 있다"],
+1,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">90누1359<\/span>.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 치유되지 않습니다(<span class=\"cn\">88누8869<\/span>).<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">83누393<\/span>.<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">92누2844<\/span>.<\/span>"],
+["<span class=\"tg\">2026 소방 9번 주제<\/span><br>인허가의제에 대한 설명으로 옳은 것은? (판례에 의함)",["의제된 인허가가 위법하다고 다투는 이해관계인은 의제된 인허가의 취소를 구해야 한다","주된 인허가를 받으면 모든 관련 법률의 인허가가 의제된다","의제된 인허가의 관리·감독은 주된 인허가 행정청만 할 수 있다","관련 인허가 행정청이 협의 요청을 받고 20일 안에 의견을 내지 않으면 협의를 거부한 것으로 본다"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ <span class=\"cn\">2016두38792<\/span>.<\/span><span class=\"el\"><b>②<\/b> ✕ 해당 법률에 규정된 관련 인허가에 한정됩니다(행정기본법 제25조 제2항).<\/span><span class=\"el\"><b>③<\/b> ✕ 관련 인허가 행정청이 합니다(제26조 제1항).<\/span><span class=\"el\"><b>④<\/b> ✕ 협의가 된 것으로 봅니다(제24조 제4항).<\/span>"],
+["<span class=\"tg\">2024 소방 18번 주제<\/span><br>취소와 철회에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["이사취임승인 취소처분을 직권으로 취소하면 이사는 소급해 지위를 회복한다","과세처분의 취소를 다시 취소하면 원래의 과세처분이 되살아난다","어린이집 평가인증을 과거로 소급해 철회하려면 별도의 법적 근거가 필요하다","수익적 처분을 직권취소할 사유에 대한 증명책임은 행정청에 있다"],
+1,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">96누3401<\/span>.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 새로 부과처분을 해야 합니다(<span class=\"cn\">94누7027<\/span>).<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2015두58195<\/span>.<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">2011두23375<\/span>.<\/span>"],
+["<span class=\"tg\">2025 소방 9번 주제<\/span><br>장부 기재행위의 처분성에 대한 설명으로 옳은 것은? (판례에 의함)",["무허가건물관리대장에서 건물을 삭제한 행위는 처분이다","토지대장의 소유자명의변경신청을 거부한 행위는 처분이다","건축물대장의 용도변경신청을 거부한 행위는 처분이다","지목변경신청을 반려한 행위는 처분이 아니다"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 처분이 아닙니다(<span class=\"cn\">2008두11525<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 처분이 아닙니다(<span class=\"cn\">2010두12354<\/span>).<\/span><span class=\"el ok\"><b>③<\/b> ○ <span class=\"cn\">2007두7277<\/span>.<\/span><span class=\"el\"><b>④<\/b> ✕ 처분입니다(<span class=\"cn\">2003두9015<\/span>).<\/span>"]]};
+const KEY='adm_basic11';
+let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
+function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
+function applyWrong(box){const L=W[box.dataset.set]||[],wn=box.querySelector('.wn');
+  box.querySelectorAll(':scope>.q').forEach((q,i)=>q.classList.toggle('okd',L.length>0&&!L.includes(i)));
+  if(wn)wn.textContent=L.length?'틀린 문제 '+L.length+'개만 표시':'틀린 문제 없음 · 전체 표시'}
+function mount(box){
+  const qs=S[box.dataset.set];let ok=0,done=0;
+  box.innerHTML='<div class="qh"><b>📝 '+(box.dataset.title||'단원 기출')+' ('+qs.length+')</b><span class="score"></span><span class="wn"></span><button class="rs">다시 풀기</button></div>';
+  const sc=box.querySelector('.score'),upd=()=>{sc.textContent=done+'/'+qs.length+' · 정답 '+ok};
+  box.querySelector('.rs').onclick=()=>mount(box);
+  qs.forEach((q,i)=>{
+    const d=document.createElement('div');d.className='q';
+    d.innerHTML='<p>'+(i+1)+'. '+q[0]+'</p>';
+    const ox=q[1].length===2,box2=ox?document.createElement('div'):d;if(ox){box2.className='ox';d.appendChild(box2)}
+    q[1].forEach((o,j)=>{const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=ox?o:'①②③④'[j]+' '+o;
+      b.onclick=()=>{if(d.classList.contains('show'))return;d.classList.add('show');done++;
+        const bs=d.querySelectorAll('.opt');bs[q[2]].classList.add('right');const L=W[box.dataset.set]=W[box.dataset.set]||[],x=L.indexOf(i);
+        if(j!==q[2]){b.classList.add('wrong');if(x<0)L.push(i)}else{ok++;if(x>=0)L.splice(x,1)}saveW();upd()};
+      box2.appendChild(b)});
+    const e=document.createElement('div');e.className='exp';e.innerHTML='▶ <b>정답 '+(ox?q[1][q[2]]:'①②③④'[q[2]])+'</b> '+q[3];d.appendChild(e);
+    box.appendChild(d)});
+  upd();applyWrong(box);box.dispatchEvent(new Event('mounted'));
+}
+document.querySelectorAll('.quiz').forEach(mount);
+let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const links=document.querySelectorAll('#nav a'),RK=KEY+'_round';
+const HINT=['','제목·소제목·요약만 훑기','흐름 읽기 · 굵은 글씨만 진하게','핵심 키워드 잡기','본문 정독 + 연상 암기','함정 확인 + 단원 문제','빈칸 떠올리기 · 탭하면 보임','요약·연상 → 최종 점검 · 틀린 문제'];
+let R=1;try{R=+localStorage.getItem(RK)||+localStorage.getItem('adm_round')||1}catch(e){}
+st._r=st._r||{};
+const C7=[...document.querySelectorAll('.chk')].map(lb=>{
+  const k=lb.querySelector('input').dataset.k;
+  if(!st._r[k])st._r[k]=st[k]===true?'1000000':'0000000';
+  const d=document.createElement('div');d.className='chk chk7';d.dataset.k=k;
+  d.innerHTML='<span>회독 체크</span>'+[1,2,3,4,5,6,7].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');
+  lb.replaceWith(d);
+  d.addEventListener('click',e=>{const n=+e.target.dataset.n;if(!n)return;
+    const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
+    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
+  /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  return d});
+function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
+function paintR(){
+  document.body.dataset.r=R;
+  C7.forEach((c,i)=>{const s=st._r[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
+    if(links[i])links[i].classList.toggle('done',s[R-1]==='1')});
+  const n=doneIn(R);
+  document.getElementById('prog').textContent=R+'회독 '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
+  document.getElementById('rd').innerHTML='<small>회독</small>'+[1,2,3,4,5,6,7].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'">'+r+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
+}
+function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_round',r)}catch(e){}
+  document.querySelectorAll('.bl.open').forEach(x=>x.classList.remove('open'));
+  document.querySelectorAll('.quiz').forEach(applyWrong);paintR();if(window.repage)window.repage()}
+document.getElementById('rd').addEventListener('click',e=>{const r=+e.target.dataset.r;if(r)setRound(r)});
+function toast(r){const old=document.querySelector('.toast');if(old)old.remove();
+  const t=document.createElement('div');t.className='toast';
+  t.innerHTML='<span>✅ '+r+'회독 완료!</span>'+(r<7?'<button type="button">'+(r+1)+'회독 시작</button>':'')+'<button type="button" class="x">✕</button>';
+  t.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;if(!e.target.classList.contains('x'))setRound(r+1);t.remove()});
+  document.body.appendChild(t);setTimeout(()=>t.remove(),8000)}
+/* 6회독 빈칸: 핵심어·수치·연상 풀이 */
+document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
+document.addEventListener('click',e=>{if(R!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
+save();paintR();
+/* 보기 방식: card(카드 넘기기) / one(한 단원씩) / all(전체) */
+(function(){
+  const secs=[...document.querySelectorAll('main>section')], VK=KEY+'_view';
+  if(!secs.length)return;
+  const vb=document.getElementById('vbtn'),ci=document.getElementById('ci'),cpv=document.getElementById('cpv'),cnx=document.getElementById('cnx');
+  const LBL={card:'카드',one:'단원',all:'전체'},ORD=['card','one','all'];
+  let view='card';try{const v=localStorage.getItem(VK);if(ORD.includes(v))view=v}catch(e){}
+  let cur=0,pg=0;
+  secs.forEach((sec,i)=>{
+    const d=document.createElement('div');d.className='snav';
+    d.innerHTML='<button type="button" data-go="-1">◀ 이전 단원</button><button type="button" data-go="1">다음 단원 ▶</button>';
+    if(i===0)d.children[0].disabled=true; if(i===secs.length-1)d.children[1].disabled=true;
+    d.addEventListener('click',e=>{const g=e.target.dataset.go;if(g)show(i+ +g,0,true)});
+    sec.appendChild(d);
+  });
+  /* 단원을 카드로 나누기: h3마다 한 장, 기출은 한 문제씩 */
+  function pagesOf(sec){
+    /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
+    const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
+    if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
+    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    let inQ=false;
+    kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
+    if(!quiz.els.length)return[body];
+    if(!body.els.some(x=>x.tagName!=='H2'&&!x.classList.contains('law'))){quiz.els=body.els.concat(quiz.els);return[quiz]}
+    return[body,quiz];
+  }
+  let PG=pagesOf(secs[0]);
+  function paint(dx){
+    const sec=secs[cur],kids=[...sec.children];
+    if(view!=='card'){kids.forEach(c=>c.classList.remove('pg-x'));sec.querySelectorAll('.quiz .q').forEach(q=>q.classList.remove('pg-x'));document.body.classList.remove('end');return}
+    const P=PG[pg],show=new Set(P.els);
+    kids.forEach(c=>c.classList.toggle('pg-x',!show.has(c)&&!c.classList.contains('snav')));
+    sec.querySelectorAll('.quiz').forEach(qz=>{const on=show.has(qz);qz.classList.toggle('pg-x',!on);qz.querySelectorAll(':scope>.q').forEach(q=>q.classList.remove('pg-x'))});
+    const last=cur===secs.length-1&&pg===PG.length-1;
+    document.body.classList.toggle('end',last);
+    cpv.disabled=cur===0&&pg===0;
+    cnx.textContent=pg===PG.length-1?(last?'끝 ✔':'다음 단원 ▶'):'다음 ▶';cnx.disabled=last;
+    const n=PG.length,dots=n<=14?'<div class="cdots">'+Array.from({length:n},(_,k)=>'<i'+(k===pg?' class="on"':'')+'></i>').join('')+'</div>':'';
+    ci.innerHTML='<b>'+(secs[cur].dataset.nav||'')+' · '+(pg+1)+'/'+n+'</b>'+(P.t||'')+dots;
+    sec.style.setProperty('--dx',dx||'0px');sec.style.animation='none';sec.offsetWidth;sec.style.animation='';
+  }
+  function partFor(sec){let p=sec.previousElementSibling;while(p){if(p.classList.contains('part'))return p;p=p.previousElementSibling}return null}
+  function show(i,p,top,dx){
+    i=Math.max(0,Math.min(secs.length-1,i));
+    const t=secs[i];if(i!==cur||!PG.length)PG=pagesOf(t);cur=i;
+    pg=p<0?PG.length-1:Math.min(p,PG.length-1);
+    secs.forEach(s=>s.classList.toggle('cur',s===t));
+    document.querySelectorAll('main>.part').forEach(x=>x.classList.remove('cur'));
+    const pp=partFor(t);if(pp)pp.classList.add('cur');
+    links.forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+t.id));
+    const ca=document.querySelector('#nav a.cur');if(ca)ca.scrollIntoView({block:'nearest',inline:'center'});
+    try{history.replaceState(null,'','#'+t.id)}catch(e){}
+    try{localStorage.setItem(KEY+'_last',t.id)}catch(e){}
+    paint(dx);
+    if(top){if(view==='all')t.scrollIntoView();else window.scrollTo(0,0)}
+  }
+  function step(d){
+    if(view!=='card')return;
+    if(d>0){if(pg<PG.length-1)show(cur,pg+1,true,'40px');else if(cur<secs.length-1)show(cur+1,0,true,'40px')}
+    else{if(pg>0)show(cur,pg-1,true,'-40px');else if(cur>0)show(cur-1,-1,true,'-40px')}
+  }
+  window.repage=()=>{PG=pagesOf(secs[cur]);show(cur,0,true)};
+  cpv.onclick=()=>step(-1);cnx.onclick=()=>step(1);
+  function mode(v){view=v;document.body.classList.toggle('one',v==='one');document.body.classList.toggle('card',v==='card');
+    vb.textContent=LBL[v];try{localStorage.setItem(VK,v)}catch(e){}}
+  vb.addEventListener('click',()=>{mode(ORD[(ORD.indexOf(view)+1)%3]);show(cur,view==='card'?0:pg,true)});
+  links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show(secs.findIndex(s=>'#'+s.id===a.getAttribute('href')),0,true)}));
+  /* 다시 풀기 → 문항이 새로 그려지므로 카드 재구성 */
+  document.querySelectorAll('.quiz').forEach(b=>b.addEventListener('mounted',()=>{if(b.closest('section')===secs[cur]){PG=pagesOf(secs[cur]);const f=PG.findIndex(x=>x.quiz);show(cur,f<0?0:f,true)}}));
+  /* 스와이프 · 방향키 */
+  let sx=0,sy=0,st0=0;
+  document.addEventListener('touchstart',e=>{if(e.touches.length!==1)return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;st0=Date.now()},{passive:true});
+  document.addEventListener('touchend',e=>{if(view!=='card'||!sx)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=0;
+    if(e.target.closest('.tw,nav'))return;
+    if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5&&Date.now()-st0<700)step(dx<0?1:-1)},{passive:true});
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+  let s0=location.hash.slice(1);
+  if(!document.getElementById(s0)){try{s0=localStorage.getItem(KEY+'_last')}catch(e){s0=null}}
+  let i0=secs.findIndex(s=>s.id===s0);if(i0<0)i0=0;
+  mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
+  if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+const GL={"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"과징금":["課徵金","의무를 어긴 사람에게 물리는 금전 제재","영업정지 대신 물리기도 합니다. 취소소송의 대상입니다."],"기속행위":["羈束行爲","요건이 갖춰지면 반드시 해야 하는 행위","법 문장이 대체로 '하여야 한다'입니다."],"당사자소송":["當事者訴訟","대등한 당사자 사이의 공법 관계를 다투는 소송","소방공무원 초과근무수당 청구가 대표적입니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"부관":["附款","처분에 덧붙인 조건이나 기한, 부담","도로점용을 허가하면서 점용료를 내게 하는 것입니다."],"부담":["負擔","처분에 덧붙인 별도의 의무","부관 중에서 부담만 따로 떼어 소송할 수 있습니다."],"불가쟁력":["不可爭力","기간이 지나 국민이 더는 다툴 수 없게 되는 힘","행정청이 스스로 취소하는 것은 가능합니다."],"사증":["査證","외국인이 우리나라에 들어올 수 있게 해 주는 허락. 비자","재외동포와 일반 외국인은 소송할 수 있는지가 다릅니다."],"설권":["設權","권리를 새로 설정하는 것","재건축조합 설립인가는 설권적 처분입니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"예외적 승인":["例外的 承認","사회에 해로워 막아 둔 일을 특별히 풀어 주는 것","개발제한구역 안의 건축허가가 그 예입니다. 원칙적으로 재량행위입니다."],"의제":["擬制","사실과 달라도 법이 그렇다고 보는 것","'~으로 본다'로 씁니다. 반대 증거를 대도 뒤집히지 않습니다."],"인허가의제":["認許可擬制","하나의 허가를 받으면 관련된 다른 허가도 받은 것으로 보는 것","건축신고가 수리되면 개발행위허가를 받은 것으로 보는 식입니다."],"일탈·남용":["逸脫·濫用","재량의 한계를 넘거나 잘못 쓰는 것","이때는 재량행위도 법원이 취소합니다."],"재량행위":["裁量行爲","할지 말지, 무엇을 할지 행정청이 고를 수 있는 행위","법 문장이 대체로 '할 수 있다'입니다."],"직권취소":["職權取消","행정청이 스스로 위법하거나 부당한 처분을 취소하는 것","법원이나 위원회가 하는 쟁송취소와 구별합니다."],"철회":["撤回","적법했던 처분을 나중에 생긴 사정 때문에 없애는 것","장래를 향해 효력이 없어집니다."],"청문":["聽聞","처분 전에 당사자의 의견을 직접 듣고 증거를 조사하는 절차","인허가 취소 등에서 합니다."],"추정":["推定","반대 증거가 나올 때까지 일단 그렇다고 보는 것","'~으로 추정한다'로 씁니다. 반대 증거로 뒤집을 수 있습니다."],"판단여지":["判斷餘地","시험 채점처럼 전문가의 평가를 법원이 존중하는 영역","판례는 재량의 문제로 다룹니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."],"하자의 전환":["瑕疵의 轉換","무효인 처분을 요건이 맞는 다른 처분으로 바꿔 인정하는 것","하자를 고치는 '치유'와 다릅니다."]};
+(function(){let box=null,from=null;
+function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
+function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
+  box.innerHTML='<button type="button">닫기</button><b>'+el.dataset.t+'</b>'+(g[0]?'<small>'+g[0]+'</small>':'')+'<p>'+g[1]+'</p>'+(g[2]?'<p>'+g[2]+'</p>':'')+'<a href="terms.html#'+encodeURIComponent(el.dataset.t)+'">용어 사전에서 보기</a>';
+  box.querySelector('button').onclick=close;document.body.appendChild(box);box.querySelector('button').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const t=e.target.closest('.gt');if(t){if(document.body.dataset.r==='6')return;open(t);return}if(box&&!e.target.closest('.gs'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gt')){e.preventDefault();open(e.target)}});
+})();
+</script>
+</body>
+</html>

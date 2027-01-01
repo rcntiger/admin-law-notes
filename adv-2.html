@@ -180,6 +180,15 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -206,7 +215,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①비상구 사건">
 <h2><span class="n">1</span>처분부터 판결까지 한 번에</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>갑은 노래연습장을 운영합니다. 관할 행정청은 갑이 비상구를 폐쇄했다며 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span> 없이 <b>영업정지 2개월</b>을 했습니다. 시행규칙 별표에는 1차 위반 2개월, 2차 위반 4개월로 되어 있습니다.</p><div class="tw"><table><tr><th>질문</th><th>답</th><th>근거 단원</th></tr><tr><td>별표는 법규명령인가</td><td>행정규칙. 기준대로 했다고 바로 적법 ✕</td><td>기본 1</td></tr><tr><td>사전통지 누락의 효과</td><td>위법, <b>취소사유</b></td><td>기본 5</td></tr><tr><td>2개월이 지난 뒤에도 소송이 되나</td><td>가중사유가 있어 <span class="gt" role="button" tabindex="0" data-t="소의 이익">소의 이익</span> <b>○</b></td><td>기본 9</td></tr><tr><td>급하면</td><td><b><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span></b> 신청</td><td>기본 9</td></tr><tr><td>절차 위법으로 취소된 뒤 다시 처분하면</td><td>절차를 거치면 <b>가능</b></td><td>입문 6</td></tr><tr><td>위반 종료 후 5년이 지났다면</td><td>원칙 ✕, 안전·생명을 심각하게 해칠 우려면 ○</td><td>기본 6</td></tr></table></div><div class="mn"><div class="t">"별·통·이·정·재·오"</div><div class="s">별표, 통지, 이익, 정지, 재처분, 5년 순서로 체크</div></div><div class="trap">절차만 위법해도 법원은 처분을 취소합니다. 내용이 맞다고 <span class="gt" role="button" tabindex="0" data-t="기각">기각</span>하지 않습니다. <span class="gt" role="button" tabindex="0" data-t="재량행위">재량행위</span>든 <span class="gt" role="button" tabindex="0" data-t="기속행위">기속행위</span>든 같습니다.</div>
+<p>갑은 노래연습장을 운영합니다. <span class="gt" role="button" tabindex="0" data-t="관할">관할</span> 행정청은 갑이 비상구를 폐쇄했다며 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span> 없이 <b>영업정지 2개월</b>을 했습니다. 시행규칙 별표에는 1차 위반 2개월, 2차 위반 4개월로 되어 있습니다.</p><div class="tw"><table><tr><th>질문</th><th>답</th><th>근거 단원</th></tr><tr><td>별표는 법규명령인가</td><td>행정규칙. 기준대로 했다고 바로 적법 ✕</td><td>기본 1</td></tr><tr><td>사전통지 누락의 효과</td><td>위법, <b>취소사유</b></td><td>기본 5</td></tr><tr><td>2개월이 지난 뒤에도 소송이 되나</td><td>가중사유가 있어 <span class="gt" role="button" tabindex="0" data-t="소의 이익">소의 이익</span> <b>○</b></td><td>기본 9</td></tr><tr><td>급하면</td><td><b><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span></b> 신청</td><td>기본 9</td></tr><tr><td>절차 위법으로 취소된 뒤 다시 처분하면</td><td>절차를 거치면 <b>가능</b></td><td>입문 6</td></tr><tr><td>위반 종료 후 5년이 지났다면</td><td>원칙 ✕, 안전·생명을 심각하게 해칠 우려면 ○</td><td>기본 6</td></tr></table></div><div class="mn"><div class="t">"별·통·이·정·재·오"</div><div class="s">별표, 통지, 이익, 정지, 재처분, 5년 순서로 체크</div></div><div class="trap">절차만 위법해도 법원은 처분을 취소합니다. 내용이 맞다고 <span class="gt" role="button" tabindex="0" data-t="기각">기각</span>하지 않습니다. <span class="gt" role="button" tabindex="0" data-t="재량행위">재량행위</span>든 <span class="gt" role="button" tabindex="0" data-t="기속행위">기속행위</span>든 같습니다.</div>
 <div class="sum">한 사건이 여섯 단원을 지난다!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -214,7 +223,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②양도와 승계 사건">
 <h2><span class="n">2</span>가게를 넘겼는데 행정청이 찾아왔다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>갑이 을에게 영업을 넘겼고 을이 지위승계신고를 했습니다.</p><ul><li>지위승계신고는 <b>수리를 요하는 신고</b>. 수리하면 갑의 허가가 을에게 넘어가므로 <b>갑에게</b> <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>를 해야 합니다(2001두7015).</li><li>갑이 "양도계약은 무효"라고 주장한다면 민사소송을 먼저 하지 않아도 <b>수리처분 무효확인소송</b>을 낼 수 있습니다(2005두3554).</li><li>법에 지위승계 규정이 있는 대물적 제재는 양수인에게 승계될 수 있습니다. 반면 <b><span class="gt" role="button" tabindex="0" data-t="이행강제금">이행강제금</span></b>은 <span class="gt" role="button" tabindex="0" data-t="일신전속">일신전속</span>적이라 상속되지 않습니다(2006마470).</li></ul><div class="mn"><div class="t">"받는 사람이 아니라 잃는 사람에게 통지"</div><div class="s">수리로 지위를 잃는 쪽은 종전 영업자</div></div>
+<p>갑이 을에게 영업을 넘겼고 을이 지위승계신고를 했습니다.</p><ul><li>지위승계신고는 <b>수리를 요하는 신고</b>. 수리하면 갑의 허가가 을에게 넘어가므로 <b>갑에게</b> <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>를 해야 합니다(<span class="cn">2001두7015</span>).</li><li>갑이 "양도계약은 무효"라고 주장한다면 민사소송을 먼저 하지 않아도 <b>수리처분 무효확인소송</b>을 낼 수 있습니다(<span class="cn">2005두3554</span>).</li><li>법에 지위승계 규정이 있는 대물적 제재는 양수인에게 승계될 수 있습니다. 반면 <b><span class="gt" role="button" tabindex="0" data-t="이행강제금">이행강제금</span></b>은 <span class="gt" role="button" tabindex="0" data-t="일신전속">일신전속</span>적이라 상속되지 않습니다(<span class="cn">2006마470</span>).</li></ul><div class="mn"><div class="t">"받는 사람이 아니라 잃는 사람에게 통지"</div><div class="s">수리로 지위를 잃는 쪽은 종전 영업자</div></div>
 <div class="sum">지위승계 수리의 사전통지 상대는 종전 영업자!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -222,7 +231,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③불법 건축 사건">
 <h2><span class="n">3</span>철거명령에서 비용까지</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>을은 허가 없이 창고를 지었고, 시장은 철거명령 → <span class="gt" role="button" tabindex="0" data-t="계고">계고</span> → <span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span> → 비용납부명령을 했습니다.</p><div class="tw"><table><tr><th>을의 주장</th><th>판단</th></tr><tr><td>(비용납부 단계) "계고가 위법했다"</td><td>주장 <b>○</b> <span class="gt" role="button" tabindex="0" data-t="하자">하자</span> 승계(93누14271)</td></tr><tr><td>(계고 단계, 철거명령은 <span class="gt" role="button" tabindex="0" data-t="불가쟁력">불가쟁력</span>) "철거명령이 위법했다"</td><td>주장 <b>✕</b> 철거명령이 무효가 아닌 한(97누20502)</td></tr><tr><td>(실행이 끝난 뒤) "계고를 취소해 달라"</td><td><span class="gt" role="button" tabindex="0" data-t="소의 이익">소의 이익</span> ✕(93누14271)</td></tr><tr><td>"철거명령과 계고를 한 장에 써서 위법하다"</td><td>✕ 가능(91누13564)</td></tr><tr><td>"<span class="gt" role="button" tabindex="0" data-t="이행강제금">이행강제금</span>을 내고 있으니 대집행은 안 된다"</td><td>✕ 선택적 활용 가능</td></tr><tr><td>(실행이 끝난 뒤) "위법한 대집행으로 입은 손해를 배상하라"</td><td><b>○</b> 취소판결이 없어도 국가배상 가능</td></tr></table></div><div class="mn"><div class="t">"끝났으면 취소 대신 배상"</div><div class="s">이미 철거된 건물은 되살릴 수 없으니 돈으로</div></div>
+<p>을은 허가 없이 창고를 지었고, 시장은 철거명령 → <span class="gt" role="button" tabindex="0" data-t="계고">계고</span> → <span class="gt" role="button" tabindex="0" data-t="대집행">대집행</span> → 비용납부명령을 했습니다.</p><div class="tw"><table><tr><th>을의 주장</th><th>판단</th></tr><tr><td>(비용납부 단계) "계고가 위법했다"</td><td>주장 <b>○</b> <span class="gt" role="button" tabindex="0" data-t="하자">하자</span> 승계(<span class="cn">93누14271</span>)</td></tr><tr><td>(계고 단계, 철거명령은 <span class="gt" role="button" tabindex="0" data-t="불가쟁력">불가쟁력</span>) "철거명령이 위법했다"</td><td>주장 <b>✕</b> 철거명령이 무효가 아닌 한(<span class="cn">97누20502</span>)</td></tr><tr><td>(실행이 끝난 뒤) "계고를 취소해 달라"</td><td><span class="gt" role="button" tabindex="0" data-t="소의 이익">소의 이익</span> ✕(<span class="cn">93누14271</span>)</td></tr><tr><td>"철거명령과 계고를 한 장에 써서 위법하다"</td><td>✕ 가능(<span class="cn">91누13564</span>)</td></tr><tr><td>"<span class="gt" role="button" tabindex="0" data-t="이행강제금">이행강제금</span>을 내고 있으니 대집행은 안 된다"</td><td>✕ 선택적 활용 가능</td></tr><tr><td>(실행이 끝난 뒤) "위법한 대집행으로 입은 손해를 배상하라"</td><td><b>○</b> 취소판결이 없어도 국가배상 가능</td></tr></table></div><div class="mn"><div class="t">"끝났으면 취소 대신 배상"</div><div class="s">이미 철거된 건물은 되살릴 수 없으니 돈으로</div></div>
 <div class="sum">집행 안쪽은 승계, 명령에서 집행은 단절, 끝나면 배상!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -257,15 +266,15 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
 const S={"s1":[["영업정지 기간이 지났더라도 시행규칙에 2차 위반 가중 규정이 있으면 갑은 취소를 구할 이익이 있다.",["O","X"],
-0,"2003두1684."],
+0,"<span class=\"cn\">2003두1684<\/span>."],
 ["영업정지가 시행규칙의 기준에 들어맞는다면 재량권 일탈·남용은 문제될 수 없다.",["O","X"],
-1,"기준에 맞는다고 곧바로 적법한 것은 아닙니다(2007두6946)."],
+1,"기준에 맞는다고 곧바로 적법한 것은 아닙니다(<span class=\"cn\">2007두6946<\/span>)."],
 ["절차 위반만으로는 기속행위인 처분을 취소할 수 없다.",["O","X"],
 1,"기속·재량을 가리지 않고 독자적 위법사유가 됩니다."]],
 "s2":[["영업자 지위승계신고를 수리할 때 사전통지의 상대방은 새로 영업을 하려는 양수인이다.",["O","X"],
-1,"권익을 제한받는 종전 영업자입니다(2001두7015)."],
+1,"권익을 제한받는 종전 영업자입니다(<span class=\"cn\">2001두7015<\/span>)."],
 ["영업양도가 무효라고 주장하는 양도인은 바로 수리처분의 무효확인을 구할 수 있다.",["O","X"],
-0,"2005두3554."]],
+0,"<span class=\"cn\">2005두3554<\/span>."]],
 "s3":[["대집행이 끝나 계고의 취소를 구할 이익이 없더라도 위법한 대집행을 이유로 손해배상을 청구할 수 있다.",["O","X"],
 0,"미리 취소판결을 받을 필요도 없습니다."],
 ["이행강제금을 부과한 뒤에는 같은 의무에 대해 대집행을 할 수 없다.",["O","X"],
@@ -273,29 +282,29 @@ const S={"s1":[["영업정지 기간이 지났더라도 시행규칙에 2차 위
 "s4":[["불이 번지는 것을 막기 위해 적법하게 옆 건물을 부순 경우 그 주인은 국가배상을 청구해야 한다.",["O","X"],
 1,"적법한 행위이므로 손실보상입니다."],
 ["소방공무원의 권한 행사는 재량이므로 행사하지 않은 것이 위법하게 되는 경우는 없다.",["O","X"],
-1,"현저히 합리성을 잃으면 위법합니다(2005다48994)."]],
+1,"현저히 합리성을 잃으면 위법합니다(<span class=\"cn\">2005다48994<\/span>)."]],
 "s5":[["[사례] 갑은 거짓 서류로 영업허가를 받은 뒤 6년간 영업했다. 허가청의 조치로 옳은 것은?",["5년이 지나 취소할 수 없다","취소할 때 갑의 불이익을 반드시 형량해야 한다","제척기간이 적용되지 않아 취소할 수 있다","취소하려면 법원의 판결이 필요하다"],
 2,"거짓으로 받은 경우는 제척기간의 예외이고 형량 의무도 없습니다(행정기본법 제18조, 제23조)."],
 ["[사례] 허가신청이 거부된 을이 취소소송에서 이겨 판결이 확정되었다. 행정청이 할 수 있는 것은?",["아무 응답 없이 그대로 둔다","같은 사유로 다시 거부한다","불복하여 행정심판을 청구한다","판결에서 다뤄지지 않은, 기본적 사실관계가 다른 사유로 거부한다"],
 3,"재처분의무가 있지만 반드시 허가해야 하는 것은 아닙니다."],
 ["[사례] 소방서 담당자가 현장에서 말로만 \"소방시설을 고치라\"고 명령했고 병은 따르지 않아 기소되었다. 형사법원의 판단은?",["명령은 무효이므로 명령 위반죄로 처벌할 수 없다","명령이 취소되지 않았으므로 유죄","형사법원은 명령의 효력을 판단할 수 없다","행정심판을 거치지 않았으므로 유죄"],
-0,"2011도11109."]],
+0,"<span class=\"cn\">2011도11109<\/span>."]],
 "s6":[["<span class=\"tg\">2026 소방 17번 주제<\/span><br>[사례] 시장은 폐기물처리업자 갑에게 위반사유 A와 B를 들어 영업정지 3개월을 했다. 위반행위는 갑의 직원이 했다. 갑이 취소소송을 냈을 때 옳은 것은? (판례에 의함)",["3개월이 지나치다면 법원은 1개월로 줄이는 판결을 할 수 있다","B 사유가 인정되지 않아도 A 사유만으로 처분이 정당하다면 법원은 처분을 취소할 수 없다","위반행위를 직원이 했으므로 갑에 대한 제재는 위법하다","판결 선고 때까지 집행이 정지되었다면 갑이 져도 영업정지는 다시 시작되지 않는다"],
-1,"<span class=\"el\"><b>①<\/b> ✕ 기간을 정하는 것은 행정청의 재량이므로 전부를 취소해야 합니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ 2003두1264.<\/span><span class=\"el\"><b>③<\/b> ✕ 법령상 책임자에게 제재할 수 있습니다(2012두1297).<\/span><span class=\"el\"><b>④<\/b> ✕ 집행정지가 끝나면 다시 진행합니다(2021두40720).<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 기간을 정하는 것은 행정청의 재량이므로 전부를 취소해야 합니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ <span class=\"cn\">2003두1264<\/span>.<\/span><span class=\"el\"><b>③<\/b> ✕ 법령상 책임자에게 제재할 수 있습니다(<span class=\"cn\">2012두1297<\/span>).<\/span><span class=\"el\"><b>④<\/b> ✕ 집행정지가 끝나면 다시 진행합니다(<span class=\"cn\">2021두40720<\/span>).<\/span>"],
 ["<span class=\"tg\">2025 소방 15번 주제<\/span><br>[사례] 국민건강보험공단은 동성 동반자의 피부양자로 등록된 을에게 아무 통지 없이 자격을 소급해 없애고 보험료를 부과했다. 옳지 않은 것은? (판례에 의함)",["공단은 자격을 없애기 전에 을에게 사전통지를 하고 의견제출 기회를 주었어야 한다","사실혼 배우자를 피부양자로 인정해 온 공단의 기준에도 평등원칙이 적용된다","을을 사실혼 배우자와 달리 취급할 합리적 이유가 없다면 부과처분은 위법하다","공단은 행정기관이 아닌 공법인이므로 평등원칙의 구속을 받지 않는다"],
-3,"<span class=\"el\"><b>①<\/b> ○ 권익을 제한하는 처분입니다.<\/span><span class=\"el\"><b>②<\/b> ○ 내부준칙에 따른 처분이어도 마찬가지입니다.<\/span><span class=\"el\"><b>③<\/b> ○ 2023두36800 전원합의체.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 공권력을 행사하는 주체이므로 평등원칙을 지켜야 합니다(2023두36800).<\/span>"],
+3,"<span class=\"el\"><b>①<\/b> ○ 권익을 제한하는 처분입니다.<\/span><span class=\"el\"><b>②<\/b> ○ 내부준칙에 따른 처분이어도 마찬가지입니다.<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2023두36800<\/span> 전원합의체.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 공권력을 행사하는 주체이므로 평등원칙을 지켜야 합니다(<span class=\"cn\">2023두36800<\/span>).<\/span>"],
 ["[사례] 소방공무원 병은 점검에서 피난시설의 불비를 경과실로 발견하지 못했고, 얼마 뒤 그 건물에 불이 나 사람이 숨졌다. 점검이 현저히 부실했던 것으로 밝혀졌다. 옳은 것은? (판례에 의함)",["점검과 시정명령은 재량이므로 하지 않았어도 위법이 될 수 없다","소방 점검의무는 공익만을 위한 것이므로 배상책임이 생기지 않는다","병이 유족에게 스스로 배상했다면 지방자치단체에 구상할 수 없다","유족은 지방자치단체가 아닌 병 개인에게는 배상을 청구할 수 없다"],
-3,"<span class=\"el\"><b>①<\/b> ✕ 현저히 합리성을 잃으면 위법합니다(2005다48994).<\/span><span class=\"el\"><b>②<\/b> ✕ 국민 개개인의 안전도 보호합니다(2005다48994).<\/span><span class=\"el\"><b>③<\/b> ✕ 구상할 수 있습니다(2012다54478).<\/span><span class=\"el ok\"><b>④<\/b> ○ 공무원 개인은 고의나 중과실이 있을 때만 책임집니다(95다38677).<\/span>"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 현저히 합리성을 잃으면 위법합니다(<span class=\"cn\">2005다48994<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 국민 개개인의 안전도 보호합니다(<span class=\"cn\">2005다48994<\/span>).<\/span><span class=\"el\"><b>③<\/b> ✕ 구상할 수 있습니다(<span class=\"cn\">2012다54478<\/span>).<\/span><span class=\"el ok\"><b>④<\/b> ○ 공무원 개인은 고의나 중과실이 있을 때만 책임집니다(<span class=\"cn\">95다38677<\/span>).<\/span>"],
 ["<span class=\"tg\">2026 소방 10번 주제<\/span><br>[사례] 정은 시와 채용계약을 맺은 계약직공무원이다. 시장은 계약 위반을 이유로 해지를 통보했다. 옳은 것은? (판례에 의함)",["시장은 해지하기 전에 행정절차법에 따라 이유를 제시했어야 한다","정은 시장을 피고로 해지 통보의 취소소송을 내야 한다","정은 시를 피고로 해지 의사표시의 무효확인을 구하는 당사자소송을 낼 수 있다","정은 통보를 받은 날부터 90일이 지나면 어떤 소송도 낼 수 없다"],
-2,"<span class=\"el\"><b>①<\/b> ✕ 대등한 지위의 의사표시여서 적용되지 않습니다(2002두5948).<\/span><span class=\"el\"><b>②<\/b> ✕ 처분이 아니고, 당사자소송의 피고는 권리주체인 시입니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ 92누4611.<\/span><span class=\"el\"><b>④<\/b> ✕ 당사자소송에는 법령에 정한 것이 없으면 취소소송의 제소기간이 적용되지 않습니다.<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 대등한 지위의 의사표시여서 적용되지 않습니다(<span class=\"cn\">2002두5948<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 처분이 아니고, 당사자소송의 피고는 권리주체인 시입니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ <span class=\"cn\">92누4611<\/span>.<\/span><span class=\"el\"><b>④<\/b> ✕ 당사자소송에는 법령에 정한 것이 없으면 취소소송의 제소기간이 적용되지 않습니다.<\/span>"],
 ["<span class=\"tg\">2025 소방 3번 주제<\/span><br>[사례] 무는 개발행위허가가 의제되는 건축신고를 했다. 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["행정청은 신고서의 형식만 갖추어졌다면 개발행위허가 요건을 심사하지 않고 수리해야 한다","행정청이 신고를 반려하면 무는 항고소송을 낼 수 있다","의제된 개발행위허가에만 하자가 있으면 이웃은 그 의제된 허가의 취소를 구할 수 있다","주된 인허가를 하려는 행정청은 미리 관련 인허가 행정청과 협의해야 한다"],
-0,"<span class=\"el ok\"><b>①<\/b> ✕ 의제되는 허가의 실체적 요건까지 심사해 수리합니다(2010두14954).<\/span><span class=\"el\"><b>②<\/b> ○ 2008두167.<\/span><span class=\"el\"><b>③<\/b> ○ 의제된 인허가도 독립한 처분입니다(2016두38792).<\/span><span class=\"el\"><b>④<\/b> ○ 행정기본법 제24조 제3항.<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 의제되는 허가의 실체적 요건까지 심사해 수리합니다(<span class=\"cn\">2010두14954<\/span>).<\/span><span class=\"el\"><b>②<\/b> ○ <span class=\"cn\">2008두167<\/span>.<\/span><span class=\"el\"><b>③<\/b> ○ 의제된 인허가도 독립한 처분입니다(<span class=\"cn\">2016두38792<\/span>).<\/span><span class=\"el\"><b>④<\/b> ○ 행정기본법 제24조 제3항.<\/span>"],
 ["<span class=\"tg\">2026 소방 12번 주제<\/span><br>[사례] 기는 소방서에 화재 관련 자료의 공개를 청구했으나 20일이 지나도록 아무 결정이 없었다. 옳은 것은? (다툼이 있으면 판례에 의함)",["20일이 지났으므로 공개하기로 결정한 것으로 본다","자료와 관련된 제3자가 비공개를 요청하면 소방서는 공개할 수 없다","기는 이의신청을 거치지 않고 행정소송을 낼 수 있다","기가 청구의 목적과 이유를 밝히지 않았다면 청구는 부적법하다"],
 2,"<span class=\"el\"><b>①<\/b> ✕ 그런 간주 규정은 없습니다.<\/span><span class=\"el\"><b>②<\/b> ✕ 요청이 있어도 공개 결정을 할 수 있습니다(제21조 제2항).<\/span><span class=\"el ok\"><b>③<\/b> ○ 청구 후 20일이 지나도록 결정이 없으면 소송할 수 있습니다(정보공개법 제20조 제1항).<\/span><span class=\"el\"><b>④<\/b> ✕ 청구인의 인적사항과 정보의 내용·공개방법을 적으면 됩니다(제10조 제1항).<\/span>"],
 ["<span class=\"tg\">2026 소방 20번 주제<\/span><br>[사례] 경의 땅에 수용재결이 내려졌는데 경은 보상금이 적다고 생각한다. 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["경은 이의신청을 하지 않고 재결서를 받은 날부터 90일 안에 소송할 수 있다","경은 토지수용위원회를 피고로 보상금의 증액을 구해야 한다","경이 수용 자체를 다투려면 이의신청을 거쳤더라도 수용재결을 한 위원회를 피고로 한다","경이 이의신청을 거쳤다면 이의재결서를 받은 날부터 60일 안에 소송해야 한다"],
-1,"<span class=\"el\"><b>①<\/b> ○ 제85조 제1항.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 사업시행자가 피고입니다(토지보상법 제85조 제2항).<\/span><span class=\"el\"><b>③<\/b> ○ 2008두1504.<\/span><span class=\"el\"><b>④<\/b> ○ 제85조 제1항.<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ○ 제85조 제1항.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 사업시행자가 피고입니다(토지보상법 제85조 제2항).<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2008두1504<\/span>.<\/span><span class=\"el\"><b>④<\/b> ○ 제85조 제1항.<\/span>"],
 ["<span class=\"tg\">2024 소방 2번 주제<\/span><br>[사례] 신은 개별공시지가결정을 통지받지 못했고, 다툴 수 있는 기간이 지난 뒤 그 지가를 기초로 한 과세처분을 받았다. 옳은 것은? (판례에 의함)",["신은 과세처분 취소소송에서 개별공시지가결정의 위법을 주장할 수 있다","두 처분은 하나의 효과를 목적으로 하므로 하자가 승계된다","개별공시지가결정은 내부 산정행위여서 그 자체를 다툴 수 없다","과세처분이 취소사유에 그쳐도 신은 바로 민사소송으로 세금을 돌려받을 수 있다"],
-0,"<span class=\"el ok\"><b>①<\/b> ○ 다투지 않았다고 불이익을 주는 것은 수인한도를 넘습니다(93누8542).<\/span><span class=\"el\"><b>②<\/b> ✕ 별개의 효과를 목적으로 하지만 예외적으로 주장을 허용한 것입니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 처분이므로 직접 다툴 수도 있습니다(93누8542).<\/span><span class=\"el\"><b>④<\/b> ✕ 먼저 취소되어야 합니다(94다28000).<\/span>"]]};
+0,"<span class=\"el ok\"><b>①<\/b> ○ 다투지 않았다고 불이익을 주는 것은 수인한도를 넘습니다(<span class=\"cn\">93누8542<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 별개의 효과를 목적으로 하지만 예외적으로 주장을 허용한 것입니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 처분이므로 직접 다툴 수도 있습니다(<span class=\"cn\">93누8542<\/span>).<\/span><span class=\"el\"><b>④<\/b> ✕ 먼저 취소되어야 합니다(<span class=\"cn\">94다28000<\/span>).<\/span>"]]};
 const KEY='adm_adv2';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -444,7 +453,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"구상":["求償","대신 갚아 준 사람이 원래 책임질 사람에게 돌려 달라고 하는 것","국가가 배상한 뒤 고의·중과실이 있는 공무원에게 청구합니다."],"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속행위":["羈束行爲","요건이 갖춰지면 반드시 해야 하는 행위","법 문장이 대체로 '하여야 한다'입니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"불가쟁력":["不可爭力","기간이 지나 국민이 더는 다툴 수 없게 되는 힘","행정청이 스스로 취소하는 것은 가능합니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"소의 이익":["訴 利益","이기면 실제로 얻는 것이 있는가","이미 끝난 처분은 원칙적으로 소의 이익이 없습니다."],"이중배상금지":["二重賠償禁止","군인·경찰 등이 다른 보상을 받으면 국가배상을 못 받게 한 규정","소방공무원은 대상이 아닙니다."],"이행강제금":["履行强制金","의무를 지킬 때까지 물리는 돈","형벌이 아니어서 벌금과 함께 부과할 수 있습니다."],"일신전속":["一身專屬","그 사람에게만 속해 넘기거나 물려줄 수 없는 것","이행강제금 납부의무는 상속되지 않습니다."],"재량행위":["裁量行爲","할지 말지, 무엇을 할지 행정청이 고를 수 있는 행위","법 문장이 대체로 '할 수 있다'입니다."],"중과실":["重過失","조금만 주의했어도 알 수 있었을 만큼 큰 부주의","공무원 개인은 고의나 중과실일 때만 배상책임을 집니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
+const GL={"계고":["戒告","언제까지 안 하면 대집행하겠다고 미리 알리는 것","처분이므로 소송할 수 있습니다."],"관할":["管轄","어느 법원이 그 사건을 맡는지 정한 것","취소소송의 1심은 원칙적으로 피고인 행정청이 있는 곳의 행정법원이 맡습니다."],"구상":["求償","대신 갚아 준 사람이 원래 책임질 사람에게 돌려 달라고 하는 것","국가가 배상한 뒤 고의·중과실이 있는 공무원에게 청구합니다."],"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속행위":["羈束行爲","요건이 갖춰지면 반드시 해야 하는 행위","법 문장이 대체로 '하여야 한다'입니다."],"대집행":["代執行","의무자 대신 행정청이 하고 비용을 받아 내는 것","무허가 건물 철거가 대표적입니다."],"불가쟁력":["不可爭力","기간이 지나 국민이 더는 다툴 수 없게 되는 힘","행정청이 스스로 취소하는 것은 가능합니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"소의 이익":["訴 利益","이기면 실제로 얻는 것이 있는가","이미 끝난 처분은 원칙적으로 소의 이익이 없습니다."],"이중배상금지":["二重賠償禁止","군인·경찰 등이 다른 보상을 받으면 국가배상을 못 받게 한 규정","소방공무원은 대상이 아닙니다."],"이행강제금":["履行强制金","의무를 지킬 때까지 물리는 돈","형벌이 아니어서 벌금과 함께 부과할 수 있습니다."],"일신전속":["一身專屬","그 사람에게만 속해 넘기거나 물려줄 수 없는 것","이행강제금 납부의무는 상속되지 않습니다."],"재량행위":["裁量行爲","할지 말지, 무엇을 할지 행정청이 고를 수 있는 행위","법 문장이 대체로 '할 수 있다'입니다."],"중과실":["重過失","조금만 주의했어도 알 수 있었을 만큼 큰 부주의","공무원 개인은 고의나 중과실일 때만 배상책임을 집니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');

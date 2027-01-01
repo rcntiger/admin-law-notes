@@ -180,6 +180,15 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -206,7 +215,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①행정절차법">
 <h2><span class="n">1</span>미리 알리고, 듣고, 이유를 적어 문서로</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정절차법 제20조~제24조</div><div class="tw"><table><tr><th>절차</th><th>적용되는 처분</th><th>핵심</th></tr><tr><td>처분기준 설정·공표</td><td><b>모든</b> 처분</td><td>수익적 처분도 포함</td></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span></b></td><td>의무부과·권익제한</td><td><span class="gt" role="button" tabindex="0" data-t="의견제출">의견제출</span>기한 <b class="k">10일 이상</b></td></tr><tr><td>의견제출</td><td>의무부과·권익제한</td><td><span class="gt" role="button" tabindex="0" data-t="청문">청문</span>·<span class="gt" role="button" tabindex="0" data-t="공청회">공청회</span>를 안 할 때</td></tr><tr><td><b>이유제시</b></td><td><b>모든</b> 처분(예외 3)</td><td>근거와 이유</td></tr><tr><td>문서주의</td><td>모든 처분</td><td>긴급·경미하면 말·문자도 가능</td></tr></table></div><h3>의견청취 세 가지</h3><div class="tw"><table><tr><th></th><th>하는 경우</th><th>통지</th></tr><tr><td><b>청문</b></td><td>법령 규정 / 행정청이 필요하다고 인정 / <b>인허가 취소, 신분·자격 박탈, 법인·조합 설립허가 취소</b></td><td>시작 <b>10일 전</b></td></tr><tr><td><b>공청회</b></td><td>법령 규정 / 영향이 광범위하다고 인정 / 대통령령이 정하는 수 이상의 당사자등이 요구</td><td><b>14일 전</b></td></tr><tr><td>의견제출</td><td>위 둘이 아닌 침익적 처분</td><td>10일 이상 기간</td></tr></table></div><ul><li>사전통지를 생략할 수 있는 때: ① 긴급 ② 자격 상실이 재판 등으로 <b>객관적으로 증명</b> ③ 성질상 의견청취가 곤란하거나 <b>명백히 불필요</b></li><li>이유제시를 생략할 수 있는 때: ① 신청을 <b>모두 그대로 인정</b> ② 단순·반복·경미해서 이유를 <b>명백히 아는</b> 경우 ③ 긴급 (②③은 요청하면 제시)</li><li><b>거부처분</b>은 사전통지 대상이 아닙니다(2003두674). 아직 권익이 주어지지 않았기 때문입니다.</li></ul><div class="mn"><div class="t">"청십공십사"</div><div class="s">청문 10일 전, 공청회 14일 전</div></div><div class="upd">2022.7.12.부터는 인허가 취소, 신분·자격 박탈, 법인 설립허가 취소를 할 때 당사자의 <b>신청이 없어도</b> 청문을 합니다. 옛 교재의 '신청 시' 문구는 지난 내용입니다.</div><div class="trap">상대방이 시정을 약속했거나 미리 말로 알려 줬다고 사전통지를 생략할 수 없습니다(99두5870).</div>
+<div class="law">행정절차법 제20조~제24조</div><div class="tw"><table><tr><th>절차</th><th>적용되는 처분</th><th>핵심</th></tr><tr><td>처분기준 설정·공표</td><td><b>모든</b> 처분</td><td>수익적 처분도 포함</td></tr><tr><td><b><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span></b></td><td>의무부과·권익제한</td><td><span class="gt" role="button" tabindex="0" data-t="의견제출">의견제출</span>기한 <b class="k">10일 이상</b></td></tr><tr><td>의견제출</td><td>의무부과·권익제한</td><td><span class="gt" role="button" tabindex="0" data-t="청문">청문</span>·<span class="gt" role="button" tabindex="0" data-t="공청회">공청회</span>를 안 할 때</td></tr><tr><td><b>이유제시</b></td><td><b>모든</b> 처분(예외 3)</td><td>근거와 이유</td></tr><tr><td>문서주의</td><td>모든 처분</td><td>긴급·경미하면 말·문자도 가능</td></tr></table></div><h3>의견청취 세 가지</h3><div class="tw"><table><tr><th></th><th>하는 경우</th><th>통지</th></tr><tr><td><b>청문</b></td><td>법령 규정 / 행정청이 필요하다고 인정 / <b>인허가 취소, 신분·자격 박탈, 법인·조합 설립허가 취소</b></td><td>시작 <b>10일 전</b></td></tr><tr><td><b>공청회</b></td><td>법령 규정 / 영향이 광범위하다고 인정 / 대통령령이 정하는 수 이상의 당사자등이 요구</td><td><b>14일 전</b></td></tr><tr><td>의견제출</td><td>위 둘이 아닌 침익적 처분</td><td>10일 이상 기간</td></tr></table></div><ul><li>사전통지를 생략할 수 있는 때: ① 긴급 ② 자격 상실이 재판 등으로 <b>객관적으로 증명</b> ③ 성질상 의견청취가 곤란하거나 <b>명백히 불필요</b></li><li>이유제시를 생략할 수 있는 때: ① 신청을 <b>모두 그대로 인정</b> ② 단순·반복·경미해서 이유를 <b>명백히 아는</b> 경우 ③ 긴급 (②③은 요청하면 제시)</li><li><b>거부처분</b>은 사전통지 대상이 아닙니다(<span class="cn">2003두674</span>). 아직 권익이 주어지지 않았기 때문입니다.</li></ul><div class="mn"><div class="t">"청십공십사"</div><div class="s">청문 10일 전, 공청회 14일 전</div></div><div class="upd">2022.7.12.부터는 인허가 취소, 신분·자격 박탈, 법인 설립허가 취소를 할 때 당사자의 <b>신청이 없어도</b> 청문을 합니다. 옛 교재의 '신청 시' 문구는 지난 내용입니다.</div><div class="trap">상대방이 시정을 약속했거나 미리 말로 알려 줬다고 사전통지를 생략할 수 없습니다(<span class="cn">99두5870</span>).</div>
 <div class="sum">사전통지·의견청취는 불이익 처분만, 기준공표·이유제시는 모든 처분!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -214,7 +223,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②송달·대리인·예고">
 <h2><span class="n">2</span>날짜를 외우면 점수</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정절차법 제11조~제15조, 제41조~제46조</div><div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>전자문서 <span class="gt" role="button" tabindex="0" data-t="송달">송달</span>의 도달</td><td>지정한 컴퓨터 등에 <b>입력된 때</b></td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="공고">공고</span>에 의한 송달의 효력</td><td>공고일부터 <b>14일</b>이 지난 때</td></tr><tr><td>입법예고</td><td><b>40일</b> 이상 (자치법규 <b>20일</b>)</td></tr><tr><td>행정예고</td><td><b>20일</b> 이상 (긴급하면 10일 이상으로 단축)</td></tr><tr><td>대표자 선정</td><td>행정청이 요청할 때 <b>3인 이내</b></td></tr></table></div><ul><li>송달은 <b>도달</b>해야 효력. 정보통신망 송달은 받을 사람이 <b>동의한</b> 경우에만</li><li>대리인 가능: 배우자, 직계존비속, <b>형제자매</b>, 법인의 임직원, 변호사, 행정청(<span class="gt" role="button" tabindex="0" data-t="청문">청문</span>은 주재자)의 허가를 받은 사람</li><li>대표자가 있으면 당사자등은 <b>대표자를 통해서만</b> 절차 행위를 합니다. 통지는 <b>대표자 모두</b>에게 해야 효력이 있습니다.</li><li>행정절차법 적용 제외: 국회 의결, 재판, 감사원 감사위원회의 결정, 형사·행형 등. 공무원 <b>직위해제</b>에도 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span> 규정이 적용되지 않습니다(2012두26180).</li></ul><div class="mn"><div class="t">"법은 사십, 행정은 이십"</div><div class="s">입법예고 40일, 행정예고와 조례는 20일</div></div>
+<div class="law">행정절차법 제11조~제15조, 제41조~제46조</div><div class="tw"><table><tr><th>항목</th><th>숫자</th></tr><tr><td>전자문서 <span class="gt" role="button" tabindex="0" data-t="송달">송달</span>의 도달</td><td>지정한 컴퓨터 등에 <b>입력된 때</b></td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="공고">공고</span>에 의한 송달의 효력</td><td>공고일부터 <b>14일</b>이 지난 때</td></tr><tr><td>입법예고</td><td><b>40일</b> 이상 (자치법규 <b>20일</b>)</td></tr><tr><td>행정예고</td><td><b>20일</b> 이상 (긴급하면 10일 이상으로 단축)</td></tr><tr><td>대표자 선정</td><td>행정청이 요청할 때 <b>3인 이내</b></td></tr></table></div><ul><li>송달은 <b>도달</b>해야 효력. 정보통신망 송달은 받을 사람이 <b>동의한</b> 경우에만</li><li>대리인 가능: 배우자, 직계존비속, <b>형제자매</b>, 법인의 임직원, 변호사, 행정청(<span class="gt" role="button" tabindex="0" data-t="청문">청문</span>은 주재자)의 허가를 받은 사람</li><li>대표자가 있으면 당사자등은 <b>대표자를 통해서만</b> 절차 행위를 합니다. 통지는 <b>대표자 모두</b>에게 해야 효력이 있습니다.</li><li>행정절차법 적용 제외: 국회 의결, 재판, 감사원 감사위원회의 결정, 형사·행형 등. 공무원 <b>직위해제</b>에도 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span> 규정이 적용되지 않습니다(<span class="cn">2012두26180</span>).</li></ul><div class="mn"><div class="t">"법은 사십, 행정은 이십"</div><div class="s">입법예고 40일, 행정예고와 조례는 20일</div></div>
 <div class="sum">공고 14일, 입법 40일, 행정예고 20일!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -222,7 +231,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s3 -->
 <section id="s3" data-nav="③정보공개법">
 <h2><span class="n">3</span>모든 국민이 청구할 수 있다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">공공기관의 정보공개에 관한 법률</div><div class="tw"><table><tr><th>단계</th><th>기간</th></tr><tr><td>공개 여부 결정</td><td><b>10일</b> 이내 + 10일 연장 가능</td></tr><tr><td>이의신청</td><td>통지받은 날(또는 청구 후 <b>20일</b> 지난 날)부터 <b>30일</b></td></tr><tr><td>이의신청 결정</td><td><b>7일</b> + 7일</td></tr><tr><td>제3자의 비공개 요청</td><td>통지받은 날부터 <b>3일</b></td></tr><tr><td>제3자 요청에도 공개할 때</td><td>공개결정일과 실시일 사이 최소 <b>30일</b></td></tr></table></div><ul><li>청구권자: <b>모든 국민</b>. 자연인뿐 아니라 법인, <b>권리능력 없는 사단·재단</b>도 포함, 설립목적 불문(2003두8050). 외국인은 대통령령이 정하는 범위</li><li>이해관계가 없어도 청구할 수 있고, 거부당하면 그 자체로 <b><span class="gt" role="button" tabindex="0" data-t="법률상 이익">법률상 이익</span></b>이 있습니다.</li><li>청구는 청구서 제출 또는 <b>말</b>로도 가능</li><li>사립대학교도 공공기관에 포함됩니다(2004두2783).</li><li>공개방법을 청구인이 고른 것과 다르게 정하면 그 부분은 <b>일부 거부처분</b>입니다(2016두44674).</li><li>비공개와 공개 부분이 섞여 있고 나눌 수 있으면 <b>부분 공개</b>해야 합니다.</li><li>비용은 <b>실비</b> 범위에서 <b>청구인</b> <span class="gt" role="button" tabindex="0" data-t="부담">부담</span></li></ul><div class="mn"><div class="t">"열에 정하고, 셋째 날 막고, 서른 날 간격"</div><div class="s">결정 10일, 제3자 3일, 공개까지 30일</div></div><div class="trap">이의신청은 필수가 아닙니다. 이의신청 없이 바로 행정심판이나 행정소송을 할 수 있습니다.</div><div class="trap">직무를 수행한 공무원의 <b>성명·직위</b>는 비공개 대상 개인정보에서 제외됩니다.</div>
+<div class="law">공공기관의 정보공개에 관한 법률</div><div class="tw"><table><tr><th>단계</th><th>기간</th></tr><tr><td>공개 여부 결정</td><td><b>10일</b> 이내 + 10일 연장 가능</td></tr><tr><td>이의신청</td><td>통지받은 날(또는 청구 후 <b>20일</b> 지난 날)부터 <b>30일</b></td></tr><tr><td>이의신청 결정</td><td><b>7일</b> + 7일</td></tr><tr><td>제3자의 비공개 요청</td><td>통지받은 날부터 <b>3일</b></td></tr><tr><td>제3자 요청에도 공개할 때</td><td>공개결정일과 실시일 사이 최소 <b>30일</b></td></tr></table></div><ul><li>청구권자: <b>모든 국민</b>. 자연인뿐 아니라 법인, <b>권리능력 없는 사단·재단</b>도 포함, 설립목적 불문(<span class="cn">2003두8050</span>). 외국인은 대통령령이 정하는 범위</li><li>이해관계가 없어도 청구할 수 있고, 거부당하면 그 자체로 <b><span class="gt" role="button" tabindex="0" data-t="법률상 이익">법률상 이익</span></b>이 있습니다.</li><li>청구는 청구서 제출 또는 <b>말</b>로도 가능</li><li>사립대학교도 공공기관에 포함됩니다(<span class="cn">2004두2783</span>).</li><li>공개방법을 청구인이 고른 것과 다르게 정하면 그 부분은 <b>일부 거부처분</b>입니다(<span class="cn">2016두44674</span>).</li><li>비공개와 공개 부분이 섞여 있고 나눌 수 있으면 <b>부분 공개</b>해야 합니다.</li><li>비용은 <b>실비</b> 범위에서 <b>청구인</b> <span class="gt" role="button" tabindex="0" data-t="부담">부담</span></li></ul><div class="mn"><div class="t">"열에 정하고, 셋째 날 막고, 서른 날 간격"</div><div class="s">결정 10일, 제3자 3일, 공개까지 30일</div></div><div class="trap">이의신청은 필수가 아닙니다. 이의신청 없이 바로 행정심판이나 행정소송을 할 수 있습니다.</div><div class="trap">직무를 수행한 공무원의 <b>성명·직위</b>는 비공개 대상 개인정보에서 제외됩니다.</div>
 <div class="sum">결정 10일, 이의 30일, 제3자 3일!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
@@ -230,7 +239,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s4 -->
 <section id="s4" data-nav="④개인정보 보호법">
 <h2><span class="n">4</span>살아 있는 사람의 정보</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">개인정보 보호법</div><ul><li>개인정보 = <b>살아 있는 개인</b>에 관한 정보. 다른 정보와 <b>쉽게 결합</b>해 알아볼 수 있는 정보와 <b><span class="gt" role="button" tabindex="0" data-t="가명정보">가명정보</span></b>도 포함</li><li>사망자 정보, <b>법인</b> 정보는 원칙적으로 해당하지 않습니다.</li><li>목적에 필요한 <b>최소한</b>만 수집. 최소한이라는 <b>입증책임은 개인정보처리자</b></li><li>필수가 아닌 정보 수집에 동의하지 않는다고 서비스를 <b>거부할 수 없습니다</b>.</li></ul><div class="tw"><table><tr><th>손해배상</th><th>내용</th></tr><tr><td>일반</td><td>처리자가 고의·과실 <b>없음</b>을 입증해야 면책</td></tr><tr><td>법정손해배상</td><td><b>300만원</b> 이하에서 상당한 금액</td></tr><tr><td>징벌적</td><td>고의·<span class="gt" role="button" tabindex="0" data-t="중과실">중과실</span> 유출 → 손해액의 <b>5배</b> 이내</td></tr></table></div><ul><li><b>단체소송</b>: 처리자가 <b>집단분쟁조정</b>을 거부하거나 결과를 수락하지 않을 때, 권리침해 행위의 <b>금지·중지</b>를 구하는 소송. 손해배상을 구하는 소송이 아닙니다.</li></ul><div class="mn"><div class="t">"죽은 사람도 회사도 개인정보 아님"</div><div class="s">살아 있는 '개인'이 열쇠</div></div><div class="upd">2026.9.8. 공포된 개정법은 <b>2027.3.9.</b> 시행입니다. 3월 6일 시험 기준으로는 아직 시행 전입니다.</div>
+<div class="law">개인정보 보호법</div><ul><li>개인정보 = <b>살아 있는 개인</b>에 관한 정보. 다른 정보와 <b>쉽게 결합</b>해 알아볼 수 있는 정보와 <b><span class="gt" role="button" tabindex="0" data-t="가명정보">가명정보</span></b>도 포함</li><li>사망자 정보, <b>법인</b> 정보는 원칙적으로 해당하지 않습니다.</li><li>목적에 필요한 <b>최소한</b>만 수집. 최소한이라는 <b>입증책임은 개인정보처리자</b></li><li>필수가 아닌 정보 수집에 동의하지 않는다고 서비스를 <b>거부할 수 없습니다</b>.</li></ul><div class="tw"><table><tr><th>손해배상</th><th>내용</th></tr><tr><td>일반</td><td>처리자가 고의·과실 <b>없음</b>을 입증해야 면책</td></tr><tr><td>법정손해배상</td><td><b>300만원</b> 이하에서 상당한 금액</td></tr><tr><td>징벌적</td><td>고의·<span class="gt" role="button" tabindex="0" data-t="중과실">중과실</span> 유출 → 손해액의 <b>5배</b> 이내</td></tr></table></div><ul><li><b>단체소송</b>: 처리자가 <b>집단분쟁조정</b>을 거부하거나 결과를 수락하지 않을 때, 권리침해 행위의 <b>금지·중지</b>를 구하는 소송. 손해배상을 구하는 소송이 아닙니다.</li></ul><div class="mn"><div class="t">"죽은 사람도 회사도 개인정보 아님"</div><div class="s">살아 있는 '개인'이 열쇠</div></div><div class="upd"><b>2027.3.9.</b>부터 인공지능기술 개발을 위한 특례가 시행됩니다. 익명·가명 처리로는 개발이 어렵고 안전장치를 갖추었다면, 보호위원회의 <b>심의·의결</b>을 거쳐 수집 목적 외로 이용할 수 있습니다(제28조의12).</div>
 <div class="sum">살아 있는 개인! 무과실 입증은 처리자가!</div>
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
@@ -238,7 +247,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s5 -->
 <section id="s5" data-nav="⑤행정조사">
 <h2><span class="n">5</span>조사에도 규칙이 있다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정조사기본법</div><ul><li>원칙: <b>법령등에 근거</b>가 있어야 함. 예외: 조사대상자의 <b>자발적 협조</b></li><li><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>: 조사 개시 <b>7일 전</b>까지 <b>서면</b>. 증거인멸 우려가 있거나 자발적 협조면 개시와 동시에 또는 말로 가능</li><li>현장조사: <b>해 뜨기 전·해 진 뒤 금지</b>. 동의, 업무시간, 증거인멸 등은 예외</li><li>결과 통지: 확정한 날부터 <b>7일</b> 이내</li><li>같은 사안으로 같은 사람을 다시 조사 ✕. <b>새로운 증거</b>를 확보하면 ○</li><li>정기조사가 원칙, 혐의·신고·민원이 있으면 수시조사</li><li>위법한 조사로 얻은 자료에 근거한 처분은 <b>원칙적으로 위법</b>: 동의도 영장도 없는 채혈(2014두46850), 중복 세무조사(2004두12070)</li></ul><div class="mn"><div class="t">"앞뒤로 칠"</div><div class="s">7일 전에 알리고, 7일 안에 결과 통지</div></div><div class="trap">자발적 협조 조사에 <b>응답이 없으면 거부</b>한 것으로 봅니다. 동의로 보지 않습니다.</div>
+<div class="law">행정조사기본법</div><ul><li>원칙: <b>법령등에 근거</b>가 있어야 함. 예외: 조사대상자의 <b>자발적 협조</b></li><li><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>: 조사 개시 <b>7일 전</b>까지 <b>서면</b>. 증거인멸 우려가 있거나 자발적 협조면 개시와 동시에 또는 말로 가능</li><li>현장조사: <b>해 뜨기 전·해 진 뒤 금지</b>. 동의, 업무시간, 증거인멸 등은 예외</li><li>결과 통지: 확정한 날부터 <b>7일</b> 이내</li><li>같은 사안으로 같은 사람을 다시 조사 ✕. <b>새로운 증거</b>를 확보하면 ○</li><li>정기조사가 원칙, 혐의·신고·민원이 있으면 수시조사</li><li>위법한 조사로 얻은 자료에 근거한 처분은 <b>원칙적으로 위법</b>: 동의도 영장도 없는 채혈(<span class="cn">2014두46850</span>), 중복 세무조사(<span class="cn">2004두12070</span>)</li></ul><div class="mn"><div class="t">"앞뒤로 칠"</div><div class="s">7일 전에 알리고, 7일 안에 결과 통지</div></div><div class="trap">자발적 협조 조사에 <b>응답이 없으면 거부</b>한 것으로 봅니다. 동의로 보지 않습니다.</div>
 <div class="sum">7일 전 통지, 7일 내 결과, 무응답은 거부!</div>
 <div class="quiz" data-set="s5" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s5">이 단원 암기 완료</label>
@@ -265,7 +274,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
 const S={"s1":[["신청에 대한 거부처분도 권익을 제한하는 처분이므로 사전통지를 해야 한다.",["O","X"],
-1,"특별한 사정이 없으면 대상이 아닙니다(2003두674)."],
+1,"특별한 사정이 없으면 대상이 아닙니다(<span class=\"cn\">2003두674<\/span>)."],
 ["인허가를 취소하는 처분을 할 때에는 당사자의 신청이 없더라도 청문을 한다.",["O","X"],
 0,"행정절차법 제22조 제1항 제3호."],
 ["처분기준의 설정·공표 의무는 불이익한 처분에만 적용된다.",["O","X"],
@@ -283,7 +292,7 @@ const S={"s1":[["신청에 대한 거부처분도 권익을 제한하는 처분�
 ["정보공개 청구는 말로도 할 수 있다.",["O","X"],
 0,"제10조 제1항."],
 ["공공기관이 청구인이 신청한 것과 다른 방법으로 공개하기로 한 결정은 항고소송으로 다툴 수 없다.",["O","X"],
-1,"일부 거부처분이므로 다툴 수 있습니다(2016두44674)."],
+1,"일부 거부처분이므로 다툴 수 있습니다(<span class=\"cn\">2016두44674<\/span>)."],
 ["제3자가 비공개를 요청하면 공공기관은 정보를 공개할 수 없다.",["O","X"],
 1,"공개할 수 있습니다. 다만 이유와 공개일을 통지하고 30일 간격을 둡니다."]],
 "s4":[["개인정보 유출로 손해배상을 청구하는 정보주체는 처리자의 고의·과실을 입증해야 한다.",["O","X"],
@@ -295,7 +304,7 @@ const S={"s1":[["신청에 대한 거부처분도 권익을 제한하는 처분�
 "s5":[["자발적 협조를 얻어 하는 행정조사에서 조사대상자가 응답하지 않으면 동의한 것으로 본다.",["O","X"],
 1,"거부한 것으로 봅니다(제20조 제2항)."],
 ["운전자의 동의 없이 영장도 없이 한 채혈 결과를 근거로 한 운전면허 취소처분은 원칙적으로 위법하다.",["O","X"],
-0,"2014두46850."],
+0,"<span class=\"cn\">2014두46850<\/span>."],
 ["행정조사는 조사대상자가 동의하더라도 법령의 근거가 없으면 할 수 없다.",["O","X"],
 1,"자발적 협조를 얻으면 가능합니다(제5조 단서)."]],
 "s6":[["기간의 연결이 틀린 것은?",["정보공개 여부 결정 – 10일","입법예고 – 20일 이상","공청회 통지 – 14일 전","행정조사 사전통지 – 7일 전"],
@@ -303,29 +312,29 @@ const S={"s1":[["신청에 대한 거부처분도 권익을 제한하는 처분�
 ["행정절차법상 이유제시를 생략할 수 있는 경우가 아닌 것은?",["신청 내용을 모두 그대로 인정하는 처분","긴급히 처분할 필요가 있는 경우","처분의 영향이 광범위한 경우","단순·반복적이어서 이유를 명백히 알 수 있는 경우"],
 2,"그것은 공청회 사유입니다."],
 ["정보공개에 대한 판례로 옳은 것은?",["권리능력 없는 사단은 청구할 수 없다","청구가 거부되어도 별도의 이익이 없으면 소송할 수 없다","사립대학교는 공공기관에 해당한다","공공기관은 공개방법을 자유롭게 바꿀 수 있다"],
-2,"2004두2783."],
+2,"<span class=\"cn\">2004두2783<\/span>."],
 ["행정절차법에 대한 설명으로 옳은 것은?",["청문은 언제나 당사자가 신청해야 한다","처분은 원칙적으로 문서로 한다","사전통지는 수익적 처분에도 필요하다","확약은 말로 할 수 있다"],
 1,"제24조 제1항."]],
 "s7":[["<span class=\"tg\">2024 소방 1번 주제<\/span><br>행정절차법상 처분의 신청과 처리에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["처리기간을 연장할 때에는 연장 사유와 처리 예정 기한을 지체 없이 신청인에게 알려야 한다","신청인은 신청서를 낸 뒤에는 그 내용을 바꾸거나 취하할 수 없다","처리기간은 필요하면 횟수에 제한 없이 연장할 수 있다","미리 공표하지 않은 처분기준을 적용했다면 그 사정만으로 처분이 취소된다"],
-0,"<span class=\"el ok\"><b>①<\/b> ○ 제19조 제3항.<\/span><span class=\"el\"><b>②<\/b> ✕ 처분이 있기 전에는 원칙적으로 할 수 있습니다(제17조 제8항).<\/span><span class=\"el\"><b>③<\/b> ✕ 한 번만 연장할 수 있습니다(제19조 제2항).<\/span><span class=\"el\"><b>④<\/b> ✕ 그 사정만으로 취소사유가 되지는 않습니다(2018두45633).<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 제19조 제3항.<\/span><span class=\"el\"><b>②<\/b> ✕ 처분이 있기 전에는 원칙적으로 할 수 있습니다(제17조 제8항).<\/span><span class=\"el\"><b>③<\/b> ✕ 한 번만 연장할 수 있습니다(제19조 제2항).<\/span><span class=\"el\"><b>④<\/b> ✕ 그 사정만으로 취소사유가 되지는 않습니다(<span class=\"cn\">2018두45633<\/span>).<\/span>"],
 ["<span class=\"tg\">2026 소방 11번 주제<\/span><br>행정절차법상 당사자등과 대리인에 대한 설명으로 옳지 않은 것은?",["당사자등은 형제자매를 대리인으로 선임할 수 있다","대표자가 행정절차를 끝맺는 행위를 하려면 당사자등의 동의를 받아야 한다","법인이 아닌 사단이나 재단도 당사자등이 될 수 있다","대표자가 여러 명이면 행정청의 통지는 그중 한 명에게만 해도 효력이 있다"],
 3,"<span class=\"el\"><b>①<\/b> ○ 제12조 제1항 제1호.<\/span><span class=\"el\"><b>②<\/b> ○ 제11조 제4항 단서.<\/span><span class=\"el\"><b>③<\/b> ○ 제9조 제2호.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 통지는 대표자 모두에게 해야 합니다(제11조 제6항 단서).<\/span>"],
 ["<span class=\"tg\">2025 소방 15번 주제<\/span><br>처분의 사전통지와 의견청취에 대한 설명으로 옳은 것은? (판례에 의함)",["직위해제처분을 할 때에도 행정절차법의 사전통지 규정이 적용된다","신청을 거부하는 처분도 원칙적으로 사전통지의 대상이다","고시로 불특정 다수의 권익을 제한할 때에도 상대방마다 의견제출 기회를 주어야 한다","별정직 공무원을 직권면직할 때에도 사전통지와 의견제출 기회를 주어야 한다"],
-3,"<span class=\"el\"><b>①<\/b> ✕ 적용되지 않습니다(2012두26180).<\/span><span class=\"el\"><b>②<\/b> ✕ 아직 권익이 주어지지 않아 대상이 아닙니다(2003두674).<\/span><span class=\"el\"><b>③<\/b> ✕ 성질상 줄 수 없는 경우입니다(2012두7745).<\/span><span class=\"el ok\"><b>④<\/b> ○ 성질상 절차를 거치기 곤란하거나 불필요한 경우가 아닙니다(2011두30687).<\/span>"],
+3,"<span class=\"el\"><b>①<\/b> ✕ 적용되지 않습니다(<span class=\"cn\">2012두26180<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 아직 권익이 주어지지 않아 대상이 아닙니다(<span class=\"cn\">2003두674<\/span>).<\/span><span class=\"el\"><b>③<\/b> ✕ 성질상 줄 수 없는 경우입니다(<span class=\"cn\">2012두7745<\/span>).<\/span><span class=\"el ok\"><b>④<\/b> ○ 성질상 절차를 거치기 곤란하거나 불필요한 경우가 아닙니다(<span class=\"cn\">2011두30687<\/span>).<\/span>"],
 ["청문과 이유제시에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["청문통지서가 반송되었다는 사정만으로 청문을 생략할 수는 없다","행정청이 상대방과 협약으로 청문을 하지 않기로 했다면 청문 없이 처분해도 된다","처분 과정을 종합해 상대방이 처분의 근거와 이유를 충분히 알 수 있었다면 처분서에 자세히 적지 않았어도 위법하지 않다","법령상 확정된 의무에 따라 퇴직연금을 환수할 때에는 의견제출 기회를 주지 않아도 된다"],
-1,"<span class=\"el\"><b>①<\/b> ○ 2000두3337.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 협약으로 법령상 청문을 배제할 수 없습니다(2002두8350).<\/span><span class=\"el\"><b>③<\/b> ○ 2011두18571.<\/span><span class=\"el\"><b>④<\/b> ○ 99두5443.<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2000두3337<\/span>.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 협약으로 법령상 청문을 배제할 수 없습니다(<span class=\"cn\">2002두8350<\/span>).<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">2011두18571<\/span>.<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">99두5443<\/span>.<\/span>"],
 ["<span class=\"tg\">2025 소방 10번 주제<\/span><br>처분의 송달과 효력 발생에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["공고에 의한 송달은 공고한 날 효력이 생긴다","상대방이 다른 경로로 내용을 알게 되었더라도 고지되지 않은 처분은 효력이 생기지 않는다","보통우편으로 보냈다는 사실이 증명되면 도달한 것으로 추정된다","행정청은 상대방의 동의가 없어도 전자문서로 송달할 수 있다"],
-1,"<span class=\"el\"><b>①<\/b> ✕ 원칙적으로 공고일부터 14일이 지난 때입니다(제15조 제3항).<\/span><span class=\"el ok\"><b>②<\/b> ○ 2019두38656.<\/span><span class=\"el\"><b>③<\/b> ✕ 추정되지 않습니다(2000다25002).<\/span><span class=\"el\"><b>④<\/b> ✕ 송달받을 사람이 동의해야 합니다(행정절차법 제14조 제3항).<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 원칙적으로 공고일부터 14일이 지난 때입니다(제15조 제3항).<\/span><span class=\"el ok\"><b>②<\/b> ○ <span class=\"cn\">2019두38656<\/span>.<\/span><span class=\"el\"><b>③<\/b> ✕ 추정되지 않습니다(<span class=\"cn\">2000다25002<\/span>).<\/span><span class=\"el\"><b>④<\/b> ✕ 송달받을 사람이 동의해야 합니다(행정절차법 제14조 제3항).<\/span>"],
 ["<span class=\"tg\">2025 소방 14번 주제<\/span><br>정보공개에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["공공기관이 정보를 더 이상 가지고 있지 않다는 점은 공공기관이 증명해야 한다","공개 대상인 문서가 반드시 원본일 필요는 없다","공공기관이 청구인이 지정한 방법과 다른 방법으로 공개하기로 했다면 청구인은 이를 다툴 수 없다","사립대학교도 정보공개 의무가 있는 공공기관이다"],
-2,"<span class=\"el\"><b>①<\/b> ○ 2003두12707.<\/span><span class=\"el\"><b>②<\/b> ○ 2006두3049.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 공개방법에 관한 일부 거부처분이므로 항고소송을 할 수 있습니다(2016두44674).<\/span><span class=\"el\"><b>④<\/b> ○ 국비 지원을 받는 범위로 한정되지 않습니다(2004두2783).<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2003두12707<\/span>.<\/span><span class=\"el\"><b>②<\/b> ○ <span class=\"cn\">2006두3049<\/span>.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 공개방법에 관한 일부 거부처분이므로 항고소송을 할 수 있습니다(<span class=\"cn\">2016두44674<\/span>).<\/span><span class=\"el\"><b>④<\/b> ○ 국비 지원을 받는 범위로 한정되지 않습니다(<span class=\"cn\">2004두2783<\/span>).<\/span>"],
 ["<span class=\"tg\">2024 소방 21번 주제<\/span><br>정보공개 청구권에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["공공기관은 비공개 사유를 개괄적으로만 밝히면 된다","비공개 결정에 행정소송을 하려면 먼저 이의신청을 거쳐야 한다","국내에 일정한 주소를 두고 거주하는 외국인은 정보공개를 청구할 수 있다","오로지 담당공무원을 괴롭힐 목적임이 명백해도 청구는 받아들여야 한다"],
-2,"<span class=\"el\"><b>①<\/b> ✕ 몇 호의 사유인지 구체적으로 주장·증명해야 합니다(2001두8827).<\/span><span class=\"el\"><b>②<\/b> ✕ 거치지 않아도 됩니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ 정보공개법 시행령 제3조.<\/span><span class=\"el\"><b>④<\/b> ✕ 권리남용이어서 허용되지 않습니다(2014두9349).<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ✕ 몇 호의 사유인지 구체적으로 주장·증명해야 합니다(<span class=\"cn\">2001두8827<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 거치지 않아도 됩니다.<\/span><span class=\"el ok\"><b>③<\/b> ○ 정보공개법 시행령 제3조.<\/span><span class=\"el\"><b>④<\/b> ✕ 권리남용이어서 허용되지 않습니다(<span class=\"cn\">2014두9349<\/span>).<\/span>"],
 ["<span class=\"tg\">2026 소방 13번 주제<\/span><br>개인정보 보호법에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["정보주체는 통계작성을 위해 처리된 자신의 가명정보에 대해서도 열람을 요구할 수 있다","개인정보 단체소송을 하려면 법원의 허가를 받아야 한다","법을 위반해 손해를 입힌 개인정보처리자는 고의·과실이 없음을 입증해야 책임을 면한다","이미 공개된 개인정보도 개인정보자기결정권의 보호대상이다"],
-0,"<span class=\"el ok\"><b>①<\/b> ✕ 가명정보에는 열람 요구 규정이 적용되지 않습니다(제28조의7).<\/span><span class=\"el\"><b>②<\/b> ○ 제54조, 제55조.<\/span><span class=\"el\"><b>③<\/b> ○ 제39조 제1항.<\/span><span class=\"el\"><b>④<\/b> ○ 2014다235080.<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ✕ 가명정보에는 열람 요구 규정이 적용되지 않습니다(제28조의7).<\/span><span class=\"el\"><b>②<\/b> ○ 제54조, 제55조.<\/span><span class=\"el\"><b>③<\/b> ○ 제39조 제1항.<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">2014다235080<\/span>.<\/span>"],
 ["<span class=\"tg\">2026 소방 14번 주제<\/span><br>행정조사에 대한 설명으로 옳은 것은? (다툼이 있으면 판례에 의함)",["법령 위반에 관한 민원이 접수되면 수시조사를 할 수 있다","시료채취로 손실을 입은 사람에 대한 보상 규정은 없다","운전자의 동의도 영장도 없이 채혈한 결과로 운전면허를 취소해도 적법하다","세관이 우편물 통관검사로 성분을 분석하려면 압수·수색영장이 있어야 한다"],
-0,"<span class=\"el ok\"><b>①<\/b> ○ 행정조사기본법 제7조 제4호.<\/span><span class=\"el\"><b>②<\/b> ✕ 행정기관의 장이 보상해야 합니다(제12조 제2항).<\/span><span class=\"el\"><b>③<\/b> ✕ 원칙적으로 위법합니다(2014두46850).<\/span><span class=\"el\"><b>④<\/b> ✕ 행정조사여서 원칙적으로 필요 없습니다(2013도7718).<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 행정조사기본법 제7조 제4호.<\/span><span class=\"el\"><b>②<\/b> ✕ 행정기관의 장이 보상해야 합니다(제12조 제2항).<\/span><span class=\"el\"><b>③<\/b> ✕ 원칙적으로 위법합니다(<span class=\"cn\">2014두46850<\/span>).<\/span><span class=\"el\"><b>④<\/b> ✕ 행정조사여서 원칙적으로 필요 없습니다(<span class=\"cn\">2013도7718<\/span>).<\/span>"],
 ["<span class=\"tg\">2025 소방 19번 주제<\/span><br>행정조사와 처분의 관계에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["위법한 중복 세무조사에 기초한 과세처분은 위법하다","세무조사결정은 내부 결정에 불과해 항고소송으로 다툴 수 없다","이미 조사한 사안도 새로운 증거를 확보하면 다시 조사할 수 있다","조사대상자의 자발적 협조를 얻으면 법령에 근거가 없어도 조사할 수 있다"],
-1,"<span class=\"el\"><b>①<\/b> ○ 2004두12070.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 수인의무를 지우는 처분입니다(2009두23617).<\/span><span class=\"el\"><b>③<\/b> ○ 제15조 제1항 단서.<\/span><span class=\"el\"><b>④<\/b> ○ 행정조사기본법 제5조 단서.<\/span>"]]};
+1,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2004두12070<\/span>.<\/span><span class=\"el ok\"><b>②<\/b> ✕ 수인의무를 지우는 처분입니다(<span class=\"cn\">2009두23617<\/span>).<\/span><span class=\"el\"><b>③<\/b> ○ 제15조 제1항 단서.<\/span><span class=\"el\"><b>④<\/b> ○ 행정조사기본법 제5조 단서.<\/span>"]]};
 const KEY='adm_basic5';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}

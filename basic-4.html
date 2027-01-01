@@ -180,6 +180,15 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -206,7 +215,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s1 -->
 <section id="s1" data-nav="①행정계획">
 <h2><span class="n">1</span>미래를 그리는 행정</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정절차법 제40조의4, 대법원 1996.11.29. 96누8567</div><ul><li>행정주체는 계획을 세울 때 넓은 재량, 즉 <b class="k"><span class="gt" role="button" tabindex="0" data-t="계획재량">계획재량</span></b>(형성의 자유)을 가집니다.</li><li>그래도 관련 이익을 <b>정당하게 비교·교량</b>해야 합니다. 이를 어기면 <b><span class="gt" role="button" tabindex="0" data-t="형량">형량</span>의 <span class="gt" role="button" tabindex="0" data-t="하자">하자</span></b>로 위법합니다.</li></ul><div class="tw"><table><tr><th>형량의 하자</th><th>뜻</th></tr><tr><td>형량의 해태</td><td>이익형량을 <b>전혀 안 함</b></td></tr><tr><td>형량의 흠결</td><td>마땅히 넣을 사항을 <b>빠뜨림</b></td></tr><tr><td>오형량</td><td>했지만 정당성·객관성이 <b>없음</b></td></tr></table></div><h3>처분인가</h3><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td><b>도시계획결정</b>(80누105)</td><td>내부 지침·<span class="gt" role="button" tabindex="0" data-t="구상">구상</span> 수준의 계획</td></tr><tr><td>관리처분계획</td><td>대학입시 기본계획 안의 내신성적 산정지침(94두33)</td></tr></table></div><h3>계획을 바꿔 달라는 신청을 거부하면</h3><ul><li>원칙: 계획변경을 신청할 권리 <b>없음</b> → 거부해도 처분 ✕</li><li>예외 ○: <b>도시계획구역 안 토지 소유자</b>의 입안 신청(2003두1806)</li><li>예외 ○: 계획변경 거부가 실질적으로 <b>처분을 거부하는 결과</b>가 될 때(2001두10936, 폐기물처리업 적정통보를 받은 사람)</li></ul><div class="mn"><div class="t">"안 함·빠뜨림·엉터리"</div><div class="s">형량의 해태, 흠결, 오형량을 순서대로</div></div><div class="trap">비구속적 계획은 처분이 아니지만, 기본권에 직접 영향을 주고 그대로 시행될 것이 틀림없으면 <b>헌법소원</b> 대상이 될 수 있습니다(서울대 94학년도 입시요강).</div>
+<div class="law">행정절차법 제40조의4, 대법원 1996.11.29. <span class="cn">96누8567</span></div><ul><li>행정주체는 계획을 세울 때 넓은 재량, 즉 <b class="k"><span class="gt" role="button" tabindex="0" data-t="계획재량">계획재량</span></b>(형성의 자유)을 가집니다.</li><li>그래도 관련 이익을 <b>정당하게 비교·교량</b>해야 합니다. 이를 어기면 <b><span class="gt" role="button" tabindex="0" data-t="형량">형량</span>의 <span class="gt" role="button" tabindex="0" data-t="하자">하자</span></b>로 위법합니다.</li></ul><div class="tw"><table><tr><th>형량의 하자</th><th>뜻</th></tr><tr><td>형량의 해태</td><td>이익형량을 <b>전혀 안 함</b></td></tr><tr><td>형량의 흠결</td><td>마땅히 넣을 사항을 <b>빠뜨림</b></td></tr><tr><td>오형량</td><td>했지만 정당성·객관성이 <b>없음</b></td></tr></table></div><h3>처분인가</h3><div class="tw"><table><tr><th>처분 ○</th><th>처분 ✕</th></tr><tr><td><b>도시계획결정</b>(<span class="cn">80누105</span>)</td><td>내부 지침·<span class="gt" role="button" tabindex="0" data-t="구상">구상</span> 수준의 계획</td></tr><tr><td>관리처분계획</td><td>대학입시 기본계획 안의 내신성적 산정지침(<span class="cn">94두33</span>)</td></tr></table></div><h3>계획을 바꿔 달라는 신청을 거부하면</h3><ul><li>원칙: 계획변경을 신청할 권리 <b>없음</b> → 거부해도 처분 ✕</li><li>예외 ○: <b>도시계획구역 안 토지 소유자</b>의 입안 신청(<span class="cn">2003두1806</span>)</li><li>예외 ○: 계획변경 거부가 실질적으로 <b>처분을 거부하는 결과</b>가 될 때(<span class="cn">2001두10936</span>, 폐기물처리업 적정통보를 받은 사람)</li></ul><div class="mn"><div class="t">"안 함·빠뜨림·엉터리"</div><div class="s">형량의 해태, 흠결, 오형량을 순서대로</div></div><div class="trap">비구속적 계획은 처분이 아니지만, 기본권에 직접 영향을 주고 그대로 시행될 것이 틀림없으면 <b>헌법소원</b> 대상이 될 수 있습니다(서울대 94학년도 입시요강).</div>
 <div class="sum">계획재량은 넓지만 형량은 정당하게! 도시계획결정은 처분!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
@@ -214,7 +223,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <!-- s2 -->
 <section id="s2" data-nav="②공법상 계약">
 <h2><span class="n">2</span>대등하게 맺는 약속</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제27조</div><ul><li>법령을 위반하지 않는 범위에서 행정목적을 위해 맺을 수 있습니다. <b>개별 법률의 근거는 필요 없습니다</b>.</li><li>목적과 내용을 분명히 적은 <b class="k">계약서</b>를 작성해야 합니다.</li><li>공공성과 <b>제3자의 이해관계</b>를 고려해야 합니다.</li></ul><div class="tw"><table><tr><th>사례</th><th>성질</th><th>다투는 방법</th></tr><tr><td>지방전문직공무원 채용계약 해지(92누4611)</td><td><span class="gt" role="button" tabindex="0" data-t="공법상 계약">공법상 계약</span></td><td><span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></td></tr><tr><td>공중보건의사 채용계약 해지(95누10617)</td><td>공법상 계약</td><td>당사자소송</td></tr><tr><td>물품 구매, 일반재산 매각·대부</td><td><b>사법상</b> 계약</td><td>민사소송</td></tr><tr><td>행정재산 사용·수익 <b>허가</b>(99두509)</td><td><b>처분</b></td><td>항고소송</td></tr></table></div><ul><li>채용계약 해지 의사표시에는 행정절차법의 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>·이유제시가 적용되지 않습니다.</li><li>계약 기간이 이미 끝났다면 해지 무효확인의 이익이 문제되고, 밀린 보수는 직접 이행청구를 합니다.</li></ul><div class="mn"><div class="t">"일반재산은 민사, 행정재산은 허가"</div><div class="s">안 쓰는 땅을 빌려주면 계약, 청사 매점 사용은 허가</div></div><div class="trap"><span class="gt" role="button" tabindex="0" data-t="법률우위">법률우위</span>는 공법상 계약에도 적용됩니다. 유보만 적용되지 않습니다.</div>
+<div class="law">행정기본법 제27조</div><ul><li>법령을 위반하지 않는 범위에서 행정목적을 위해 맺을 수 있습니다. <b>개별 법률의 근거는 필요 없습니다</b>.</li><li>목적과 내용을 분명히 적은 <b class="k">계약서</b>를 작성해야 합니다.</li><li>공공성과 <b>제3자의 이해관계</b>를 고려해야 합니다.</li></ul><div class="tw"><table><tr><th>사례</th><th>성질</th><th>다투는 방법</th></tr><tr><td>지방전문직공무원 채용계약 해지(<span class="cn">92누4611</span>)</td><td><span class="gt" role="button" tabindex="0" data-t="공법상 계약">공법상 계약</span></td><td><span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></td></tr><tr><td>공중보건의사 채용계약 해지(<span class="cn">95누10617</span>)</td><td>공법상 계약</td><td>당사자소송</td></tr><tr><td>물품 구매, 일반재산 매각·대부</td><td><b>사법상</b> 계약</td><td>민사소송</td></tr><tr><td>행정재산 사용·수익 <b>허가</b>(<span class="cn">99두509</span>)</td><td><b>처분</b></td><td>항고소송</td></tr></table></div><ul><li>채용계약 해지 의사표시에는 행정절차법의 <span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>·이유제시가 적용되지 않습니다.</li><li>계약 기간이 이미 끝났다면 해지 무효확인의 이익이 문제되고, 밀린 보수는 직접 이행청구를 합니다.</li></ul><div class="mn"><div class="t">"일반재산은 민사, 행정재산은 허가"</div><div class="s">안 쓰는 땅을 빌려주면 계약, 청사 매점 사용은 허가</div></div><div class="trap"><span class="gt" role="button" tabindex="0" data-t="법률우위">법률우위</span>는 공법상 계약에도 적용됩니다. 유보만 적용되지 않습니다.</div>
 <div class="sum">계약서 필수, 법률 근거 불필요, 다툼은 당사자소송!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
@@ -249,15 +258,15 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
 const S={"s1":[["행정주체가 계획을 세우면서 이익형량을 전혀 하지 않았다면 그 계획결정은 위법하다.",["O","X"],
-0,"형량의 하자입니다(96누8567)."],
+0,"형량의 하자입니다(<span class=\"cn\">96누8567<\/span>)."],
 ["도시계획구역 안 토지 소유자의 도시계획 입안 신청을 거부한 행위는 처분이 아니다.",["O","X"],
-1,"법규상·조리상 신청권이 있어 처분입니다(2003두1806)."],
+1,"법규상·조리상 신청권이 있어 처분입니다(<span class=\"cn\">2003두1806<\/span>)."],
 ["고시된 도시계획결정은 일반적·추상적이므로 항고소송의 대상이 아니다.",["O","X"],
-1,"토지 소유자의 권리행사가 제한되므로 처분입니다(80누105)."]],
+1,"토지 소유자의 권리행사가 제한되므로 처분입니다(<span class=\"cn\">80누105<\/span>)."]],
 "s2":[["공법상 계약을 체결하려면 개별 법률에 반드시 근거가 있어야 한다.",["O","X"],
 1,"행정기본법 제27조에 따라 법령을 위반하지 않는 범위에서 가능합니다."],
 ["공중보건의사 채용계약 해지의 의사표시는 처분이므로 항고소송으로 다툰다.",["O","X"],
-1,"당사자소송으로 무효확인을 청구합니다(95누10617)."],
+1,"당사자소송으로 무효확인을 청구합니다(<span class=\"cn\">95누10617<\/span>)."],
 ["행정청이 공법상 계약을 맺을 때에는 계약서를 작성해야 한다.",["O","X"],
 0,"행정기본법 제27조 제1항."]],
 "s3":[["확약은 말로도 할 수 있다.",["O","X"],
@@ -267,27 +276,27 @@ const S={"s1":[["행정주체가 계획을 세우면서 이익형량을 전혀 �
 ["확약을 한 뒤에는 사정이 아무리 바뀌어도 행정청은 확약을 이행해야 한다.",["O","X"],
 1,"이행할 수 없을 정도로 바뀌면 기속되지 않습니다."]],
 "s4":[["처분에 해당하는 것은?",["행정지도","공법상 계약의 해지 의사표시","고시된 도시계획결정","내신성적 산정지침"],
-2,"80누105."],
+2,"<span class=\"cn\">80누105<\/span>."],
 ["공법상 계약에 대한 설명으로 틀린 것은?",["계약서를 작성해야 한다","제3자의 이해관계를 고려해야 한다","분쟁은 원칙적으로 당사자소송으로 다툰다","법률우위의 원칙이 적용되지 않는다"],
 3,"법률우위는 모든 행정작용에 적용됩니다."],
 ["행정계획에 대한 설명으로 옳은 것은?",["형량에 포함할 사항을 빠뜨리면 위법할 수 있다","계획재량에는 아무런 한계가 없다","계획변경 신청권은 언제나 인정된다","모든 행정계획은 처분이다"],
 0,"형량의 흠결입니다."]],
 "s5":[["<span class=\"tg\">2026 소방 9번 주제<\/span><br>행정계획에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["도시계획구역 안의 토지 소유자에게는 도시계획 입안을 요구할 신청권이 있다","계획 입안 거부를 취소하는 판결이 확정되어도 행정청은 다시 이익형량을 해 다른 내용의 계획을 세울 수 있다","선행 도시계획을 변경할 권한이 없는 기관이 그와 양립할 수 없는 후행 계획을 정하면 그 계획은 무효이다","행정주체에게는 계획재량이 있으므로 형량에서 마땅히 고려할 사항을 빠뜨려도 위법하지 않다"],
-3,"<span class=\"el\"><b>①<\/b> ○ 입안 거부는 처분입니다(2003두1806).<\/span><span class=\"el\"><b>②<\/b> ○ 반드시 신청대로 세워야 하는 것은 아닙니다(2019두56135).<\/span><span class=\"el\"><b>③<\/b> ○ 99두11257.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 형량에 하자가 있어 위법합니다(2005두1893).<\/span>"],
+3,"<span class=\"el\"><b>①<\/b> ○ 입안 거부는 처분입니다(<span class=\"cn\">2003두1806<\/span>).<\/span><span class=\"el\"><b>②<\/b> ○ 반드시 신청대로 세워야 하는 것은 아닙니다(<span class=\"cn\">2019두56135<\/span>).<\/span><span class=\"el\"><b>③<\/b> ○ <span class=\"cn\">99두11257<\/span>.<\/span><span class=\"el ok\"><b>④<\/b> ✕ 형량에 하자가 있어 위법합니다(<span class=\"cn\">2005두1893<\/span>).<\/span>"],
 ["<span class=\"tg\">2025 소방 7번 주제<\/span><br>항고소송의 대상이 되는 것은? (판례에 의함)",["도시기본계획","도시계획결정","도지사의 혁신도시 최종입지 선정","4대강 살리기 마스터플랜"],
-1,"<span class=\"el\"><b>①<\/b> 지침에 그치고 직접 구속력이 없습니다(2000두8226).<\/span><span class=\"el ok\"><b>②<\/b> 국민의 권리·의무를 구체적으로 규제합니다(80누105).<\/span><span class=\"el\"><b>③<\/b> 처분이 아니라고 보았습니다(2007두10198).<\/span><span class=\"el\"><b>④<\/b> 사업의 기본방향을 제시하는 계획입니다(2010무111).<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> 지침에 그치고 직접 구속력이 없습니다(<span class=\"cn\">2000두8226<\/span>).<\/span><span class=\"el ok\"><b>②<\/b> 국민의 권리·의무를 구체적으로 규제합니다(<span class=\"cn\">80누105<\/span>).<\/span><span class=\"el\"><b>③<\/b> 처분이 아니라고 보았습니다(<span class=\"cn\">2007두10198<\/span>).<\/span><span class=\"el\"><b>④<\/b> 사업의 기본방향을 제시하는 계획입니다(<span class=\"cn\">2010무111<\/span>).<\/span>"],
 ["계획변경신청권 등에 대한 설명으로 옳은 것은? (판례에 의함)",["모든 주민에게는 도시계획의 변경을 신청할 권리가 있다","계획변경을 거부하는 것이 실질적으로 허가 자체를 거부하는 결과가 되면 예외적으로 변경신청권이 인정된다","비구속적 계획은 그대로 실시될 것이 확실해도 헌법소원의 대상이 될 수 없다","문화재보호구역 안의 토지 소유자가 낸 지정해제 신청을 거부한 것은 처분이 아니다"],
-1,"<span class=\"el\"><b>①<\/b> ✕ 원칙적으로 인정되지 않습니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ 적정통보를 받은 폐기물처리업자 사건입니다(2001두10936).<\/span><span class=\"el\"><b>③<\/b> ✕ 기본권에 직접 영향을 주고 실시가 확실하면 될 수 있습니다(헌재 99헌마538).<\/span><span class=\"el\"><b>④<\/b> ✕ 처분입니다(2003두8821).<\/span>"],
+1,"<span class=\"el\"><b>①<\/b> ✕ 원칙적으로 인정되지 않습니다.<\/span><span class=\"el ok\"><b>②<\/b> ○ 적정통보를 받은 폐기물처리업자 사건입니다(<span class=\"cn\">2001두10936<\/span>).<\/span><span class=\"el\"><b>③<\/b> ✕ 기본권에 직접 영향을 주고 실시가 확실하면 될 수 있습니다(헌재 <span class=\"cn\">99헌마538<\/span>).<\/span><span class=\"el\"><b>④<\/b> ✕ 처분입니다(<span class=\"cn\">2003두8821<\/span>).<\/span>"],
 ["<span class=\"tg\">2026 소방 10번 주제<\/span><br>공법상 계약에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["민간투자사업 실시협약에 따른 재정지원금 청구는 당사자소송으로 한다","계약직공무원 채용계약을 해지할 때에는 행정절차법에 따른 이유제시를 하지 않아도 된다","지방계약직공무원의 근무실적이 나쁘면 특별한 약정이 없어도 징계절차 없이 보수를 깎을 수 있다","시립합창단원 재위촉 거부는 항고소송의 대상인 처분이 아니다"],
-2,"<span class=\"el\"><b>①<\/b> ○ 2017두46455.<\/span><span class=\"el\"><b>②<\/b> ○ 처분이 아니라 대등한 지위의 의사표시입니다(2002두5948).<\/span><span class=\"el ok\"><b>③<\/b> ✕ 보수 삭감은 감봉과 다름없어 징계절차가 필요합니다(2006두16328).<\/span><span class=\"el\"><b>④<\/b> ○ 2001두7794.<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">2017두46455<\/span>.<\/span><span class=\"el\"><b>②<\/b> ○ 처분이 아니라 대등한 지위의 의사표시입니다(<span class=\"cn\">2002두5948<\/span>).<\/span><span class=\"el ok\"><b>③<\/b> ✕ 보수 삭감은 감봉과 다름없어 징계절차가 필요합니다(<span class=\"cn\">2006두16328<\/span>).<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">2001두7794<\/span>.<\/span>"],
 ["<span class=\"tg\">2025 소방 6번 주제<\/span><br>계약관계에서 나온 행위의 성질로 옳은 것은? (판례에 의함)",["한국연구재단의 두뇌한국(BK)21 사업협약 해지 통보는 처분이다","공익사업을 위한 토지의 협의취득은 공법상 계약이다","중소기업 정보화지원사업 협약의 해지와 지원금 환수통보는 처분이다","나라장터 종합쇼핑몰 거래정지는 사법상 계약에 근거했으므로 처분이 아니다"],
-0,"<span class=\"el ok\"><b>①<\/b> ○ 우월한 지위에서 참여제한 등의 효과를 발생시킵니다(2012두28704).<\/span><span class=\"el\"><b>②<\/b> ✕ 사법상 계약입니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 대등한 당사자의 의사표시입니다(2015두41449).<\/span><span class=\"el\"><b>④<\/b> ✕ 직접 영향을 미치는 처분입니다(2015두52395).<\/span>"],
+0,"<span class=\"el ok\"><b>①<\/b> ○ 우월한 지위에서 참여제한 등의 효과를 발생시킵니다(<span class=\"cn\">2012두28704<\/span>).<\/span><span class=\"el\"><b>②<\/b> ✕ 사법상 계약입니다.<\/span><span class=\"el\"><b>③<\/b> ✕ 대등한 당사자의 의사표시입니다(<span class=\"cn\">2015두41449<\/span>).<\/span><span class=\"el\"><b>④<\/b> ✕ 직접 영향을 미치는 처분입니다(<span class=\"cn\">2015두52395<\/span>).<\/span>"],
 ["<span class=\"tg\">2025 소방 5번 주제<\/span><br>행정지도에 대한 설명으로 옳지 않은 것은? (판례에 의함)",["위법한 행정지도에 따랐다는 사정만으로 허위신고가 정당화되지는 않는다","행정지도에 따르지 않았다는 이유로 불이익한 조치를 해서는 안 된다","한계를 벗어나지 않은 행정지도라도 상대방이 손해를 입었다면 행정기관은 배상책임을 진다","말로 한 행정지도의 상대방이 서면을 요구하면 직무 수행에 특별한 지장이 없는 한 주어야 한다"],
-2,"<span class=\"el\"><b>①<\/b> ○ 93도3247.<\/span><span class=\"el\"><b>②<\/b> ○ 행정절차법 제48조 제2항.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 지지 않습니다(2006다18228).<\/span><span class=\"el\"><b>④<\/b> ○ 제49조 제2항.<\/span>"],
+2,"<span class=\"el\"><b>①<\/b> ○ <span class=\"cn\">93도3247<\/span>.<\/span><span class=\"el\"><b>②<\/b> ○ 행정절차법 제48조 제2항.<\/span><span class=\"el ok\"><b>③<\/b> ✕ 지지 않습니다(<span class=\"cn\">2006다18228<\/span>).<\/span><span class=\"el\"><b>④<\/b> ○ 제49조 제2항.<\/span>"],
 ["<span class=\"tg\">2024 소방 8번 주제<\/span><br>행정절차법상 확약에 대한 설명으로 옳은 것은?",["확약은 말로도 할 수 있다","확약한 뒤 이행할 수 없을 정도로 사정이 바뀌어도 행정청은 확약에 기속된다","확약이 위법하더라도 취소되기 전까지 행정청은 이를 이행해야 한다","다른 행정청과 협의를 거쳐야 하는 처분이라면 확약을 하기 전에 그 절차를 거쳐야 한다"],
 3,"<span class=\"el\"><b>①<\/b> ✕ 문서로 해야 합니다(제2항).<\/span><span class=\"el\"><b>②<\/b> ✕ 기속되지 않습니다(제4항 제1호).<\/span><span class=\"el\"><b>③<\/b> ✕ 위법한 확약에는 기속되지 않습니다(제4항 제2호).<\/span><span class=\"el ok\"><b>④<\/b> ○ 제40조의2 제3항.<\/span>"],
 ["<span class=\"tg\">2024 소방 13번 주제<\/span><br>위반사실 등의 공표에 대한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 의함)",["공표하기 전에 당사자가 의무를 이행했다면 행정청은 공표해서는 안 된다","공표한 내용이 사실과 다르면 정정한 내용을 공표된 기간 이상 공표해야 한다","공표하려면 원칙적으로 미리 당사자에게 알리고 의견제출 기회를 주어야 한다","병무청장의 병역의무 기피자 인적사항 공개결정은 처분이다"],
-0,"<span class=\"el ok\"><b>①<\/b> ✕ '하지 않을 수 있다'는 재량입니다(행정절차법 제40조의3 제7항).<\/span><span class=\"el\"><b>②<\/b> ○ 제8항. 당사자가 원하지 않으면 하지 않을 수 있습니다.<\/span><span class=\"el\"><b>③<\/b> ○ 제3항.<\/span><span class=\"el\"><b>④<\/b> ○ 2018두49130.<\/span>"]]};
+0,"<span class=\"el ok\"><b>①<\/b> ✕ '하지 않을 수 있다'는 재량입니다(행정절차법 제40조의3 제7항).<\/span><span class=\"el\"><b>②<\/b> ○ 제8항. 당사자가 원하지 않으면 하지 않을 수 있습니다.<\/span><span class=\"el\"><b>③<\/b> ○ 제3항.<\/span><span class=\"el\"><b>④<\/b> ○ <span class=\"cn\">2018두49130<\/span>.<\/span>"]]};
 const KEY='adm_basic4';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}

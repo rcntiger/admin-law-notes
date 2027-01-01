@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>처분의 하자: 무효와 취소 · 행정법총론 입문</title>
-<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 처분의 하자: 무효와 취소 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
+<title>잘못된 처분: 무효와 취소 · 행정법총론 입문</title>
+<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 잘못된 처분: 무효와 취소 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 4단계(읽기·문제·빈칸·복습)로 공부한다.">
 <style>
 
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--sub:#5b6475;--line:#e3e6ec;--acc:#2f9e44;--acc2:#1c7ed6;--mn:#fff4e6;--mnb:#ffa94d;--ok:#2f9e44;--trap:#fff5f5;--trapb:#fa5252;--hl:#fff3bf;--dim:#b4bac5}
@@ -180,6 +180,25 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
+
+/* 입문 4단계 */
+.rd{flex-wrap:wrap;gap:6px;overflow:visible;max-width:640px;margin:0 auto}
+.rd button,html[data-m="tab"] .rd button{flex:1;width:auto;height:34px;border-radius:9px;font-size:14px;font-weight:600;white-space:nowrap}
+.rd button i{font-style:normal;font-size:12px;opacity:.75;margin-right:4px}
+.rd .h{flex:1 0 100%;margin:0;font-size:12.5px;text-align:center}
+.chk7 button{width:auto;padding:0 12px;font-size:13.5px}
+section{scroll-margin-top:170px}
+body[data-r="4"] section .trap{display:block!important}
+th,td{word-break:keep-all;overflow-wrap:break-word}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -195,37 +214,45 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </head>
 <body>
 <header>
-  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>5. 처분의 하자: 무효와 취소</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
+  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>5. 잘못된 처분: 무효와 취소</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①무효와 취소</a><a href="#s2">②중대명백설</a><a href="#s3">③비례원칙 맛보기</a><a href="#s4">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①무효와 취소</a><a href="#s2">②무효의 조건</a><a href="#s3">③비례원칙</a><a href="#x1">④처분의 힘</a><a href="#s4">최종점검</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
-<div class="part">잘못된 처분은 처음부터 없는 걸까, 취소해야 없어지는 걸까</div>
+<div class="part">처음부터 없는 걸까, 취소해야 없어지는 걸까</div>
 
 <!-- s1 -->
 <section id="s1" data-nav="①무효와 취소">
-<h2><span class="n">1</span>휴지조각이냐, 살아 있는 처분이냐</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제15조</div><p>위법한 처분을 '<span class="gt" role="button" tabindex="0" data-t="하자">하자</span> 있는 처분'이라고 합니다. 하자는 두 등급입니다.</p><div class="tw"><table><tr><th></th><th>무효</th><th>취소할 수 있음</th></tr><tr><td>효력</td><td><b>처음부터</b> 없음</td><td>취소될 때까지 <b>유효</b></td></tr><tr><td>없애는 방법</td><td>없앨 것이 없음</td><td>행정청이 취소하거나 재결·판결로 취소</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="제소기간">제소기간</span></td><td>무효확인소송은 제한 <b>없음</b></td><td>90일·1년</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="사정판결">사정판결</span></td><td><b>불가</b></td><td>가능</td></tr></table></div><ul><li>취소되면 원칙적으로 처분 당시로 <b><span class="gt" role="button" tabindex="0" data-t="소급">소급</span></b>해 효력을 잃습니다.</li></ul><div class="mn"><div class="t">"무효는 휴지, 취소는 유통기한 전 도장"</div><div class="s">무효는 처음부터 휴지조각, 취소는 누군가 '취소 도장'을 찍어야 비로소 휴지</div></div><div class="trap">위법하면 모두 무효라고 생각하면 틀립니다. 실제로는 대부분 <b>취소사유</b>입니다.</div>
-<div class="sum">무효는 처음부터 없음, 취소는 취소 전까지 유효!</div>
+<h2><span class="n">1</span>휴지조각과 살아 있는 처분</h2>
+<div class="law">행정기본법 제15조</div><div class="st">친구가 장난으로 만든 가짜 만 원은 처음부터 돈이 아닙니다. 하지만 진짜 은행이 실수로 번호를 잘못 찍은 돈은, 은행이 거두어들이기 전까지는 돈으로 쓰입니다. 잘못된 처분도 이렇게 둘로 나뉩니다.</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="하자">하자</span></dt><dd>흠, 잘못. '하자 있는 처분'은 잘못된 처분</dd></div><div><dt>무효</dt><dd>처음부터 아무 효력이 없는 것</dd></div><div><dt>취소할 수 있는 처분</dt><dd>잘못됐지만, 취소되기 전까지는 <b>효력이 있는</b> 처분</dd></div></dl><div class="tw"><table><tr><th></th><th>무효</th><th>취소할 수 있음</th></tr><tr><td>효력</td><td><b>처음부터 없다</b></td><td>취소되기 전까지 <b>있다</b></td></tr><tr><td>비유</td><td>가짜 돈</td><td>잘못 찍힌 진짜 돈</td></tr><tr><td>소송 기간</td><td>제한 <b>없다</b></td><td>90일, 1년</td></tr></table></div><ul><li>취소되면 보통 <b>처분한 날로 거슬러</b> 없던 일이 됩니다.</li></ul><div class="mn"><div class="t">"무효는 휴지, 취소는 도장 찍기 전까지 유효"</div><div class="s">누군가 취소 도장을 찍어야 휴지가 된다</div></div><div class="trap">"위법하면 모두 무효"라고 생각하기 쉽지만 틀립니다. 잘못된 처분은 대부분 <b>취소해야</b> 없어집니다.</div>
+<div class="sum">무효는 처음부터 없음, 취소는 취소 전까지 살아 있음!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
 </section>
 <!-- s2 -->
-<section id="s2" data-nav="②중대명백설">
-<h2><span class="n">2</span>무엇이 무효를 만드나</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원(전합) 1995.7.11. 94누4615</div><p><span class="gt" role="button" tabindex="0" data-t="하자">하자</span>가 <b class="k">중대</b>하고 <b>동시에</b> <b class="k">명백</b>하면 무효, 하나라도 빠지면 취소사유입니다.</p><div class="tw"><table><tr><th>칸</th><th>대표 사례</th><th>결론</th></tr><tr><td>주체</td><td>단속 <b>경찰관 명의</b>의 운전면허 정지처분(97누2313)</td><td>무효</td></tr><tr><td>형식</td><td><b>말로 한 소방 시정보완명령</b>(2011도11109)</td><td>무효</td></tr><tr><td>절차</td><td><span class="gt" role="button" tabindex="0" data-t="사전통지">사전통지</span>·<span class="gt" role="button" tabindex="0" data-t="의견제출">의견제출</span> 기회 누락(99두5870)</td><td>취소사유</td></tr><tr><td>절차</td><td><span class="gt" role="button" tabindex="0" data-t="청문">청문</span> 누락(2005두15700)</td><td>취소사유</td></tr><tr><td>절차(예외)</td><td><b>환경영향평가를 아예 안 함</b>(2005두14363)</td><td>무효</td></tr><tr><td>내용</td><td>비례원칙 위반</td><td>대체로 취소사유</td></tr></table></div><div class="mn"><div class="t">"말로 한 소방명령은 무효"</div><div class="s">소방공무원이 현장에서 말로만 "고치세요" 하고 문서를 안 주면 그 명령은 휴지. 어겨도 처벌 못 한다</div></div><ul><li>소방 사례의 의미: 명령이 무효이면 그 명령을 어겼다는 이유로 <b>행정형벌을 부과할 수 없습니다</b>.</li></ul><div class="upd">2022년 개정으로 긴급하거나 경미한 사안은 말·전화·문자로도 처분할 수 있습니다(행정절차법 제24조 제2항). 당사자가 요청하면 지체 없이 문서를 주어야 합니다.</div><div class="trap">하자가 중대하기만 하거나 명백하기만 하면 무효가 아닙니다. <b>둘 다</b> 필요합니다.</div>
-<div class="sum">중대 + 명백 = 무효! 주체·형식은 무효 쪽, 절차는 취소 쪽!</div>
+<section id="s2" data-nav="②무효의 조건">
+<h2><span class="n">2</span>아주 크고, 누가 봐도 뻔한 잘못</h2>
+<div class="st">학생이 선생님 이름으로 다른 학생에게 "너 퇴학"이라고 적힌 종이를 주었습니다. 잘못이 <b>크고</b>, 누가 봐도 <b>뻔합니다</b>. 이런 종이는 그냥 휴지입니다.</div><dl class="vo"><div><dt>중대하다</dt><dd>중요한 법을 크게 어겼다</dd></div><div><dt>명백하다</dt><dd>보통 사람이 봐도 잘못이 뻔하다</dd></div></dl><ul><li>잘못이 <b class="k">중대</b>하고 <b class="k">명백</b>하면 <b>무효</b>입니다. 둘 중 하나라도 없으면 <b>취소해야</b> 없어집니다.</li></ul><div class="tw"><table><tr><th>잘못</th><th>결론</th></tr><tr><td>권한이 없는 단속 경찰관이 자기 이름으로 면허를 정지했다</td><td><b>무효</b></td></tr><tr><td>소방관이 시설을 고치라는 명령을 <b>말로만</b> 했다</td><td><b>무효</b></td></tr><tr><td>미리 알리지 않고 영업정지를 했다</td><td>취소</td></tr><tr><td>의견을 들어야 하는데 듣지 않았다</td><td>취소</td></tr><tr><td>꼭 해야 하는 환경영향평가(큰 공사가 환경에 줄 영향을 미리 조사하는 것)를 아예 안 했다</td><td><b>무효</b> (절차인데도 예외)</td></tr></table></div><div class="mn"><div class="t">"사람과 형식이 틀리면 무효 쪽, 절차가 틀리면 취소 쪽"</div><div class="s">환경영향평가는 예외로 따로 외우기</div></div><div class="trap">말로만 한 소방 명령은 무효라서, 그 명령을 어겼다고 <b>처벌할 수 없습니다</b>. 다만 아주 급하거나 가벼운 일은 법이 말이나 문자로도 할 수 있게 해 두었습니다.</div>
+<div class="sum">크고(중대) + 뻔하면(명백) 무효!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
 </section>
 <!-- s3 -->
-<section id="s3" data-nav="③비례원칙 맛보기">
-<h2><span class="n">3</span>너무 무거우면 위법하다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제10조</div><p>대리기사가 주차장 입구를 막은 채 차를 두고 가 버려 몇 미터 운전해 옮겼다면, 면허정지가 적정할까요? 이럴 때 쓰는 잣대가 <b class="k"><span class="gt" role="button" tabindex="0" data-t="비례의 원칙">비례의 원칙</span></b>입니다.</p><div class="tw"><table><tr><th>단계</th><th>질문</th></tr><tr><td>적합성</td><td>목적 달성에 <b>효과</b>가 있나</td></tr><tr><td>필요성</td><td><b>가장 덜</b> 침해하는 방법인가</td></tr><tr><td>상당성</td><td><b>얻는 공익</b>이 <b>잃는 사익</b>보다 크거나 같은가</td></tr></table></div><div class="mn"><div class="t">"효·덜·저"</div><div class="s">효과 있나, 덜 아픈가, 저울이 맞나</div></div><div class="trap">실제로 이기는지는 음주 수치, 전력 등 사정에 따라 달라집니다. 시험에서는 '비례원칙에 반하면 위법'이라는 구조를 묻습니다.</div>
-<div class="sum">효과, 최소침해, 저울질! 하나라도 어긋나면 위법!</div>
+<section id="s3" data-nav="③비례원칙">
+<h2><span class="n">3</span>파리를 대포로 잡지 마라</h2>
+<div class="law">행정기본법 제10조</div><div class="st">지각 한 번에 퇴학이라면? 지각은 잘못이지만 벌이 너무 무겁습니다. 나라가 주는 벌도 잘못에 어울려야 합니다.</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="비례의 원칙">비례의 원칙</span></dt><dd>목적에 비해 지나친 수단을 쓰면 안 된다는 원칙</dd></div></dl><div class="tw"><table><tr><th>순서</th><th>질문</th></tr><tr><td>① 적합성</td><td>이 방법이 <b>효과</b>가 있나</td></tr><tr><td>② 필요성</td><td><b>덜 아픈</b> 다른 방법은 없나</td></tr><tr><td>③ 상당성</td><td>얻는 것이 잃는 것보다 <b>큰가</b></td></tr></table></div><ul><li>셋 중 하나라도 "아니오"면 지나친 처분이고, <b>위법</b>합니다.</li></ul><div class="mn"><div class="t">"효·덜·저"</div><div class="s">효과 있나, 덜 아픈가, 저울이 맞나</div></div>
+<div class="sum">효과, 최소한, 저울질. 지나치면 위법!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
+</section>
+<!-- x1 -->
+<section id="x1" data-nav="④처분의 힘">
+<h2><span class="n">4</span>일단 유효, 시간이 지나면 굳는다</h2>
+<div class="st">영업정지가 잘못됐다고 생각한 사장님이 그냥 장사를 계속했습니다. 괜찮을까요? 아닙니다. 잘못된 처분이라도 취소되기 전까지는 효력이 있습니다. 다툴 기간마저 지나면 더는 다툴 수도 없습니다.</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="공정력">공정력</span></dt><dd>잘못됐어도 취소되기 전까지 <b>일단 유효</b>한 힘</dd></div><div><dt><span class="gt" role="button" tabindex="0" data-t="불가쟁력">불가쟁력</span></dt><dd>기간이 지나면 국민이 <b>더 다툴 수 없는</b> 힘</dd></div></dl><div class="tw"><table><tr><th>누가</th><th>기간이 지난 뒤 할 수 있는 것</th></tr><tr><td>국민</td><td>취소해 달라고 소송 ✕</td></tr><tr><td>행정청</td><td>잘못을 깨닫고 <b>스스로 취소</b> ○</td></tr></table></div><ul><li>처분은 상대방에게 <b>도착</b>해야 효력이 생깁니다. 주소를 몰라 게시판 등에 알린(<span class="gt" role="button" tabindex="0" data-t="공고">공고</span>한) 때에는 보통 <b>14일</b>이 지나야 효력이 생깁니다.</li></ul><div class="mn"><div class="t">"일단 유효, 늦으면 굳는다"</div><div class="s">시험 점수도 이의신청 기간이 지나면 굳는다. 하지만 선생님이 스스로 고칠 수는 있다</div></div><div class="trap"><b>무효</b>인 처분은 기간이 지나도 굳지 않습니다. 처음부터 없는 것이기 때문입니다.</div>
+<div class="sum">일단 유효(공정력), 늦으면 못 다툼(불가쟁력)!</div>
+<div class="quiz" data-set="x1" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="x1">이 단원 암기 완료</label>
 </section>
 <!-- s4 -->
 <section id="s4" class="fin" data-nav="최종점검">
@@ -237,29 +264,33 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
-<div class="pn"><a href="intro-4.html"><small>← 이전</small>입문 4. 처분의 개념과 종류</a><a class="nx" href="intro-6.html"><small>다음 →</small>입문 6. 판결의 효력</a></div>
+<div class="pn"><a href="intro-4.html"><small>← 이전</small>입문 4. 처분 자세히 보기</a><a class="nx" href="intro-6.html"><small>다음 →</small>입문 6. 판결이 난 뒤</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
-const S={"s1":[["취소사유가 있는 처분은 권한 있는 기관이 취소하기 전까지 유효한 것으로 통용된다.",["O","X"],
-0,"행정기본법 제15조."],
-["무효인 처분도 법원이 무효확인판결을 해야 비로소 효력이 없어진다.",["O","X"],
-1,"처음부터 효력이 없습니다. 판결은 그것을 확인할 뿐입니다."]],
-"s2":[["소방공무원이 소방시설 시정보완명령을 말로만 고지한 경우 그 명령은 원칙적으로 무효이다.",["O","X"],
-0,"2011도11109."],
-["청문을 거쳐야 하는 처분을 하면서 청문을 하지 않았다면 그 처분은 당연무효이다.",["O","X"],
-1,"위법하지만 취소사유입니다."],
-["하자가 중대하기만 하면 명백하지 않아도 무효이다.",["O","X"],
-1,"중대하고도 명백해야 합니다."]],
-"s3":[["처분으로 얻는 공익보다 침해되는 이익이 더 크면 비례의 원칙에 어긋나 위법할 수 있다.",["O","X"],
-0,"상당성(균형성) 문제입니다."],
-["비례의 원칙은 학설일 뿐 행정기본법에 규정이 없다.",["O","X"],
-1,"행정기본법 제10조에 있습니다."]],
-"s4":[["판례가 당연무효로 본 것은?",["청문을 거치지 않은 처분","사전통지를 하지 않은 처분","단속 경찰관 명의로 한 운전면허 정지처분","이유 제시가 부족한 처분"],
-2,"권한 없는 사람이 한 처분입니다(97누2313)."],
-["무효인 처분과 취소할 수 있는 처분에 대한 설명으로 틀린 것은?",["무효확인소송에는 제소기간 제한이 없다","취소할 수 있는 처분은 취소 전까지 유효하다","무효는 하자가 중대하고 명백해야 한다","무효인 처분에도 사정판결을 할 수 있다"],
-3,"무효인 처분에는 사정판결을 할 수 없습니다(95누5509)."],
-["무효인 소방명령을 따르지 않았다고 해서 명령 위반죄로 처벌할 수는 없다.",["O","X"],
-0,"2011도11109."]]};
+const S={"s1":[["잘못된 처분이라도 무효가 아니면, 취소되기 전까지는 효력이 있다.",["O","X"],
+0,"그래서 일단 따라야 합니다."],
+["위법한 처분은 모두 처음부터 효력이 없다.",["O","X"],
+1,"무효인 처분만 처음부터 효력이 없습니다."]],
+"s2":[["소방관이 시설을 고치라는 명령을 말로만 했다면, 그 명령은 원칙적으로 무효이다.",["O","X"],
+0,"문서로 해야 합니다."],
+["미리 알리지 않고 한 영업정지는 처음부터 효력이 없다.",["O","X"],
+1,"절차를 빠뜨린 것은 보통 취소해야 없어집니다."],
+["잘못이 크기만 하면 뻔하지 않아도 무효이다.",["O","X"],
+1,"둘 다 있어야 무효입니다."]],
+"s3":[["잘못에 비해 지나치게 무거운 처분은 위법할 수 있다.",["O","X"],
+0,"비례의 원칙에 어긋납니다."],
+["비례의 원칙은 학자들의 생각일 뿐 법에는 없다.",["O","X"],
+1,"행정기본법 제10조에 있습니다."]],"x1":[["소송 기간이 지난 뒤에도 행정청은 잘못된 처분을 스스로 취소할 수 있다.",["O","X"],
+0,"국민이 다투지 못할 뿐입니다."],
+["잘못된 처분이라고 생각되면 취소되기 전이라도 따르지 않아도 된다.",["O","X"],
+1,"취소되기 전까지는 효력이 있습니다."]],
+"s4":[["처음부터 효력이 없는 것은?",["미리 알리지 않고 한 영업정지","이유를 부족하게 적은 처분","조금 무거운 영업정지","권한이 없는 경찰관이 자기 이름으로 한 면허정지"],
+3,"할 수 없는 사람이 한 처분이라 무효입니다."],
+["무효가 되려면 잘못이 어때야 하나?",["작고 사소해야 한다","크거나 뻔하거나 하나면 된다","크고 뻔해야 한다","법원이 정해야 한다"],
+2,"중대하고 명백해야 합니다."],
+["무효인 처분을 다투는 소송에는 기간 제한이 없다.",["O","X"],
+0,"처음부터 효력이 없기 때문입니다."]]};
+try{const k='adm_intro5';if(!localStorage.getItem(k+'_v2')){localStorage.removeItem(k+'_wrong');localStorage.setItem(k+'_v2','1')}}catch(e){}
 const KEY='adm_intro5';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -286,44 +317,44 @@ function mount(box){
 }
 document.querySelectorAll('.quiz').forEach(mount);
 let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-const links=document.querySelectorAll('#nav a'),RK=KEY+'_round';
-const HINT=['','제목·소제목·요약만 훑기','흐름 읽기 · 굵은 글씨만 진하게','핵심 키워드 잡기','본문 정독 + 연상 암기','함정 확인 + 단원 문제','빈칸 떠올리기 · 탭하면 보임','요약·연상 → 최종 점검 · 틀린 문제'];
-let R=1;try{R=+localStorage.getItem(RK)||+localStorage.getItem('adm_round')||1}catch(e){}
-st._r=st._r||{};
+const links=document.querySelectorAll('#nav a'),RK=KEY+'_step';
+const M=[0,4,5,6,7],NM=['','읽기','문제','빈칸','복습'],HINT=['','본문을 읽습니다. 모르는 말은 점선을 누르세요','읽은 날 바로 풉니다. 틀려도 해설까지 보세요','다음 날, 가린 말을 떠올립니다. 누르면 보입니다','3~4일 뒤, 틀린 문제만 다시 풉니다'];
+let R=1;try{const o=+localStorage.getItem(KEY+'_round')||0;R=+localStorage.getItem(RK)||(o?Math.max(1,o-3):0)||+localStorage.getItem('adm_step')||1;if(!M[R])R=1}catch(e){}
+st._r=st._r||{};st._s=st._s||{};
 const C7=[...document.querySelectorAll('.chk')].map(lb=>{
   const k=lb.querySelector('input').dataset.k;
-  if(!st._r[k])st._r[k]=st[k]===true?'1000000':'0000000';
+  if(!st._s[k])st._s[k]=(st._r[k]||'0000000').slice(3);
   const d=document.createElement('div');d.className='chk chk7';d.dataset.k=k;
-  d.innerHTML='<span>회독 체크</span>'+[1,2,3,4,5,6,7].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');
+  d.innerHTML='<span>마친 단계</span>'+[1,2,3,4].map(n=>'<button type="button" data-n="'+n+'">'+NM[n]+'</button>').join('');
   lb.replaceWith(d);
   d.addEventListener('click',e=>{const n=+e.target.dataset.n;if(!n)return;
-    const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
-    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
+    const a=st._s[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._s[k]=a.join('');st[k]=st._s[k]==='1111';save();paintR();
+    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._s[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.innerHTML='📝 최종 점검 문제는 <b>문제</b>와 <b>복습</b> 단계에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
-function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
+function doneIn(r){return C7.filter(c=>st._s[c.dataset.k][r-1]==='1').length}
 function paintR(){
-  document.body.dataset.r=R;
-  C7.forEach((c,i)=>{const s=st._r[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
+  document.body.dataset.r=M[R];
+  C7.forEach((c,i)=>{const s=st._s[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
     if(links[i])links[i].classList.toggle('done',s[R-1]==='1')});
   const n=doneIn(R);
-  document.getElementById('prog').textContent=R+'회독 '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
-  document.getElementById('rd').innerHTML='<small>회독</small>'+[1,2,3,4,5,6,7].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'">'+r+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
+  document.getElementById('prog').textContent=NM[R]+' '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
+  document.getElementById('rd').innerHTML=[1,2,3,4].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'"><i>'+r+'</i>'+NM[r]+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
 }
-function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_round',r)}catch(e){}
+function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_step',r)}catch(e){}
   document.querySelectorAll('.bl.open').forEach(x=>x.classList.remove('open'));
   document.querySelectorAll('.quiz').forEach(applyWrong);paintR();if(window.repage)window.repage()}
-document.getElementById('rd').addEventListener('click',e=>{const r=+e.target.dataset.r;if(r)setRound(r)});
+document.getElementById('rd').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setRound(+b.dataset.r)});
 function toast(r){const old=document.querySelector('.toast');if(old)old.remove();
   const t=document.createElement('div');t.className='toast';
-  t.innerHTML='<span>✅ '+r+'회독 완료!</span>'+(r<7?'<button type="button">'+(r+1)+'회독 시작</button>':'')+'<button type="button" class="x">✕</button>';
+  t.innerHTML='<span>'+['','읽기 완료! 이어서 바로 문제를 풀어 보세요','문제 완료! 빈칸은 내일 하면 더 오래 남습니다','빈칸 완료! 복습은 3~4일 뒤에 하세요','이 단원은 끝났습니다'][r]+'</span>'+(r<4?'<button type="button">'+NM[r+1]+' 시작</button>':'')+'<button type="button" class="x">✕</button>';
   t.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;if(!e.target.classList.contains('x'))setRound(r+1);t.remove()});
   document.body.appendChild(t);setTimeout(()=>t.remove(),8000)}
 /* 6회독 빈칸: 핵심어·수치·연상 풀이 */
-document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
-document.addEventListener('click',e=>{if(R!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
+document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s,main section .vo dt').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
+document.addEventListener('click',e=>{if(M[R]!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
 save();paintR();
 /* 보기 방식: card(카드 넘기기) / one(한 단원씩) / all(전체) */
 (function(){
@@ -345,10 +376,12 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=M[R]===5||M[R]===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];
+    if(M[R]===5){quiz.els=body.els.filter(x=>x.tagName==='H2').concat(quiz.els);return[quiz]}
+    if(M[R]===7)return[{els:kids,t:'📖 요약 + 📝 틀린 문제',quiz:1}];
     if(!body.els.some(x=>x.tagName!=='H2'&&!x.classList.contains('law'))){quiz.els=body.els.concat(quiz.els);return[quiz]}
     return[body,quiz];
   }
@@ -408,7 +441,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"비례의 원칙":["比例原則","목적에 맞고, 가장 덜 침해하고, 지나치지 않아야 한다는 원칙","적합성, 필요성, 상당성을 차례로 봅니다."],"사전통지":["事前通知","불리한 처분을 하기 전에 내용을 미리 알리는 것","빠뜨리면 원칙적으로 취소사유입니다."],"사정판결":["事情判決","위법하지만 공공복리 때문에 취소하지 않고 기각하는 판결","주문에 위법하다고 밝혀야 합니다."],"소급":["遡及","효력이 과거로 거슬러 올라가는 것","취소의 효과는 원칙적으로 소급하고, 철회는 장래를 향합니다."],"의견제출":["意見提出","당사자가 처분 전에 의견을 내는 간단한 절차","10일 이상의 기간을 주어야 합니다."],"제소기간":["提訴期間","소송을 낼 수 있는 기간","취소소송은 안 날부터 90일, 있은 날부터 1년입니다."],"청문":["聽聞","처분 전에 당사자의 의견을 직접 듣고 증거를 조사하는 절차","인허가 취소 등에서 합니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
+const GL={"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공정력":["公定力","위법해도 취소되기 전까지는 유효하게 통하는 힘","무효인 처분에는 없습니다."],"불가쟁력":["不可爭力","기간이 지나 국민이 더는 다툴 수 없게 되는 힘","행정청이 스스로 취소하는 것은 가능합니다."],"비례의 원칙":["比例原則","목적에 맞고, 가장 덜 침해하고, 지나치지 않아야 한다는 원칙","적합성, 필요성, 상당성을 차례로 봅니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');

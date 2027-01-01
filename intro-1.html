@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>법치행정과 행정입법 · 행정법총론 입문</title>
-<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 법치행정과 행정입법 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
+<title>법치행정: 법대로 하는 행정 · 행정법총론 입문</title>
+<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 법치행정: 법대로 하는 행정 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 4단계(읽기·문제·빈칸·복습)로 공부한다.">
 <style>
 
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--sub:#5b6475;--line:#e3e6ec;--acc:#2f9e44;--acc2:#1c7ed6;--mn:#fff4e6;--mnb:#ffa94d;--ok:#2f9e44;--trap:#fff5f5;--trapb:#fa5252;--hl:#fff3bf;--dim:#b4bac5}
@@ -180,6 +180,25 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
+
+/* 입문 4단계 */
+.rd{flex-wrap:wrap;gap:6px;overflow:visible;max-width:640px;margin:0 auto}
+.rd button,html[data-m="tab"] .rd button{flex:1;width:auto;height:34px;border-radius:9px;font-size:14px;font-weight:600;white-space:nowrap}
+.rd button i{font-style:normal;font-size:12px;opacity:.75;margin-right:4px}
+.rd .h{flex:1 0 100%;margin:0;font-size:12.5px;text-align:center}
+.chk7 button{width:auto;padding:0 12px;font-size:13.5px}
+section{scroll-margin-top:170px}
+body[data-r="4"] section .trap{display:block!important}
+th,td{word-break:keep-all;overflow-wrap:break-word}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -195,37 +214,45 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </head>
 <body>
 <header>
-  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>1. 법치행정과 행정입법</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
+  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>1. 법치행정: 법대로 하는 행정</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①법치행정</a><a href="#s2">②유보의 힘</a><a href="#s3">③행정입법</a><a href="#s4">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①법치행정</a><a href="#s2">②근거가 없으면</a><a href="#s3">③행정입법</a><a href="#x1">④법의 종류</a><a href="#s4">최종점검</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
-<div class="part">행정은 법에 근거해서, 법을 어기지 않게</div>
+<div class="part">공무원은 마음대로 할 수 없다</div>
 
 <!-- s1 -->
 <section id="s1" data-nav="①법치행정">
-<h2><span class="n">1</span>법치행정의 두 기둥: 우위와 유보</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정기본법 제8조</div><p>세금 부과, 영업정지, 집합금지처럼 국민에게 영향을 주는 일은 공무원 마음대로 할 수 없습니다. 국민이 뽑은 국회가 만든 <b>법률</b>에 따라야 합니다. 이것이 <b class="k">법치행정</b>입니다.</p><div class="tw"><table><tr><th>구분</th><th><span class="gt" role="button" tabindex="0" data-t="법률우위">법률우위</span></th><th><span class="gt" role="button" tabindex="0" data-t="법률유보">법률유보</span></th></tr><tr><td>뜻</td><td>법을 <b>어기지 마라</b></td><td>법에 <b>근거가 있어야</b> 한다</td></tr><tr><td>적용 범위</td><td><b>모든</b> 행정작용</td><td>권리 제한·의무 부과 + 국민생활에 <b>중요한</b> 영향</td></tr><tr><td>위반 예</td><td>상한 20만원인데 30만원 부과</td><td>법에 없는 <span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span>를 부과</td></tr></table></div><ul><li>'유보'는 일본식 법률용어로, 여기서는 <b>근거</b>라고 읽으면 됩니다.</li></ul><div class="mn"><div class="t">"우위는 위반 금지, 유보는 근거 필요"</div><div class="s">우위는 법이 행정의 '위'에 있으니 어기면 안 되고, 유보는 법이 '허락'해 줘야 움직인다고 떠올리기</div></div><div class="trap">유보는 모든 행정에 필요하지 않습니다. 부서 점심시간, 당직 순서처럼 국민과 무관한 내부 일에는 법률 근거가 필요 없습니다.</div>
-<div class="sum">우위는 모든 행정, 유보는 기본권과 중요한 것만!</div>
+<h2><span class="n">1</span>두 가지 약속: 어기지 마라, 근거를 대라</h2>
+<div class="law">행정기본법 제8조</div><div class="st">시청 공무원이 편의점 사장님에게 "간판이 마음에 안 드니 벌금 30만 원 내세요"라고 했습니다. 사장님은 물을 수 있습니다. "그거 <b>어느 법에</b> 있나요?" 이 질문이 행정법의 시작입니다.</div><dl class="vo"><div><dt>법치행정</dt><dd>행정은 법에 따라 해야 한다는 원칙</dd></div><div><dt><span class="gt" role="button" tabindex="0" data-t="법률우위">법률우위</span></dt><dd>행정은 법을 <b>어기면 안 된다</b></dd></div><div><dt><span class="gt" role="button" tabindex="0" data-t="법률유보">법률유보</span></dt><dd>국민의 권리를 막거나 의무를 지우려면 법에 <b>근거가 있어야</b> 한다</dd></div></dl><div class="tw"><table><tr><th></th><th>법률우위</th><th>법률유보</th></tr><tr><td>한마디</td><td>법을 <b>어기지 마라</b></td><td>법에 <b>근거를 대라</b></td></tr><tr><td>어디에 적용되나</td><td><b>모든</b> 행정</td><td>권리를 막거나 의무를 지우는 일, 국민 생활에 <b>중요한</b> 일</td></tr><tr><td>어긴 예</td><td>법에는 20만 원까지인데 30만 원을 매김</td><td>법에 없는 돈을 내라고 함</td></tr></table></div><div class="mn"><div class="t">"우위는 어기지 마, 유보는 근거 대"</div><div class="s">유보(留保)라는 말이 어려우면 '근거'로 바꿔 읽기</div></div><div class="trap">모든 일에 근거가 필요한 것은 아닙니다. 소방서가 점심시간 순서를 정하는 것은 국민의 권리와 상관없어서 법률 근거가 없어도 됩니다.</div>
+<div class="sum">어기지 않기는 모든 행정에, 근거 대기는 중요한 일에!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
 </section>
 <!-- s2 -->
-<section id="s2" data-nav="②유보의 힘">
-<h2><span class="n">2</span>근거가 없으면 못 한다: 개인택시 사례</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원 2008.5.15. 2007두26001</div><p>법에는 "운전면허가 <b>취소되면</b> 개인택시면허를 취소할 수 있다"고 되어 있었습니다. 그런데 기사가 음주운전 사고로 사망해 운전면허 취소처분을 <b>아예 할 수 없게</b> 되었습니다.</p><ul><li>쟁점: 운전면허 취소 <b>사유</b>(음주운전)만 있으면 개인택시면허를 취소할 수 있을까?</li><li>결론: <b class="k">없다</b>. 법이 정한 것은 '취소된 경우'이지 '취소 사유가 있는 경우'가 아니기 때문입니다.</li></ul><div class="mn"><div class="t">"사유가 있다 ≠ 처분이 있었다"</div><div class="s">국민에게 불리한 규정은 글자 그대로 좁게 읽는다</div></div><div class="trap">지문에 '<b>명문의 규정이 없더라도</b> 취소할 수 있다'가 나오면 일단 의심하세요. 불리한 처분은 명문 근거가 필요합니다.</div>
-<div class="sum">불리한 처분은 법에 적힌 딱 그 경우에만!</div>
+<section id="s2" data-nav="②근거가 없으면">
+<h2><span class="n">2</span>법에 적힌 딱 그 경우에만</h2>
+<div class="st">법에 "운전면허가 <b>취소되면</b> 개인택시 면허도 취소할 수 있다"고 적혀 있습니다. 그런데 음주운전 사고를 낸 택시 기사가 사망해서, 운전면허를 취소하는 처분은 하지 못했습니다. 시청은 "음주운전을 했으니 취소될 <b>이유</b>는 있었다"며 개인택시 면허를 취소했습니다. 괜찮을까요?</div><ul><li>법원의 답은 <b class="k">안 된다</b>입니다. 법에 적힌 것은 '취소<b>된</b> 경우'입니다. '취소될 <b>이유가 있는</b> 경우'가 아닙니다.</li><li>국민에게 <b>불리한</b> 규정은 글자 그대로 좁게 읽습니다. 나라가 마음대로 넓혀 읽으면 법에 적어 둔 의미가 없기 때문입니다.</li></ul><div class="mn"><div class="t">"이유가 있다 ≠ 처분이 있었다"</div><div class="s">벌점 받을 짓을 한 것과 실제로 벌점을 받은 것은 다르다</div></div><div class="trap">지문에 "<b>법에 적혀 있지 않아도</b> 취소할 수 있다"가 나오면 먼저 의심하세요.</div>
+<div class="sum">불리한 처분은 법에 적힌 그 경우에만!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
 </section>
 <!-- s3 -->
 <section id="s3" data-nav="③행정입법">
-<h2><span class="n">3</span>행정부가 만드는 법: 법규명령과 행정규칙</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>국회가 모든 세부사항을 정할 수는 없습니다. 그래서 법률이 큰 틀(상한 등)을 정하고 나머지를 행정부에 <b>위임</b>합니다. 이렇게 행정부가 만든 규범이 <b class="k">행정입법</b>입니다.</p><ul><li>법의 순서: <b>헌법 → 법률 → 명령 → 조례·규칙</b>. 아래가 위를 어기면 효력이 없습니다.</li><li>행정입법의 성격: <b>일반적</b>(불특정 다수에게) + <b>추상적</b>(앞으로의 모든 사건에)</li></ul><div class="tw"><table><tr><th>구분</th><th>법규명령</th><th>행정규칙</th></tr><tr><td>쉬운 말</td><td>국민도 지키는 법</td><td>기관 내부 사규</td></tr><tr><td>위임</td><td>원칙적으로 <b>필요</b></td><td>필요 없음</td></tr><tr><td><span class="gt" role="button" tabindex="0" data-t="대외적 구속력">대외적 구속력</span></td><td><b>있음</b> → 어긴 처분은 위법</td><td><b>없음</b> → 어겨도 곧바로 위법은 아님</td></tr><tr><td>예</td><td>대통령령(<b>시행령</b>), 총리령·부령(<b>시행규칙</b>)</td><td>훈령·예규·고시·지침, 당직근무 규칙</td></tr></table></div><div class="mn"><div class="t">"령은 밖까지, 규칙(내규)은 안에서만"</div><div class="s">대외적 구속력 = 기관 담장 '밖'의 국민과 법원까지 묶는 힘</div></div><div class="trap">'시행<b>규칙</b>'은 이름에 규칙이 붙어도 <b>법규명령</b>(총리령·부령)입니다. '행정<b>규칙</b>'과 다릅니다.</div><div class="trap">그런데 시행규칙에 들어 있는 <b>제재처분 기준</b>(예: 1차 위반 영업정지 2개월)은 판례가 <b>행정규칙</b>으로 봅니다. 자세한 것은 기본편 1단원에서 봅니다.</div>
-<div class="sum">위임받은 법규명령은 밖까지 묶고, 내부용 행정규칙은 안에서만!</div>
+<h2><span class="n">3</span>행정이 만드는 법과 사내 규칙</h2>
+<div class="st">국회가 "<span class="gt" role="button" tabindex="0" data-t="과태료">과태료</span>(가벼운 잘못에 물리는 돈)는 200만 원까지"라고만 정하고, 어떤 잘못에 얼마인지는 대통령에게 정하라고 맡겼습니다. 국회가 모든 것을 다 정할 수는 없기 때문입니다.</div><dl class="vo"><div><dt>위임</dt><dd>자기가 정할 일을 다른 기관에 맡기는 것</dd></div><div><dt>행정입법</dt><dd>행정부가 만든 규칙. 모든 사람에게 앞으로 계속 적용된다</dd></div></dl><p>행정입법에는 두 가지가 있습니다.</p><div class="tw"><table><tr><th></th><th>법규명령</th><th>행정규칙</th></tr><tr><td>비유</td><td>교칙 (학생 모두가 지킴)</td><td>교무실 업무 지침 (선생님끼리 지킴)</td></tr><tr><td>누구를 묶나</td><td><b>국민과 법원까지</b></td><td><b>기관 안</b>에서만</td></tr><tr><td>위임이 필요한가</td><td>원칙적으로 <b>필요</b></td><td>필요 없음</td></tr><tr><td>어기면</td><td>그 처분은 <b>위법</b></td><td>바로 위법이 되지는 않음</td></tr><tr><td>예</td><td>시행령, 시행규칙</td><td>훈령, 예규, 지침</td></tr></table></div><div class="mn"><div class="t">"교칙은 모두를, 교무실 지침은 선생님만"</div><div class="s">담장 밖 국민까지 묶으면 법규명령</div></div><div class="trap">'시행<b>규칙</b>'과 '행정<b>규칙</b>'은 이름이 비슷하지만 다릅니다. 시행규칙은 장관이 만드는 <b>법규명령</b>입니다.</div>
+<div class="sum">법규명령은 국민까지, 행정규칙은 기관 안에서만!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
+</section>
+<!-- x1 -->
+<section id="x1" data-nav="④법의 종류">
+<h2><span class="n">4</span>적힌 법과 적히지 않은 법</h2>
+<div class="st">"약속은 지켜야 한다"는 말은 어디에도 적혀 있지 않지만 모두가 맞다고 생각합니다. 법에도 글로 적힌 것과 적히지 않은 것이 있습니다.</div><dl class="vo"><div><dt>법원(法源)</dt><dd>재판의 기준이 되는 법. 재판하는 곳인 법원(法院)과 소리만 같은 다른 말</dd></div><div><dt>조약</dt><dd>나라와 나라 사이의 약속</dd></div></dl><div class="tw"><table><tr><th></th><th>무엇이 있나</th></tr><tr><td>글로 적힌 법</td><td>헌법, 법률, <b>조약</b>, 시행령, 시행규칙, 조례</td></tr><tr><td>적히지 않은 법</td><td>오래된 관행이 법이 된 <b><span class="gt" role="button" tabindex="0" data-t="관습법">관습법</span></b>, 누구나 옳다고 여기는 이치인 <b><span class="gt" role="button" tabindex="0" data-t="조리">조리</span></b></td></tr></table></div><ul><li>조약은 헌법에 따라 맺고 널리 알리면(공포) <b>우리나라 법과 같은 효력</b>이 있습니다.</li><li>적힌 법이 먼저입니다. 적힌 법이 없을 때 관습법과 조리로 빈 곳을 채웁니다.</li></ul><div class="mn"><div class="t">"적힌 법이 먼저, 빈 곳은 관습과 이치"</div><div class="s">교칙에 없는 일은 상식으로 푼다</div></div>
+<div class="sum">적힌 법이 먼저, 빈 곳은 관습법과 조리!</div>
+<div class="quiz" data-set="x1" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="x1">이 단원 암기 완료</label>
 </section>
 <!-- s4 -->
 <section id="s4" class="fin" data-nav="최종점검">
@@ -237,33 +264,35 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
-<div class="pn"><a href="intro-0.html"><small>← 이전</small>입문 한눈에 보기</a><a class="nx" href="intro-2.html"><small>다음 →</small>입문 2. 행정쟁송의 종류</a></div>
+<div class="pn"><a href="intro-11.html"><small>← 이전</small>입문 0. 첫걸음: 법과 재판 기초</a><a class="nx" href="intro-2.html"><small>다음 →</small>입문 2. 다투는 방법 고르기</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
-const S={"s1":[["법률우위의 원칙은 모든 행정작용에 적용된다.",["O","X"],
-0,"법을 위반해도 되는 행정은 없습니다."],
-["행정청은 아무리 사소한 내부 업무라도 법률의 근거가 있어야 할 수 있다.",["O","X"],
-1,"유보는 권리 제한, 의무 부과, 국민생활에 중요한 영향을 미치는 경우에 적용됩니다."],
-["법에 과태료 상한이 20만원인데 30만원을 부과했다면 법률유보 위반이 핵심 문제이다.",["O","X"],
-1,"근거는 있는데 그 내용을 어겼으므로 법률우위 위반입니다."]],
-"s2":[["운전면허 취소사유가 있으면 실제 취소처분이 없어도 명문 규정 없이 개인택시면허를 취소할 수 있다.",["O","X"],
-1,"2007두26001. 취소처분이 실제로 있어야 합니다."],
-["국민에게 불리한 행정처분의 근거 규정은 함부로 넓게 해석해서는 안 된다.",["O","X"],
-0,"침익적 규정은 엄격하게 해석합니다."]],
-"s3":[["대통령령을 시행령, 총리령·부령을 시행규칙이라고 부른다.",["O","X"],
-0,"둘 다 법규명령의 형식입니다."],
-["행정규칙을 만들려면 반드시 법률의 위임이 있어야 한다.",["O","X"],
-1,"내부 사무처리 기준이므로 위임이 필요 없습니다."],
-["처분이 행정규칙을 위반했다는 이유만으로 곧바로 위법하게 되는 것은 아니다.",["O","X"],
-0,"대외적 구속력이 없기 때문입니다."]],
-"s4":[["법률유보에서 말하는 법률 근거는 국회가 만든 법률 그 자체여야 하므로 대통령령으로는 기본권을 제한할 수 없다.",["O","X"],
-1,"법률에 근거해 구체적으로 위임받은 대통령령으로도 제한할 수 있습니다."],
-["행정입법은 불특정 다수인에게, 장래의 불특정 사건에 적용된다는 점에서 일반적·추상적 규범이다.",["O","X"],
-0,"처분은 반대로 개별적·구체적입니다."],
-["다음 중 대외적 구속력이 원칙적으로 없는 것은?",["소방시설법 시행령","소방서 내부 당직근무 지침","법률의 위임을 받은 총리령","위임 범위 안에서 만들어진 부령"],
-1,"내부 지침은 행정규칙입니다."],
-["법률우위와 법률유보에 대한 설명으로 옳은 것은?",["둘 다 모든 행정작용에 적용된다","우위는 모든 행정에, 유보는 일정한 범위에 적용된다","유보는 모든 행정에, 우위는 침익적 행정에만 적용된다","둘 다 침익적 행정에만 적용된다"],
-1,"우위는 전부, 유보는 권리 제한·의무 부과와 중요한 사항입니다."]]};
+const S={"s1":[["행정은 어떤 일을 하든 법을 어겨서는 안 된다.",["O","X"],
+0,"법률우위는 모든 행정에 적용됩니다."],
+["소방서가 사무실 자리 배치를 바꾸려면 법률에 근거가 있어야 한다.",["O","X"],
+1,"국민의 권리나 의무와 상관없는 내부 일입니다."],
+["법에 20만 원까지라고 적혀 있는데 30만 원을 내게 했다면, 법에 근거가 아예 없는 것이 문제이다.",["O","X"],
+1,"근거는 있는데 그 한도를 어겼습니다. 법률우위 문제입니다."]],
+"s2":[["국민에게 불리한 처분의 근거 규정은 함부로 넓게 해석하면 안 된다.",["O","X"],
+0,"글자 그대로 엄격하게 읽습니다."],
+["운전면허가 취소될 이유만 있으면, 실제로 취소되지 않았어도 개인택시 면허를 취소할 수 있다.",["O","X"],
+1,"법에는 '취소된 경우'라고 적혀 있습니다."]],
+"s3":[["행정규칙은 기관 안에서 쓰는 기준이라 만들 때 법률의 위임이 필요 없다.",["O","X"],
+0,"교무실 업무 지침과 같습니다."],
+["시행규칙은 이름에 '규칙'이 들어 있으므로 행정규칙이다.",["O","X"],
+1,"시행규칙은 법규명령입니다."],
+["공무원이 내부 지침을 어겼다는 이유만으로 그 처분이 바로 위법이 되지는 않는다.",["O","X"],
+0,"국민과 법원을 묶는 힘이 없기 때문입니다."]],"x1":[["나라 사이의 약속인 조약도 재판의 기준이 될 수 있다.",["O","X"],
+0,"헌법에 따라 체결하고 공포하면 국내법과 같은 효력이 있습니다."],
+["글로 적혀 있지 않은 것은 절대로 법이 될 수 없다.",["O","X"],
+1,"관습법과 조리가 있습니다."]],
+"s4":[["기관 안에서만 통하고 국민을 묶지 않는 것은?",["소방시설법","소방시설법 시행령","소방서 당직 근무 지침","소방시설법 시행규칙"],
+2,"내부 지침은 행정규칙입니다."],
+["법률우위와 법률유보에 대한 설명으로 옳은 것은?",["법률우위는 모든 행정에 적용된다","법률유보는 모든 행정에 적용된다","둘 다 국민에게 불리한 행정에만 적용된다","둘은 같은 말이다"],
+0,"근거(유보)는 권리를 막거나 의무를 지우는 일과 중요한 일에 필요합니다."],
+["법률에 근거를 두고 구체적으로 맡겼더라도 시행령으로는 국민의 권리를 제한할 수 없다.",["O","X"],
+1,"법률이 구체적으로 맡긴 범위에서는 시행령으로도 정할 수 있습니다."]]};
+try{const k='adm_intro1';if(!localStorage.getItem(k+'_v2')){localStorage.removeItem(k+'_wrong');localStorage.setItem(k+'_v2','1')}}catch(e){}
 const KEY='adm_intro1';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -290,44 +319,44 @@ function mount(box){
 }
 document.querySelectorAll('.quiz').forEach(mount);
 let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-const links=document.querySelectorAll('#nav a'),RK=KEY+'_round';
-const HINT=['','제목·소제목·요약만 훑기','흐름 읽기 · 굵은 글씨만 진하게','핵심 키워드 잡기','본문 정독 + 연상 암기','함정 확인 + 단원 문제','빈칸 떠올리기 · 탭하면 보임','요약·연상 → 최종 점검 · 틀린 문제'];
-let R=1;try{R=+localStorage.getItem(RK)||+localStorage.getItem('adm_round')||1}catch(e){}
-st._r=st._r||{};
+const links=document.querySelectorAll('#nav a'),RK=KEY+'_step';
+const M=[0,4,5,6,7],NM=['','읽기','문제','빈칸','복습'],HINT=['','본문을 읽습니다. 모르는 말은 점선을 누르세요','읽은 날 바로 풉니다. 틀려도 해설까지 보세요','다음 날, 가린 말을 떠올립니다. 누르면 보입니다','3~4일 뒤, 틀린 문제만 다시 풉니다'];
+let R=1;try{const o=+localStorage.getItem(KEY+'_round')||0;R=+localStorage.getItem(RK)||(o?Math.max(1,o-3):0)||+localStorage.getItem('adm_step')||1;if(!M[R])R=1}catch(e){}
+st._r=st._r||{};st._s=st._s||{};
 const C7=[...document.querySelectorAll('.chk')].map(lb=>{
   const k=lb.querySelector('input').dataset.k;
-  if(!st._r[k])st._r[k]=st[k]===true?'1000000':'0000000';
+  if(!st._s[k])st._s[k]=(st._r[k]||'0000000').slice(3);
   const d=document.createElement('div');d.className='chk chk7';d.dataset.k=k;
-  d.innerHTML='<span>회독 체크</span>'+[1,2,3,4,5,6,7].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');
+  d.innerHTML='<span>마친 단계</span>'+[1,2,3,4].map(n=>'<button type="button" data-n="'+n+'">'+NM[n]+'</button>').join('');
   lb.replaceWith(d);
   d.addEventListener('click',e=>{const n=+e.target.dataset.n;if(!n)return;
-    const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
-    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
+    const a=st._s[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._s[k]=a.join('');st[k]=st._s[k]==='1111';save();paintR();
+    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._s[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.innerHTML='📝 최종 점검 문제는 <b>문제</b>와 <b>복습</b> 단계에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
-function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
+function doneIn(r){return C7.filter(c=>st._s[c.dataset.k][r-1]==='1').length}
 function paintR(){
-  document.body.dataset.r=R;
-  C7.forEach((c,i)=>{const s=st._r[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
+  document.body.dataset.r=M[R];
+  C7.forEach((c,i)=>{const s=st._s[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
     if(links[i])links[i].classList.toggle('done',s[R-1]==='1')});
   const n=doneIn(R);
-  document.getElementById('prog').textContent=R+'회독 '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
-  document.getElementById('rd').innerHTML='<small>회독</small>'+[1,2,3,4,5,6,7].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'">'+r+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
+  document.getElementById('prog').textContent=NM[R]+' '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
+  document.getElementById('rd').innerHTML=[1,2,3,4].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'"><i>'+r+'</i>'+NM[r]+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
 }
-function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_round',r)}catch(e){}
+function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_step',r)}catch(e){}
   document.querySelectorAll('.bl.open').forEach(x=>x.classList.remove('open'));
   document.querySelectorAll('.quiz').forEach(applyWrong);paintR();if(window.repage)window.repage()}
-document.getElementById('rd').addEventListener('click',e=>{const r=+e.target.dataset.r;if(r)setRound(r)});
+document.getElementById('rd').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setRound(+b.dataset.r)});
 function toast(r){const old=document.querySelector('.toast');if(old)old.remove();
   const t=document.createElement('div');t.className='toast';
-  t.innerHTML='<span>✅ '+r+'회독 완료!</span>'+(r<7?'<button type="button">'+(r+1)+'회독 시작</button>':'')+'<button type="button" class="x">✕</button>';
+  t.innerHTML='<span>'+['','읽기 완료! 이어서 바로 문제를 풀어 보세요','문제 완료! 빈칸은 내일 하면 더 오래 남습니다','빈칸 완료! 복습은 3~4일 뒤에 하세요','이 단원은 끝났습니다'][r]+'</span>'+(r<4?'<button type="button">'+NM[r+1]+' 시작</button>':'')+'<button type="button" class="x">✕</button>';
   t.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;if(!e.target.classList.contains('x'))setRound(r+1);t.remove()});
   document.body.appendChild(t);setTimeout(()=>t.remove(),8000)}
 /* 6회독 빈칸: 핵심어·수치·연상 풀이 */
-document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
-document.addEventListener('click',e=>{if(R!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
+document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s,main section .vo dt').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
+document.addEventListener('click',e=>{if(M[R]!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
 save();paintR();
 /* 보기 방식: card(카드 넘기기) / one(한 단원씩) / all(전체) */
 (function(){
@@ -349,10 +378,12 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=M[R]===5||M[R]===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];
+    if(M[R]===5){quiz.els=body.els.filter(x=>x.tagName==='H2').concat(quiz.els);return[quiz]}
+    if(M[R]===7)return[{els:kids,t:'📖 요약 + 📝 틀린 문제',quiz:1}];
     if(!body.els.some(x=>x.tagName!=='H2'&&!x.classList.contains('law'))){quiz.els=body.els.concat(quiz.els);return[quiz]}
     return[body,quiz];
   }
@@ -412,7 +443,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"대외적 구속력":["對外的 拘束力","기관 밖의 국민과 법원까지 묶는 힘","법규명령에는 있고 행정규칙에는 원칙적으로 없습니다."],"법률우위":["法律優位","모든 행정은 법률을 어길 수 없다는 원칙","상한이 20만 원인데 30만 원을 부과하면 위반입니다."],"법률유보":["法律留保","일정한 행정은 법률에 근거가 있어야 한다는 원칙","'유보'는 여기서 '근거'라고 읽으면 쉽습니다."]};
+const GL={"과태료":["過怠料","가벼운 행정상 의무 위반에 물리는 돈. 형벌이 아님","전과가 남지 않고 취소소송의 대상이 아닙니다."],"관습법":["慣習法","오래 되풀이된 관행을 사람들이 법이라고 믿게 된 것","적힌 법이 없을 때 빈 곳을 채웁니다."],"법률우위":["法律優位","모든 행정은 법률을 어길 수 없다는 원칙","상한이 20만 원인데 30만 원을 부과하면 위반입니다."],"법률유보":["法律留保","일정한 행정은 법률에 근거가 있어야 한다는 원칙","'유보'는 여기서 '근거'라고 읽으면 쉽습니다."],"조리":["條理","누구나 옳다고 여기는 이치","기준이 되는 법률도 관습법도 없을 때 재판의 기준이 됩니다. 음식을 만드는 조리가 아닙니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');

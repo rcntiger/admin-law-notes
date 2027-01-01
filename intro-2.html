@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>행정쟁송의 종류 · 행정법총론 입문</title>
-<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 행정쟁송의 종류 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 7회독 구조로 공부한다.">
+<title>다투는 방법 고르기 · 행정법총론 입문</title>
+<meta name="claude:search" content="소방 공채 행정법총론 입문 단계 학습노트. 다투는 방법 고르기 단원의 핵심 정리, 연상 암기, 함정 포인트와 해설이 있는 문제를 4단계(읽기·문제·빈칸·복습)로 공부한다.">
 <style>
 
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--sub:#5b6475;--line:#e3e6ec;--acc:#2f9e44;--acc2:#1c7ed6;--mn:#fff4e6;--mnb:#ffa94d;--ok:#2f9e44;--trap:#fff5f5;--trapb:#fa5252;--hl:#fff3bf;--dim:#b4bac5}
@@ -180,6 +180,25 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .gs b{font-size:19px}.gs small{color:var(--sub);margin-left:6px}.gs p{margin:6px 0 0}.gs p+p{color:var(--sub);font-size:15px}
 .gs a{display:inline-block;margin-top:10px;color:var(--ink);font-size:14.5px;text-underline-offset:4px}
 .gs button{position:absolute;right:10px;top:10px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;font:inherit;font-size:14px;padding:5px 12px;cursor:pointer}
+.cn{white-space:nowrap;font-size:.84em;color:var(--sub);font-weight:400}
+.st{background:var(--bg);border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.75}
+.st::before{content:'이야기';display:block;font-size:12.5px;font-weight:700;color:var(--acc,#2f9e44);margin-bottom:3px}
+.vo{margin:12px 0;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px}
+.vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
+.vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
+.vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
+@media(max-width:389px){th,td{word-break:normal}}
+body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
+
+/* 입문 4단계 */
+.rd{flex-wrap:wrap;gap:6px;overflow:visible;max-width:640px;margin:0 auto}
+.rd button,html[data-m="tab"] .rd button{flex:1;width:auto;height:34px;border-radius:9px;font-size:14px;font-weight:600;white-space:nowrap}
+.rd button i{font-style:normal;font-size:12px;opacity:.75;margin-right:4px}
+.rd .h{flex:1 0 100%;margin:0;font-size:12.5px;text-align:center}
+.chk7 button{width:auto;padding:0 12px;font-size:13.5px}
+section{scroll-margin-top:170px}
+body[data-r="4"] section .trap{display:block!important}
+th,td{word-break:keep-all;overflow-wrap:break-word}
 </style>
 <script>
 /* 화면 모드: 저장된 선택이 없으면 기기 크기로 정함 */
@@ -195,37 +214,45 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </head>
 <body>
 <header>
-  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>2. 행정쟁송의 종류</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
+  <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>2. 다투는 방법 고르기</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①큰그림</a><a href="#s2">②항고소송과 행정심판</a><a href="#s3">③당사자소송·배상·보상</a><a href="#s4">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①큰 그림</a><a href="#s2">②소송과 심판</a><a href="#s3">③돈 문제</a><a href="#x1">④소송의 길</a><a href="#s4">최종점검</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
-<div class="part">억울할 때 어느 문으로 들어갈까</div>
+<div class="part">억울할 때 어느 문을 두드려야 할까</div>
 
 <!-- s1 -->
-<section id="s1" data-nav="①큰그림">
-<h2><span class="n">1</span>무엇이 억울한가에 따라 소송이 달라진다</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<p>행정법 공부의 중심은 "이 문제는 <b>어떤 소송</b>으로 다투나"입니다. 먼저 행정작용의 성질을 봅니다.</p><div class="tw"><table><tr><th>무엇이 문제인가</th><th>다투는 방법</th></tr><tr><td>위에서 내려온 <b>처분</b> 자체</td><td><b class="k">항고소송</b> 또는 <b>행정심판</b></td></tr><tr><td>대등한 공법관계(<span class="gt" role="button" tabindex="0" data-t="공법상 계약">공법상 계약</span>), 공법상 금전</td><td><b class="k"><span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></b></td></tr><tr><td><b>위법</b>한 직무로 입은 손해</td><td><b class="k">국가배상청구</b> (판례: 민사소송)</td></tr><tr><td><b>적법</b>한 행정으로 입은 <span class="gt" role="button" tabindex="0" data-t="특별한 희생">특별한 희생</span></td><td><b class="k">손실보상</b></td></tr><tr><td>물품 구매 같은 사법상 계약</td><td>민사소송</td></tr></table></div><div class="mn"><div class="t">"찍어 누르면 항고, 마주 앉으면 당사자"</div><div class="s">위에서 아래로 내려오는 화살표(↓)는 항고소송, 책상에 마주 앉은 수평선(↔)은 당사자소송</div></div>
-<div class="sum">처분은 항고, 대등하면 당사자, 위법한 손해는 배상, 적법한 손실은 보상!</div>
+<section id="s1" data-nav="①큰 그림">
+<h2><span class="n">1</span>무엇이 억울한지에 따라 길이 다르다</h2>
+<div class="st">네 사람이 찾아왔습니다. 갑은 영업정지를 당했고, 을은 소방관인데 초과근무수당(정해진 시간보다 더 일해서 받는 돈)을 못 받았습니다. 병은 공무원의 실수로 다쳤고, 정은 불을 끄느라 창고가 부서졌습니다. 모두 억울하지만 가야 할 곳이 다릅니다.</div><dl class="vo"><div><dt>항고소송</dt><dd>나라가 내린 <b>처분</b>을 없애 달라거나 잘못을 확인해 달라는 소송</dd></div><div><dt>행정심판</dt><dd>법원이 아니라 행정부 안의 위원회에 처분을 다시 봐 달라고 하는 것</dd></div><div><dt><span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></dt><dd>나라와 국민이 <b>대등하게</b> 마주 앉아 권리를 다투는 소송</dd></div></dl><div class="tw"><table><tr><th>누구</th><th>무엇이 문제</th><th>가는 길</th></tr><tr><td>갑</td><td>처분을 당했다</td><td><b>항고소송</b> 또는 행정심판</td></tr><tr><td>을</td><td>나라에서 받을 돈을 못 받았다</td><td><b>당사자소송</b></td></tr><tr><td>병</td><td>나라의 <b>잘못</b>으로 손해를 봤다</td><td><b>국가배상</b></td></tr><tr><td>정</td><td>나라가 <b>잘못은 없지만</b> 내 재산이 희생됐다</td><td><b>손실보상</b></td></tr></table></div><div class="mn"><div class="t">"찍어 누르면 항고, 마주 앉으면 당사자"</div><div class="s">위에서 아래로 내려온 처분은 항고소송, 대등한 사이면 당사자소송</div></div><div class="trap">소방서가 문구점에서 볼펜을 사고 돈을 안 줬다면? 나라가 보통 손님으로 거래한 것이라 <b>민사소송</b>(개인끼리 다투는 소송)입니다.</div>
+<div class="sum">처분은 항고, 대등하면 당사자, 잘못은 배상, 희생은 보상!</div>
 <div class="quiz" data-set="s1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s1">이 단원 암기 완료</label>
 </section>
 <!-- s2 -->
-<section id="s2" data-nav="②항고소송과 행정심판">
-<h2><span class="n">2</span>처분을 다투는 두 개의 문</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">행정소송법 제4조, 행정심판법 제5조</div><div class="tw"><table><tr><th>구분</th><th>항고소송</th><th>행정심판</th></tr><tr><td>심판하는 곳</td><td><b>법원</b></td><td><b>행정심판위원회</b></td></tr><tr><td>종류 1</td><td>취소소송</td><td>취소심판</td></tr><tr><td>종류 2</td><td>무효등확인소송</td><td>무효등확인심판</td></tr><tr><td>종류 3</td><td><b><span class="gt" role="button" tabindex="0" data-t="부작위">부작위</span>위법확인소송</b></td><td><b>의무이행심판</b></td></tr><tr><td>심사 범위</td><td>위법</td><td>위법 + <b>부당</b></td></tr></table></div><ul><li>부작위 = 신청했는데 해야 할 처분을 <b>안 하고 있는 것</b></li><li>행정심판은 원칙적으로 거쳐도 되고 바로 소송을 해도 됩니다(임의적 <span class="gt" role="button" tabindex="0" data-t="전치">전치</span>).</li></ul><div class="mn"><div class="t">"소송은 확인만, 심판은 이행까지"</div><div class="s">법원은 "안 한 것은 위법"까지만, 위원회는 "해 줘라"까지 말할 수 있다</div></div><div class="trap">'의무이행<b>소송</b>'은 현행법에 없습니다. 의무이행<b>심판</b>만 있습니다.</div>
-<div class="sum">셋째 칸만 다르다! 소송은 부작위위법확인, 심판은 의무이행!</div>
+<section id="s2" data-nav="②소송과 심판">
+<h2><span class="n">2</span>법원에 갈까, 위원회에 갈까</h2>
+<div class="law">행정소송법 제4조, 행정심판법 제5조</div><div class="st">처분을 다투는 문은 두 개입니다. 하나는 <b>법원</b>에 내는 항고소송, 하나는 행정부 안의 <b>행정심판위원회</b>에 내는 행정심판입니다. 심판은 돈이 거의 들지 않고 빠릅니다.</div><dl class="vo"><div><dt><span class="gt" role="button" tabindex="0" data-t="부작위">부작위</span></dt><dd>해야 할 일을 하지 않는 것. 신청했는데 아무 답이 없는 경우</dd></div><div><dt>부당</dt><dd>법을 어긴 것은 아니지만 알맞지 않은 것</dd></div></dl><div class="tw"><table><tr><th></th><th>행정소송(법원)</th><th>행정심판(위원회)</th></tr><tr><td>처분을 없애 달라</td><td>취소소송</td><td>취소심판</td></tr><tr><td>처음부터 효력이 없다고 확인해 달라</td><td>무효등확인소송</td><td>무효등확인심판</td></tr><tr><td>답을 안 준다</td><td><b>부작위위법확인소송</b></td><td><b>의무이행심판</b></td></tr><tr><td>무엇을 보나</td><td>위법한지만</td><td>위법한지 + <b>부당한지</b></td></tr></table></div><ul><li>셋째 줄만 다릅니다. 법원은 "답을 안 하는 것은 잘못이다"까지만 말합니다. 위원회는 "<b>해 주어라</b>"까지 말할 수 있습니다.</li><li>둘 가운데 아무 데나 먼저 가도 됩니다. 심판을 건너뛰고 바로 소송해도 됩니다.</li></ul><div class="mn"><div class="t">"소송은 확인까지, 심판은 이행까지"</div><div class="s">법원은 "잘못했네", 위원회는 "해 줘"</div></div><div class="trap">'의무이행<b>소송</b>'은 우리나라에 없습니다. 의무이행<b>심판</b>만 있습니다.</div>
+<div class="sum">답이 없을 때, 소송은 부작위위법확인, 심판은 의무이행!</div>
 <div class="quiz" data-set="s2" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s2">이 단원 암기 완료</label>
 </section>
 <!-- s3 -->
-<section id="s3" data-nav="③당사자소송·배상·보상">
-<h2><span class="n">3</span>돈과 계약 문제</h2><p class="r1">지금은 1회독(제목·요약 훑기)입니다. 본문은 위 회독 버튼 <b>4</b>번에서 모두 보입니다.</p>
-<div class="law">대법원 2013.3.28. 2012다102629, 1993.9.14. 92누4611</div><ul><li><b><span class="gt" role="button" tabindex="0" data-t="공법상 계약">공법상 계약</span></b>: 계약직(전문직) 공무원 채용계약의 해지를 다투면 → <span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span></li><li><b>공법상 금전</b>: <b class="k">지방소방공무원의 초과근무수당</b> 청구 → 당사자소송. 소방 시험에 딱 맞는 판례입니다.</li><li><b>국가배상</b>: 공무원의 <b>위법</b>한 직무로 손해 → 판례는 <b>민사소송</b></li><li><b>손실보상</b>: <b>적법</b>한 공권력으로 재산에 <span class="gt" role="button" tabindex="0" data-t="특별한 희생">특별한 희생</span> → 보상. 단, 법률에 보상 근거가 필요합니다.</li></ul><div class="mn"><div class="t">"손해는 해(害)친 것, 손실은 잃(失)은 것"</div><div class="s">위법하게 해쳤으면 손해배상, 적법했지만 잃었으면 손실보상</div></div><div class="trap">국가배상이 민사소송이라는 것은 <b>판례</b>의 입장입니다. 학자들은 당사자소송이라고 보는 견해가 많습니다.</div><div class="upd">국가를 상대로 한 당사자소송에서는 <span class="gt" role="button" tabindex="0" data-t="가집행">가집행</span>을 못 하게 막던 조문(행정소송법 제43조)이 위헌결정 뒤 2026.5.12. 삭제되었습니다. 이제 국가 상대로도 가집행선고가 가능합니다.</div>
-<div class="sum">소방 수당은 당사자소송, 국가배상은 민사소송!</div>
+<section id="s3" data-nav="③돈 문제">
+<h2><span class="n">3</span>수당, 배상, 보상</h2>
+<div class="st">소방관 을은 밤새 불을 끄고도 초과근무수당을 받지 못했습니다. 수당은 법에 정해진 돈이라 을은 나라와 <b>대등한 자리</b>에서 달라고 할 수 있습니다. 그래서 <span class="gt" role="button" tabindex="0" data-t="당사자소송">당사자소송</span>입니다. 실제로 소방관들이 낸 소송에서 나온 결론입니다.</div><dl class="vo"><div><dt>손해배상</dt><dd>상대가 <b>잘못해서</b>(위법) 입은 피해를 돈으로 물어 주는 것</dd></div><div><dt>손실보상</dt><dd>잘못은 없지만(적법) 모두를 위해 <b>희생한</b> 것을 돈으로 메워 주는 것</dd></div></dl><div class="tw"><table><tr><th>사건</th><th>이름</th><th>어떤 소송</th></tr><tr><td>소방관의 초과근무수당</td><td>공법상 돈 청구</td><td><b>당사자소송</b></td></tr><tr><td>공무원의 잘못으로 다침</td><td>국가배상</td><td><b>민사소송</b> (판례)</td></tr><tr><td>불을 끄려고 옆 창고를 부숨</td><td>손실보상</td><td>법에 정한 절차로 청구</td></tr></table></div><div class="mn"><div class="t">"해쳤으면 배상, 잃었으면 보상"</div><div class="s">손<b>해</b> = 해(害)친 것, 손<b>실</b> = 잃은(失) 것</div></div><div class="trap">국가배상은 나라를 상대로 하지만 판례는 <b>민사소송</b>으로 봅니다. 시험에 자주 나옵니다.</div>
+<div class="sum">소방관 수당은 당사자소송, 국가배상은 민사소송!</div>
 <div class="quiz" data-set="s3" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s3">이 단원 암기 완료</label>
+</section>
+<!-- x1 -->
+<section id="x1" data-nav="④소송의 길">
+<h2><span class="n">4</span>어디로 가서 몇 번 다투나</h2>
+<div class="st">갑이 영업정지를 끝까지 다툰다면 어떤 길을 걷게 될까요?</div><div class="tw"><table><tr><th>단계</th><th>어디서</th><th>알아 둘 것</th></tr><tr><td>행정심판</td><td>행정심판위원회</td><td>건너뛰어도 된다</td></tr><tr><td>1심</td><td>행정법원</td><td>행정법원이 없는 지역은 지방법원</td></tr><tr><td>2심 (항소)</td><td>고등법원</td><td>판결서를 받고 <b>2주</b> 안에</td></tr><tr><td>3심 (상고)</td><td>대법원</td><td>판결서를 받고 <b>2주</b> 안에</td></tr></table></div><h3>심판을 꼭 먼저 거쳐야 하는 사건</h3><ul><li><b>공무원</b>이 징계(잘못한 직원에게 주는 벌)를 받았을 때, <b>세금</b>을 다툴 때, <b>운전면허</b>가 취소되거나 정지됐을 때</li><li>이 사건들은 법이 따로 "먼저 심판부터"라고 정해 두었습니다.</li></ul><div class="mn"><div class="t">"공무원·세금·면허는 심판 먼저"</div><div class="s">나머지는 바로 소송해도 된다</div></div><div class="trap">꼭 거쳐야 하는 심판을 건너뛰고 취소소송을 내면 원칙적으로 <b><span class="gt" role="button" tabindex="0" data-t="각하">각하</span></b>(문 앞에서 돌려보냄)됩니다.</div>
+<div class="sum">심판은 보통 선택, 공무원·세금·면허는 필수!</div>
+<div class="quiz" data-set="x1" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="x1">이 단원 암기 완료</label>
 </section>
 <!-- s4 -->
 <section id="s4" class="fin" data-nav="최종점검">
@@ -237,29 +264,31 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </section>
 <p class="note">※ 문제는 출제 유형을 바탕으로 직접 만든 것이며 실제 기출 지문이 아닙니다. 법령은 2027.1.1. 기준으로 확인했습니다. 시험 전 국가법령정보센터에서 최신 내용을 다시 확인하세요. 모르는 말은 <a href="terms.html">용어 사전</a>에서 찾을 수 있습니다.</p>
 </main>
-<div class="pn"><a href="intro-1.html"><small>← 이전</small>입문 1. 법치행정과 행정입법</a><a class="nx" href="intro-3.html"><small>다음 →</small>입문 3. 취소소송의 흐름</a></div>
+<div class="pn"><a href="intro-1.html"><small>← 이전</small>입문 1. 법치행정: 법대로 하는 행정</a><a class="nx" href="intro-3.html"><small>다음 →</small>입문 3. 취소소송 한 바퀴</a></div>
 <div class="cbar" id="cbar"><button type="button" id="cpv">◀ 이전</button><div class="ci" id="ci"></div><button type="button" class="nx" id="cnx">다음 ▶</button></div>
 <script>
-const S={"s1":[["노래연습장 영업정지처분을 없애려면 항고소송이나 행정심판을 이용한다.",["O","X"],
-0,"처분 자체를 다투는 방법입니다."],
-["소방서가 사무용품을 사는 계약에서 생긴 분쟁은 당사자소송으로 다툰다.",["O","X"],
-1,"조달 계약은 사법상 계약이라 민사소송입니다."]],
-"s2":[["행정소송법은 의무이행소송을 항고소송의 하나로 정하고 있다.",["O","X"],
-1,"항고소송은 취소, 무효등확인, 부작위위법확인 세 가지입니다."],
-["행정심판에서는 처분이 위법한지뿐 아니라 부당한지도 심사할 수 있다.",["O","X"],
-0,"행정심판법 제5조. 소송은 위법만 봅니다."]],
-"s3":[["지방소방공무원이 지방자치단체를 상대로 초과근무수당을 청구하는 소송은 당사자소송이다.",["O","X"],
-0,"2012다102629."],
-["판례에 따르면 국가배상청구소송은 행정소송인 당사자소송으로 해야 한다.",["O","X"],
-1,"판례는 민사소송으로 봅니다."],
-["적법한 공권력 행사로 재산상 특별한 희생을 입은 사람은 손해배상을 청구해야 한다.",["O","X"],
-1,"적법하면 손실보상, 위법하면 손해배상입니다."]],
-"s4":[["행정작용과 다투는 방법의 연결이 틀린 것은?",["공무원의 위법한 직무행위로 인한 손해 – 항고소송","영업정지처분 – 취소소송","전문직 공무원 채용계약 해지 – 당사자소송","소방용품 구매계약 분쟁 – 민사소송"],
-0,"국가배상청구(판례상 민사소송)입니다."],
-["행정심판법상 행정심판의 종류가 아닌 것은?",["취소심판","무효등확인심판","부작위위법확인심판","의무이행심판"],
-2,"부작위위법확인은 '소송'에만 있습니다."],
-["처분을 다투는 사람은 원칙적으로 행정심판을 거치지 않고 바로 취소소송을 낼 수 있다.",["O","X"],
-0,"행정소송법 제18조 제1항. 다른 법률에 재결을 거치라는 규정이 있으면 예외입니다."]]};
+const S={"s1":[["영업정지 처분을 없애고 싶으면 항고소송을 낼 수 있다.",["O","X"],
+0,"처분을 다투는 대표적인 길입니다."],
+["소방서가 사무용품을 사고 돈을 주지 않으면 항고소송으로 다툰다.",["O","X"],
+1,"보통의 거래이므로 민사소송입니다."]],
+"s2":[["우리나라에는 법원이 처분을 하라고 명령하는 의무이행소송이 있다.",["O","X"],
+1,"의무이행은 행정심판에만 있습니다."],
+["행정심판에서는 처분이 부당한지도 살펴볼 수 있다.",["O","X"],
+0,"법원은 위법한지만 봅니다."]],
+"s3":[["소방관이 초과근무수당을 달라고 내는 소송은 당사자소송이다.",["O","X"],
+0,"법에 정해진 돈을 대등한 자리에서 청구합니다."],
+["적법한 진화 작업으로 창고가 부서졌다면 손해배상을 청구해야 한다.",["O","X"],
+1,"잘못이 없으므로 손실보상입니다."]],"x1":[["모든 사건은 행정심판을 먼저 거쳐야 소송할 수 있다.",["O","X"],
+1,"원칙은 선택입니다. 법이 정한 몇 가지만 필수입니다."],
+["소방공무원이 징계를 취소해 달라고 소송하려면 먼저 소청심사를 거쳐야 한다.",["O","X"],
+0,"소청심사는 공무원이 징계 등을 다투는 행정심판입니다."]],
+"s4":[["연결이 틀린 것은?",["영업정지 처분 – 항고소송","소방관 초과근무수당 – 당사자소송","공무원의 위법한 행동으로 입은 손해 – 손실보상","사무용품 대금 – 민사소송"],
+2,"위법하면 손해배상입니다."],
+["행정심판에는 있지만 행정소송에는 없는 것은?",["취소","의무이행","무효확인","위법한지 심사"],
+1,"의무이행은 행정심판에만 있습니다."],
+["처분을 당한 사람은 보통 행정심판을 거치지 않고 바로 소송할 수 있다.",["O","X"],
+0,"법이 따로 정한 사건만 예외입니다."]]};
+try{const k='adm_intro2';if(!localStorage.getItem(k+'_v2')){localStorage.removeItem(k+'_wrong');localStorage.setItem(k+'_v2','1')}}catch(e){}
 const KEY='adm_intro2';
 let W={};try{W=JSON.parse(localStorage.getItem(KEY+'_wrong'))||{}}catch(e){}
 function saveW(){try{localStorage.setItem(KEY+'_wrong',JSON.stringify(W))}catch(e){}}
@@ -286,44 +315,44 @@ function mount(box){
 }
 document.querySelectorAll('.quiz').forEach(mount);
 let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-const links=document.querySelectorAll('#nav a'),RK=KEY+'_round';
-const HINT=['','제목·소제목·요약만 훑기','흐름 읽기 · 굵은 글씨만 진하게','핵심 키워드 잡기','본문 정독 + 연상 암기','함정 확인 + 단원 문제','빈칸 떠올리기 · 탭하면 보임','요약·연상 → 최종 점검 · 틀린 문제'];
-let R=1;try{R=+localStorage.getItem(RK)||+localStorage.getItem('adm_round')||1}catch(e){}
-st._r=st._r||{};
+const links=document.querySelectorAll('#nav a'),RK=KEY+'_step';
+const M=[0,4,5,6,7],NM=['','읽기','문제','빈칸','복습'],HINT=['','본문을 읽습니다. 모르는 말은 점선을 누르세요','읽은 날 바로 풉니다. 틀려도 해설까지 보세요','다음 날, 가린 말을 떠올립니다. 누르면 보입니다','3~4일 뒤, 틀린 문제만 다시 풉니다'];
+let R=1;try{const o=+localStorage.getItem(KEY+'_round')||0;R=+localStorage.getItem(RK)||(o?Math.max(1,o-3):0)||+localStorage.getItem('adm_step')||1;if(!M[R])R=1}catch(e){}
+st._r=st._r||{};st._s=st._s||{};
 const C7=[...document.querySelectorAll('.chk')].map(lb=>{
   const k=lb.querySelector('input').dataset.k;
-  if(!st._r[k])st._r[k]=st[k]===true?'1000000':'0000000';
+  if(!st._s[k])st._s[k]=(st._r[k]||'0000000').slice(3);
   const d=document.createElement('div');d.className='chk chk7';d.dataset.k=k;
-  d.innerHTML='<span>회독 체크</span>'+[1,2,3,4,5,6,7].map(n=>'<button type="button" data-n="'+n+'">'+n+'</button>').join('');
+  d.innerHTML='<span>마친 단계</span>'+[1,2,3,4].map(n=>'<button type="button" data-n="'+n+'">'+NM[n]+'</button>').join('');
   lb.replaceWith(d);
   d.addEventListener('click',e=>{const n=+e.target.dataset.n;if(!n)return;
-    const a=st._r[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._r[k]=a.join('');st[k]=st._r[k]==='1111111';save();paintR();
-    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._r[c.dataset.k][R-1]==='1'))toast(R);});
+    const a=st._s[k].split('');a[n-1]=a[n-1]==='1'?'0':'1';st._s[k]=a.join('');st[k]=st._s[k]==='1111';save();paintR();
+    if(a[n-1]==='1'&&n===R&&C7.every(c=>st._s[c.dataset.k][R-1]==='1'))toast(R);});
   /* 최종 점검 단원은 5·7회독에서만 문제 표시 */
-  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.textContent='📝 최종 점검 문제는 5회독·7회독에서 풉니다.';d.before(m)}
+  if(d.parentElement&&d.parentElement.querySelector('.quiz.final')&&!d.parentElement.classList.contains('gi')){const m=document.createElement('p');m.className='fmsg';m.innerHTML='📝 최종 점검 문제는 <b>문제</b>와 <b>복습</b> 단계에서 풉니다.';d.before(m)}
   return d});
 function save(){st._n=C7.length;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
-function doneIn(r){return C7.filter(c=>st._r[c.dataset.k][r-1]==='1').length}
+function doneIn(r){return C7.filter(c=>st._s[c.dataset.k][r-1]==='1').length}
 function paintR(){
-  document.body.dataset.r=R;
-  C7.forEach((c,i)=>{const s=st._r[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
+  document.body.dataset.r=M[R];
+  C7.forEach((c,i)=>{const s=st._s[c.dataset.k];c.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('on',s[j]==='1');b.classList.toggle('cur',j===R-1)});
     if(links[i])links[i].classList.toggle('done',s[R-1]==='1')});
   const n=doneIn(R);
-  document.getElementById('prog').textContent=R+'회독 '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
-  document.getElementById('rd').innerHTML='<small>회독</small>'+[1,2,3,4,5,6,7].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'">'+r+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
+  document.getElementById('prog').textContent=NM[R]+' '+n+'/'+C7.length;document.getElementById('bar').style.width=(n/C7.length*100)+'%';
+  document.getElementById('rd').innerHTML=[1,2,3,4].map(r=>'<button type="button" data-r="'+r+'" class="'+(r===R?'on ':'')+(doneIn(r)===C7.length?'dn':'')+'"><i>'+r+'</i>'+NM[r]+'</button>').join('')+'<span class="h">'+HINT[R]+'</span>';
 }
-function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_round',r)}catch(e){}
+function setRound(r){R=r;try{localStorage.setItem(RK,r);localStorage.setItem('adm_step',r)}catch(e){}
   document.querySelectorAll('.bl.open').forEach(x=>x.classList.remove('open'));
   document.querySelectorAll('.quiz').forEach(applyWrong);paintR();if(window.repage)window.repage()}
-document.getElementById('rd').addEventListener('click',e=>{const r=+e.target.dataset.r;if(r)setRound(r)});
+document.getElementById('rd').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setRound(+b.dataset.r)});
 function toast(r){const old=document.querySelector('.toast');if(old)old.remove();
   const t=document.createElement('div');t.className='toast';
-  t.innerHTML='<span>✅ '+r+'회독 완료!</span>'+(r<7?'<button type="button">'+(r+1)+'회독 시작</button>':'')+'<button type="button" class="x">✕</button>';
+  t.innerHTML='<span>'+['','읽기 완료! 이어서 바로 문제를 풀어 보세요','문제 완료! 빈칸은 내일 하면 더 오래 남습니다','빈칸 완료! 복습은 3~4일 뒤에 하세요','이 단원은 끝났습니다'][r]+'</span>'+(r<4?'<button type="button">'+NM[r+1]+' 시작</button>':'')+'<button type="button" class="x">✕</button>';
   t.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;if(!e.target.classList.contains('x'))setRound(r+1);t.remove()});
   document.body.appendChild(t);setTimeout(()=>t.remove(),8000)}
 /* 6회독 빈칸: 핵심어·수치·연상 풀이 */
-document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
-document.addEventListener('click',e=>{if(R!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
+document.querySelectorAll('main section b.k,main section mark,main section td b,main section li b,main section .mn .s,main section .vo dt').forEach(el=>{if(!el.closest('.quiz,.sum,h2,h3')&&!el.parentElement.closest('.bl'))el.classList.add('bl')});
+document.addEventListener('click',e=>{if(M[R]!==6)return;const b=e.target.closest('.bl');if(b)b.classList.toggle('open')});
 save();paintR();
 /* 보기 방식: card(카드 넘기기) / one(한 단원씩) / all(전체) */
 (function(){
@@ -345,10 +374,12 @@ save();paintR();
     /* 단원 = 내용 1장 + 기출 1장(5·7회독만) */
     const kids=[...sec.children].filter(c=>!c.classList.contains('snav'));
     if(document.documentElement.dataset.m==='tab')return[{els:kids,t:'📖 내용 + 📝 문제'}];
-    const qOn=R===5||R===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
+    const qOn=M[R]===5||M[R]===7||sec.classList.contains('gi'),body={els:[],t:'📖 내용'},quiz={els:[],t:'📝 단원 문제',quiz:1};
     let inQ=false;
     kids.forEach(c=>{if(c.classList.contains('quiz'))inQ=true;(inQ&&qOn?quiz:body).els.push(c)});
     if(!quiz.els.length)return[body];
+    if(M[R]===5){quiz.els=body.els.filter(x=>x.tagName==='H2').concat(quiz.els);return[quiz]}
+    if(M[R]===7)return[{els:kids,t:'📖 요약 + 📝 틀린 문제',quiz:1}];
     if(!body.els.some(x=>x.tagName!=='H2'&&!x.classList.contains('law'))){quiz.els=body.els.concat(quiz.els);return[quiz]}
     return[body,quiz];
   }
@@ -408,7 +439,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"가집행":["假執行","판결이 확정되기 전에 미리 집행하는 것","국가를 상대로 한 당사자소송에서도 가능합니다."],"공법상 계약":["公法上 契約","공적인 일에 관해 대등하게 맺는 계약","공중보건의사 채용계약입니다. 당사자소송으로 다툽니다."],"당사자소송":["當事者訴訟","대등한 당사자 사이의 공법 관계를 다투는 소송","소방공무원 초과근무수당 청구가 대표적입니다."],"부작위":["不作爲","하지 않는 것","\"영업하지 마라\"는 부작위의무입니다. 행정소송에서는 뜻이 더 좁아서, 신청을 받은 행정청이 처분할 의무가 있는데도 상당한 기간 아무 답을 하지 않는 것을 말합니다."],"전치":["前置","앞에 두어 먼저 거치게 하는 것","행정심판을 먼저 거쳐야 소송할 수 있으면 필요적 전치입니다. 보통은 거치지 않아도 되는 임의적 전치입니다."],"특별한 희생":["特別犧牲","모두가 참는 정도를 넘어 특정인만 입은 손해","손실보상의 핵심 요건입니다."]};
+const GL={"각하":["却下","요건을 갖추지 못해 내용을 보지 않고 물리치는 것","문 앞에서 돌려보낸 것입니다."],"당사자소송":["當事者訴訟","대등한 당사자 사이의 공법 관계를 다투는 소송","소방공무원 초과근무수당 청구가 대표적입니다."],"부작위":["不作爲","하지 않는 것","\"영업하지 마라\"는 부작위의무입니다. 행정소송에서는 뜻이 더 좁아서, 신청을 받은 행정청이 처분할 의무가 있는데도 상당한 기간 아무 답을 하지 않는 것을 말합니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
