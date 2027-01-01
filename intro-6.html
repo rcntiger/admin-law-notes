@@ -187,7 +187,8 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
 .vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
 .vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
-@media(max-width:389px){th,td{word-break:normal}}
+th,td:first-child{word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:389px){th,td,td:first-child{word-break:normal}}
 body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 
 /* 입문 4단계 */
@@ -216,7 +217,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>6. 판결이 난 뒤</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①처분이 사라진다</a><a href="#s2">②다시 꺼내지 않는다</a><a href="#s3">③행정청도 따라야 한다</a><a href="#s4">④졌지만 네 말이 맞다</a><a href="#s5">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①처분이 사라진다</a><a href="#s2">②다시 꺼내지 않는다</a><a href="#s3">③행정청도 따라야 한다</a><a href="#s4">④졌지만 네 말이 맞다</a><a href="#x1">⑤선고와 확정</a><a href="#s5">최종점검</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -254,6 +255,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz" data-set="s4" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="s4">이 단원 암기 완료</label>
 </section>
+<!-- x1 -->
+<section id="x1" data-nav="⑤선고와 확정">
+<h2><span class="n">5</span>이겼다고 바로 끝은 아니다</h2>
+<div class="st">영업정지를 다투던 사장님이 1심에서 이겼습니다. 기뻐서 다음 날 바로 가게 문을 열려고 합니다. 그런데 변호사가 말립니다. "아직 확정되지 않았습니다."</div><dl class="vo"><div><dt>선고</dt><dd>법원이 판결을 알리는 것</dd></div><div><dt><span class="gt" role="button" tabindex="0" data-t="상소">상소</span></dt><dd>진 쪽이 위 법원에 다시 재판해 달라고 하는 것. 항소와 상고를 합친 말</dd></div></dl><div class="tw"><table><tr><th>1심에서 이긴 뒤</th><th>판결은</th></tr><tr><td>진 쪽이 판결서를 받고 <b>2주 안에 항소</b></td><td>확정되지 않는다. 2심에서 다시 다툰다</td></tr><tr><td>2주가 그냥 지나감</td><td><b>확정</b>된다</td></tr><tr><td>대법원까지 가서 선고됨</td><td>더 갈 곳이 없어 <b>바로 확정</b>된다</td></tr></table></div><ul><li>처분이 처음부터 없던 일이 되는 것은 판결이 <b>확정된 때</b>입니다. 선고만으로는 아직입니다.</li><li>그래서 급한 사람은 재판하는 동안 <b><span class="gt" role="button" tabindex="0" data-t="집행정지">집행정지</span></b>를 따로 받아 둡니다.</li></ul><h3>1심·2심과 대법원은 하는 일이 다르다</h3><div class="tw"><table><tr><th></th><th>1심·2심</th><th>대법원</th></tr><tr><td>부르는 말</td><td><b><span class="gt" role="button" tabindex="0" data-t="사실심">사실심</span></b></td><td><b><span class="gt" role="button" tabindex="0" data-t="법률심">법률심</span></b></td></tr><tr><td>하는 일</td><td>무슨 일이 있었는지 증거로 밝힌다</td><td>법을 제대로 적용했는지만 본다</td></tr></table></div><div class="mn"><div class="t">"선고는 발표, 확정은 마감"</div><div class="s">발표가 나도 이의신청 기간이 남아 있으면 아직 바뀔 수 있다</div></div><div class="trap">문제에 "<b>확정되면</b>"이라는 말이 있는지 꼭 봅니다. "선고되면 곧바로"로 바꾸면 틀린 지문입니다.</div>
+<div class="sum">이기고, 확정되어야 처분이 사라진다!</div>
+<div class="quiz" data-set="x1" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="x1">이 단원 암기 완료</label>
+</section>
 <!-- s5 -->
 <section id="s5" class="fin" data-nav="최종점검">
 <h2><span class="n">✔</span>최종 점검</h2>
@@ -282,7 +291,10 @@ const S={"s1":[["취소판결이 확정되면 처분은 처음부터 없던 것�
 "s4":[["사정판결을 할 때는 처분이 위법하다는 것을 판결문의 결론 부분에 적어야 한다.",["O","X"],
 0,"이 결론 부분을 '주문'이라고 합니다."],
 ["사정판결로 원고가 지면 소송 비용도 원고가 낸다.",["O","X"],
-1,"처분이 위법했으므로 행정청이 냅니다."]],
+1,"처분이 위법했으므로 행정청이 냅니다."]],"x1":[["1심에서 취소판결이 선고되면 그 순간 처분은 효력을 잃는다.",["O","X"],
+1,"판결이 확정되어야 합니다."],
+["대법원이 상고를 기각해 취소판결이 그대로 유지되면 그 판결은 확정된다.",["O","X"],
+0,"더 다툴 법원이 없습니다."]],
 "s5":[["원고가 이긴 판결에만 생기는 힘은?",["기속력","기판력","공정력","불가쟁력"],
 0,"행정청이 판결을 따르도록 묶는 힘입니다."],
 ["사정판결에 대한 설명으로 틀린 것은?",["원고가 진다","처분이 위법하다고 적는다","무효인 처분에도 할 수 있다","비용은 행정청이 낸다"],
@@ -440,7 +452,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"사정판결":["事情判決","위법하지만 공공복리 때문에 취소하지 않고 기각하는 판결","주문에 위법하다고 밝혀야 합니다."]};
+const GL={"기각":["棄却","내용을 살펴보았지만 이유가 없어 물리치는 것","들어와서 진 것입니다."],"기속력":["羈束力","행정청이 판결을 따르도록 묶는 힘","인용판결에만 생깁니다."],"기판력":["旣判力","확정된 판단과 모순되는 주장을 막는 힘","인용판결과 기각판결 모두에 생깁니다."],"법률심":["法律審","법을 제대로 적용했는지만 보는 재판","대법원의 상고심입니다. 무슨 일이 있었는지는 1심과 2심에서 정리합니다."],"사실심":["事實審","사실관계까지 다시 따지는 재판","1심과 2심입니다. 대법원은 법률문제만 보는 법률심입니다."],"사정판결":["事情判決","위법하지만 공공복리 때문에 취소하지 않고 기각하는 판결","주문에 위법하다고 밝혀야 합니다."],"상소":["上訴","판결에 불복해 위 법원에 다시 재판을 구하는 것","1심에 불복하면 항소, 2심에 불복하면 상고입니다."],"집행정지":["執行停止","판결이 날 때까지 처분을 잠시 멈추는 것","소송을 냈다고 저절로 멈추지 않습니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');

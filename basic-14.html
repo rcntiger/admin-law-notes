@@ -187,7 +187,8 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
 .vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
 .vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
-@media(max-width:389px){th,td{word-break:normal}}
+th,td:first-child{word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:389px){th,td,td:first-child{word-break:normal}}
 body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 </style>
 <script>

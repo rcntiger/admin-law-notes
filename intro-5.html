@@ -187,7 +187,8 @@ body[data-r="6"] .gt{border-bottom:0;cursor:inherit}
 .vo::before{content:'새로 나온 말';display:block;font-size:12.5px;font-weight:700;color:var(--dim);margin-bottom:4px}
 .vo div{padding:5px 0}.vo div+div{border-top:1px dashed var(--line)}
 .vo dt{display:inline;font-weight:700;margin-right:8px}.vo dd{display:inline;margin:0;line-height:1.7}
-@media(max-width:389px){th,td{word-break:normal}}
+th,td:first-child{word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:389px){th,td,td:first-child{word-break:normal}}
 body[data-r="2"] .vo dd,body[data-r="3"] .vo dd,body[data-r="2"] .st,body[data-r="3"] .st{color:var(--dim)}
 
 /* 입문 4단계 */
@@ -216,7 +217,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <header>
   <div class="top"><a class="home" href="index.html">목차</a><span class="lv">입문</span><h1>5. 잘못된 처분: 무효와 취소</h1><span class="seg" role="group" aria-label="화면 모드"><button type="button" data-mode="mob">모바일</button><button type="button" data-mode="tab">태블릿</button></span><button class="vbtn" id="vbtn" type="button">카드</button><span class="prog" id="prog">0</span></div>
   <div class="bar"><i id="bar"></i></div>
-  <nav id="nav"><a href="#s1">①무효와 취소</a><a href="#s2">②무효의 조건</a><a href="#s3">③비례원칙</a><a href="#x1">④처분의 힘</a><a href="#s4">최종점검</a></nav>
+  <nav id="nav"><a href="#s1">①무효와 취소</a><a href="#s2">②무효의 조건</a><a href="#s3">③비례원칙</a><a href="#x1">④처분의 힘</a><a href="#x2">⑤처분의 시각표</a><a href="#s4">최종점검</a></nav>
   <div class="rd" id="rd"></div>
 </header>
 <main>
@@ -254,6 +255,14 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 <div class="quiz" data-set="x1" data-title="단원 문제"></div>
 <label class="chk"><input type="checkbox" data-k="x1">이 단원 암기 완료</label>
 </section>
+<!-- x2 -->
+<section id="x2" data-nav="⑤처분의 시각표">
+<h2><span class="n">5</span>언제 생기고, 언제부터 날짜를 세나</h2>
+<div class="law">행정소송법 제20조</div><div class="st">소방서장이 월요일에 결재하고, 화요일에 우편으로 보냈습니다. 우편물은 목요일에 가게에 도착했고, 사장님은 금요일에 뜯어 봤습니다. 네 날짜는 모두 뜻이 다릅니다.</div><div class="tw"><table><tr><th>날</th><th>무슨 일</th><th>법에서 부르는 말</th></tr><tr><td>월요일</td><td>안에서 결재만 했다</td><td>아직 처분이 아니다</td></tr><tr><td>화요일</td><td>밖으로 보냈다</td><td>처분이 <b>성립</b></td></tr><tr><td>목요일</td><td>가게에 도착했다</td><td><b>효력 발생</b>. 처분이 <b>있은 날</b></td></tr><tr><td>금요일</td><td>뜯어 보았다</td><td>처분을 <b>안 날</b></td></tr></table></div><ul><li>도착했는지가 중요합니다. 사장님이 <b>읽지 않았어도</b> 효력은 생깁니다.</li><li>취소소송은 <b>안 날부터 90일</b>, <b>있은 날부터 1년</b> 안에 냅니다. 둘 중 먼저 끝나는 날이 마감입니다.</li><li>보통은 도착한 날 바로 본 것으로 <span class="gt" role="button" tabindex="0" data-t="추정">추정</span>합니다. 늦게 보았다면 그 사정을 밝혀야 합니다.</li></ul><div class="mn"><div class="t">"결재 → 발송 → 도착 → 확인"</div><div class="s">보내야 생기고, 닿아야 힘이 있고, 알아야 90일을 센다</div></div><div class="trap">소방서 컴퓨터에 <b>입력만</b> 하고 보내지 않았다면 처분이 아닙니다.</div>
+<div class="sum">보내면 성립, 도착하면 효력, 알면 90일 시작!</div>
+<div class="quiz" data-set="x2" data-title="단원 문제"></div>
+<label class="chk"><input type="checkbox" data-k="x2">이 단원 암기 완료</label>
+</section>
 <!-- s4 -->
 <section id="s4" class="fin" data-nav="최종점검">
 <h2><span class="n">✔</span>최종 점검</h2>
@@ -283,7 +292,10 @@ const S={"s1":[["잘못된 처분이라도 무효가 아니면, 취소되기 전
 1,"행정기본법 제10조에 있습니다."]],"x1":[["소송 기간이 지난 뒤에도 행정청은 잘못된 처분을 스스로 취소할 수 있다.",["O","X"],
 0,"국민이 다투지 못할 뿐입니다."],
 ["잘못된 처분이라고 생각되면 취소되기 전이라도 따르지 않아도 된다.",["O","X"],
-1,"취소되기 전까지는 효력이 있습니다."]],
+1,"취소되기 전까지는 효력이 있습니다."]],"x2":[["처분은 상대방이 봉투를 뜯어 내용을 읽어야 효력이 생긴다.",["O","X"],
+1,"도착하면 효력이 생깁니다. 읽었는지는 90일을 세는 데 쓰입니다."],
+["처분서가 도착한 날부터 1년이 지나면, 내용을 몰랐더라도 원칙적으로 취소소송을 낼 수 없다.",["O","X"],
+0,"정당한 사유가 있을 때만 예외입니다."]],
 "s4":[["처음부터 효력이 없는 것은?",["미리 알리지 않고 한 영업정지","이유를 부족하게 적은 처분","조금 무거운 영업정지","권한이 없는 경찰관이 자기 이름으로 한 면허정지"],
 3,"할 수 없는 사람이 한 처분이라 무효입니다."],
 ["무효가 되려면 잘못이 어때야 하나?",["작고 사소해야 한다","크거나 뻔하거나 하나면 된다","크고 뻔해야 한다","법원이 정해야 한다"],
@@ -441,7 +453,7 @@ save();paintR();
   mode(view);PG=pagesOf(secs[i0]);show(i0,0,false);if(view!=='all')requestAnimationFrame(()=>window.scrollTo(0,0));if(view!=='all')addEventListener('load',()=>setTimeout(()=>window.scrollTo(0,0),0),{once:true});
   if(view==='all'&&location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 })();
-const GL={"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공정력":["公定力","위법해도 취소되기 전까지는 유효하게 통하는 힘","무효인 처분에는 없습니다."],"불가쟁력":["不可爭力","기간이 지나 국민이 더는 다툴 수 없게 되는 힘","행정청이 스스로 취소하는 것은 가능합니다."],"비례의 원칙":["比例原則","목적에 맞고, 가장 덜 침해하고, 지나치지 않아야 한다는 원칙","적합성, 필요성, 상당성을 차례로 봅니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
+const GL={"공고":["公告","주소를 모르는 등의 경우에 널리 알리는 것","공고로 송달하면 원칙적으로 14일이 지나 효력이 생깁니다."],"공정력":["公定力","위법해도 취소되기 전까지는 유효하게 통하는 힘","무효인 처분에는 없습니다."],"불가쟁력":["不可爭力","기간이 지나 국민이 더는 다툴 수 없게 되는 힘","행정청이 스스로 취소하는 것은 가능합니다."],"비례의 원칙":["比例原則","목적에 맞고, 가장 덜 침해하고, 지나치지 않아야 한다는 원칙","적합성, 필요성, 상당성을 차례로 봅니다."],"추정":["推定","반대 증거가 나올 때까지 일단 그렇다고 보는 것","'~으로 추정한다'로 씁니다. 반대 증거로 뒤집을 수 있습니다."],"하자":["瑕疵","흠. 처분이 위법하거나 부당한 것","'하자가 중대하고 명백하면 무효'라고 씁니다."]};
 (function(){let box=null,from=null;
 function close(){if(box){box.remove();box=null;if(from)from.focus({preventScroll:true})}}
 function open(el){const g=GL[el.dataset.t];if(!g)return;close();from=el;box=document.createElement('div');box.className='gs';box.setAttribute('role','dialog');box.setAttribute('aria-label',el.dataset.t+' 뜻');
