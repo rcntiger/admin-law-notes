@@ -69,7 +69,7 @@ html[data-m="tab"] .top2{display:grid;grid-template-columns:1fr 1fr;gap:14px;ali
 <a class="dic" href="terms.html"><b>용어 사전</b><span>작위·부작위 같은 말 %%T%%개를 검색</span></a></div>
 </div>
 <div class="groups">%%GROUPS%%</div>
-<p class="note">진도와 화면 모드는 이 기기의 브라우저에 저장됩니다. 문제는 출제 유형을 바탕으로 직접 만든 것입니다. 시험일은 2028.3.6.로 맞춰 두었습니다. 아직 공고 전이므로 소방청 공고가 나오면 확인하세요.</p>
+<p class="note">진도와 화면 모드는 이 기기의 브라우저에 저장됩니다. 문제는 출제 유형을 바탕으로 직접 만든 것입니다. 시험일은 2028.3.4.로 맞춰 두었습니다. 아직 공고 전이므로 소방청 공고가 나오면 확인하세요.</p>
 </main>
 <script>
 {let T=0,D=0,last=null;
@@ -91,6 +91,6 @@ const p=T?Math.round(D/T*100):0;document.getElementById('tp').textContent=p+'%';
 let nd=false;try{nd=(JSON.parse(localStorage.getItem('adm_news'))||{}).done}catch(e){}
 if(!last&&nd){const g=document.getElementById('go');g.href='intro-11.html';g.textContent='첫걸음부터 시작'}
 if(last){const g=document.getElementById('go');g.href=last.getAttribute('href');g.textContent='이어서 공부: '+last.querySelector('b').textContent.replace(/^\d+/,'')}
-const n=new Date(),dd=Math.round((new Date(2028,2,6)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+const n=new Date(),dd=Math.round((new Date(2028,2,4)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
 document.getElementById('dd').textContent=dd>0?'필기 D-'+dd:dd===0?'필기 D-DAY':'';}
 </script></body></html>
